@@ -7,4 +7,4 @@
 
 [Linkedin](https://www.linkedin.com/in/emrekahreman)
 
- **Email : ekahreman@gmail.com**
+ **E-mail : ekahreman@gmail.com**
