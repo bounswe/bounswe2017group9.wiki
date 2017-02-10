@@ -3,4 +3,4 @@ Welcome to the bounswe2017group9 wiki! <br />
 * [Hilal Dönmez](https://github.com/bounswe/bounswe2017group9/wiki/Hilal-D%C3%B6nmez)
 
 ###All Meeting Notes 2017
-* [Meeting Note 1 (February 13)] ()
+* [Meeting Note 1 (February 13)] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note1)
