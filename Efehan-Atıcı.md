@@ -1,5 +1,3 @@
-![](https://hey.s-ul.eu/IZwW3AwV)
-
 My name is Efehan Atıcı. I am a graduate student in Boğaziçi University. I have graduated from Istanbul Technical University, Control and Automation Engineering department. Currently taking remedial courses. 
 
 I am contesting in codeforces.com time to time. Mainly, I use Visual Studio C++. Other than that, I've created several games on Unity and Unreal Engine. 
