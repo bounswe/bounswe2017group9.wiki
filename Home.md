@@ -3,7 +3,7 @@ Welcome to the bounswe2017group9 wiki! <br />
 * [Hilal Dönmez](https://github.com/bounswe/bounswe2017group9/wiki/Hilal-D%C3%B6nmez)
 * Begün Ünal
 * [Fatih Güven](https://github.com/bounswe/bounswe2017group9/wiki/Fatih-G%C3%BCven)
-* [Efehan Atıcı (Communicator)](https://github.com/bounswe/bounswe2017group9/wiki/Efehan-At%C4%B1c%C4%B1)
+* [Efehan Atıcı](https://github.com/bounswe/bounswe2017group9/wiki/Efehan-At%C4%B1c%C4%B1) (Communicator)
 * Doğa Can Dorum
 * Necip Fazıl Ergün
 * [Emre Kahreman](https://github.com/bounswe/bounswe2017group9/wiki/Emre-Kahreman)
