@@ -8,7 +8,7 @@ Welcome to the bounswe2017group9 wiki! <br />
 * Necip Fazıl Ergün
 * [Emre Kahreman](https://github.com/bounswe/bounswe2017group9/wiki/Emre-Kahreman)
 * Kıvanç Ünal
-* İhsan Öztürk
+* [İhsan Öztürk](https://github.com/bounswe/bounswe2017group9/wiki/%C4%B0hsan-%C3%96zt%C3%BCrk)
 * Mehmet Akif Yücel
 
 
