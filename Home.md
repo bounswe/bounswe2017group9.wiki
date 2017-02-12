@@ -1,7 +1,7 @@
 Welcome to the bounswe2017group9 wiki! <br />
 ###Members:
 * [Hilal Dönmez](https://github.com/bounswe/bounswe2017group9/wiki/Hilal-D%C3%B6nmez)
-* Begün Ünal
+* [Begün Ünal](https://github.com/bounswe/bounswe2017group9/wiki/Beg%C3%BCn-%C3%9Cnal)
 * [Fatih Güven](https://github.com/bounswe/bounswe2017group9/wiki/Fatih-G%C3%BCven)
 * [Efehan Atıcı](https://github.com/bounswe/bounswe2017group9/wiki/Efehan-At%C4%B1c%C4%B1) (Communicator)
 * Doğa Can Dorum
