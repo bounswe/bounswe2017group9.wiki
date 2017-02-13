@@ -201,6 +201,19 @@ Height of the thumbnail. It must be between 1 and 1024.  <br />
 **smartCropping (optional)**  <br />
 Boolean flag for enabling smart cropping. <br />
 
+###4.List Domain Specific Models 
+
+Domain specific languages are special-purpose languages designed to solve a particular
+range of problems. HTML and SQL are common examples of these languages.
+The most important effect of these languages is that it makes a large problem smaller 
+because DSL's allow you to design and develop software-intensive systems visually,
+incorporating the concepts and constraints of the target domain.
+
+Domain specific modeling makes modeling more efficient, and visual models more comprehensible. It raises the level of abstraction beyond programming by specifying the solution directly using domain concepts. The final products are generated from these high-level specifications.
+DSM's also allow you to create powerful model transformations, putting full code generation from visual models within reach. In this way, DSM helps deliver the real promise of model-driven development.
+
+With 'GET' Http method, 'List Domain Specific Models' operation returns the list of domain-specific models that are supported by the Computer Vision API. 
+Currently, the API only supports one domain-specific model: a celebrity recognizer.
 
 
 
