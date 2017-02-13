@@ -204,5 +204,54 @@ Boolean flag for enabling smart cropping. <br />
 
 
 
+###7.Tag Image  
+  
+This feature of the Computer Vision API creates an output of a list of tags based on the contents of the given image. The tags may include objects, living beings, scenery or actions. To resolve the possible ambiguity may be caused by different meanings of a tag in different contexts, the output may include "hints". The API accepts an uploaded image or image URL as an input. [Reference Web Page](https://westus.dev.cognitive.microsoft.com/docs/services/56f91f2d778daf23d8ec6739/operations/56f91f2e778daf14a499e1ff)  
+**Example:**<br>
+![Example Image for Tag Image](https://portalstoragewuprod2.azureedge.net/media/Default/Documentation/Computer-vision/Images/house_yard.jpg)<br>
+**Returned Json:**<br>
+`{
+  "tags": [`<br>`
+    {
+      "name": "grass",
+      "confidence": 0.9999997615814209
+    },`<br>`
+    {
+      "name": "outdoor",
+      "confidence": 0.99997067451477051
+    },`<br>`
+    {
+      "name": "sky",
+      "confidence": 0.99928975105285645
+    },`<br>`
+    {
+      "name": "building",
+      "confidence": 0.99646323919296265
+    },`<br>`
+    {
+      "name": "house",
+      "confidence": 0.99279803037643433
+    },`<br>`
+    {
+      "name": "lawn",
+      "confidence": 0.82268029451370239
+    },`<br>`
+    {
+      "name": "green",
+      "confidence": 0.64122253656387329
+    },`<br>`
+    {
+      "name": "residential",
+      "confidence": 0.31403225660324097
+    }
+  ],`<br>`
+  "requestId": "1ad0e45e-b7b4-4be3-8042-53be96103337",
+  "metadata": {
+    "width": 400,
+    "height": 400,
+    "format": "Jpeg"
+  }
+}`
+
 
 
