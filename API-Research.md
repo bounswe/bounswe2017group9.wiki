@@ -110,3 +110,36 @@ Is Adult Content	`False`
 Adult Score	`0.02240837551653385`
 
 Accent Color   ` #8A8E3D`
+
+### 2. Describe Image
+
+### 3. Get Thumbnail
+
+This operation provides a thumbnail image. User specifies the width and height. By default, the service determines 
+smart cropping for the image. The request method is POST. On the other hand, if the request is successful , the response has the thumbnail image binary. Otherwise, the reponse has the error code and an error message. <br />
+The error code could be : <br />
+* InvalidImageUrl
+* InvalidImageFormat
+* InvalidImageSize
+* InvalidThumbnailSize
+* NotSupportedImage
+* FailToProcess
+* TimeOut
+* InternalServerError   <br />
+
+**Request parameters** <br />
+
+**width number** <br />
+Width of the thumbnail. It must be between 1 and 1024. <br />
+
+**height number** <br />
+Height of the thumbnail. It must be between 1 and 1024.  <br />
+
+**smartCropping (optional)**  <br />
+Boolean flag for enabling smart cropping. <br />
+
+
+
+
+
+
