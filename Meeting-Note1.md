@@ -16,7 +16,7 @@ Mehmet Akif Yücel <br />
 
 ###Before Meeting:
 * A Whatsapp group was created.
-* Group communicator was choosen. (Efehan Atıcı)
+* Group communicator was chosen. (Efehan Atıcı)
 * Deciding on a which API we choose for our assignment.
 * Arrangement of meeting time.
 
