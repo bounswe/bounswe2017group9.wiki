@@ -115,8 +115,8 @@ Accent Color   ` #8A8E3D`
 
 ### 3. Get Thumbnail
 
-This operation provides a thumbnail image. User specifies the width and height. By default, the service determines 
-smart cropping for the image. The request method is POST. On the other hand, if the request is successful , the response has the thumbnail image binary. Otherwise, the reponse has the error code and an error message. <br />
+This operation provides a thumbnail image. User specifies the width and the height. By default, the service determines 
+smart cropping for the image. The request method is HTTP POST. On the other hand, if the request is successful , the response has the thumbnail image binary. Otherwise, the reponse has the error code and an error message. <br />
 The error code could be : <br />
 * InvalidImageUrl
 * InvalidImageFormat
