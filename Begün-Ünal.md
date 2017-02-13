@@ -1,6 +1,6 @@
 I am a junior Computer Engineering student at Boğaziçi University.
 
-**Contact:**>
+**Contact:**
 
-begununal@gmail.com>
-begunal@hotmail.com
+*begununal@gmail.com
+*begunal@hotmail.com
