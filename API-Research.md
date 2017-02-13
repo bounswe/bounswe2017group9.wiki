@@ -5,11 +5,11 @@ APIs often come in the form of a library that includes specifications for routin
 
 As an example, let's think about an application with and without API
 
-Without API: An app finds current weather in London by opening "http://www.weather.com/" and reading the webpage like a human does, interpreting the content. That process is waste of time and not stable. 
+**Without API:** An app finds current weather in London by opening "http://www.weather.com/" and reading the webpage like a human does, interpreting the content. That process is waste of time and not stable. 
 
-With API: An app finds the current weather in London by sending a message to the "weather.com" API (in a structured format like JSON). The "weather.com" API then replies with a structured response (generally in XML or JSON format).
+**With API:** An app finds the current weather in London by sending a message to the "weather.com" API (in a structured format like JSON). The "weather.com" API then replies with a structured response (generally in XML or JSON format).
 
-In this research, we will specifically look at Microsoft Computer Vision API.
+In this research, we will specifically look at `Microsoft Computer Vision API`.
 
 ***
 ## Microsoft Computer Vision API
