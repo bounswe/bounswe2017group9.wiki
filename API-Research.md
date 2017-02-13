@@ -27,4 +27,86 @@ Let's look at some capabilities that Microsoft Computer Vision API has.
 * Flag adult content.
 * Crop photos to be used as thumbnails.
 
+Mainly, the API has 7 main functions which are : <br>
+1. Analyze Image <br>
+2. Describe Image <br>
+3. Get Thumbnail <br>
+4. List Domain Specific Models <br>
+5. OCR <br>
+6. Recognize Domain Specific Content <br>
+7. Tag Image <br>
 
+Now, we will dive into these functions in detail.
+
+### 1. Analyze Image 
+
+Humans and computers look at images in different point of view than each other. According to computers, images contains just 0s and 1s but humans can classify an image with so many adjectives and nouns. It would be great if computers can also classify an image in such a way that humans do. Now, it’s possible with Microsoft Computer Vision API.
+
+One of the most important features of Microsoft Computer Vision API is analyzing an image like humans do. 
+
+Let’s look at how to analyze an image with the help of this API.
+
+The API works like a web-service. It accepts some HTTP POST methods, and some HTTP GET methods. Thanks to this logic, all of its capabilities can be used in any platform that supports HTTP protocol.(Android,iOS,.NET and so on).
+
+There are two input methods supported by the API:
+1. Uploading an image
+2. Specifying an image URL.
+
+Other than image, some optional parameters can be used in request in order to do some specific analysis on the image.
+
+These optional features are :
+
+`visualFeatures (optional)`
+`string`
+A string indicating what visual feature types to return. Multiple values should be comma-separated. 
+Valid visual feature types include: 
+**Categories** - categorizes image content according to a taxonomy defined in documentation.
+**Tags** - tags the image with a detailed list of words related to the image content.
+**Description** - describes the image content with a complete English sentence.
+**Faces** - detects if faces are present. If present, generate coordinates, gender and age.
+**ImageType** - detects if image is clipart or a line drawing.
+**Color** - determines the accent color, dominant color, and whether an image is black&white.
+**Adult** - detects if the image is pornographic in nature (depicts nudity or a sex act). Sexually suggestive content is also detected.
+
+`details (optional)`
+`string`
+A string indicating which domain-specific details to return. Multiple values should be comma-separated. 
+Valid visual feature types include: 
+**Celebrities** - identifies celebrities if detected in the image.
+
+`language (optional)`
+`string`
+A string indicating which language to return. The service will return recognition results in specified language. If this parameter is not specified, the default value is "en".
+Supported languages:
+en - English, Default.
+zh - Simplified Chinese.
+
+Let’s say we just upload an image to see what kind of information will be given. 
+
+Our demo picture is :
+
+![](http://sportistan.com/uplimages/n_2599_forvet.jpg)
+
+A successful response will be returned in JSON. If the request failed, the HTTP response will contain an error code and a message.
+
+And the response JSON object is : 
+
+Description	`{ "type": 0, "captions": [ { "text": "a group of men on a field playing football", "confidence": 0.512634270090305 } ] }`
+
+Tags	`[ { "name": "grass", "confidence": 0.9999828338623047 }, { "name": "soccer", "confidence": 0.99933260679245, "hint": "sport" }, { "name": "person", "confidence": 0.9882494211196899 }, { "name": "ball", "confidence": 0.9792303442955017 }, { "name": "field", "confidence": 0.9737612009048462 }, { "name": "playing", "confidence": 0.9512373208999634 }, { "name": "game", "confidence": 0.895845353603363 }, { "name": "player", "confidence": 0.8953617811203003 }, { "name": "match", "confidence": 0.43034347891807556 }, { "name": "stadium", "confidence": 0.3435053527355194 } ]`
+
+Image Format	`Jpeg`
+
+Image Dimensions	`560 x 315`
+
+Clip Art Type	`0 Non-clipart`
+
+Line Drawing Type	`0 Non-LineDrawing`
+
+Black & White Image	`False`
+
+Is Adult Content	`False`
+
+Adult Score	`0.02240837551653385`
+
+Accent Color   ` #8A8E3D`
