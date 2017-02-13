@@ -112,6 +112,69 @@ Adult Score	`0.02240837551653385`
 Accent Color   ` #8A8E3D`
 
 ### 2. Describe Image
+This operation generates a description of an image in human readable language with complete sentences. The description is based on a collection of content tags, which are also returned by the operation. More than one description can be generated for each image. 
+Example: We test the image.
+
+![](http://www.w3schools.com/css/img_fjords.jpg)
+
+And result is:
+
+Pragma no-cache
+apim-request-id 12b73710-cd9c-4b2d-a460-cbe655587426
+Strict-Transport-Security max-age=31536000; includeSubDomains; preload
+Cache-Control no-cache
+Date Mon, 13 Feb 2017 130053 GMT
+X-AspNet-Version 4.0.30319
+X-Powered-By ASP.NET
+Content-Length 430
+Content-Type applicationjson; charset=utf-8
+Expires -1
+
+{
+  description {
+    tags [
+      **mountain,**
+      **outdoor,**
+      **nature,**
+      **water,**
+      **view,**
+      **large,**
+      **background,**
+      **seen,**
+      **top,**
+      **floating,**
+      **rocky,**
+      **bird,**
+      **lake,**
+      **plane,**
+      **snow,**
+      **traveling,**
+      **hill,**
+      **boat,**
+      **man,**
+      **river,**
+      **airplane,**
+      **sunset,**
+      **flying,**
+      **ocean**
+    ],
+    captions [
+      {
+        text a view of a mountain range in the water,
+        confidence 0.380320236986679
+      }
+    ]
+  },
+  requestId 12b73710-cd9c-4b2d-a460-cbe655587426,
+  metadata {
+    width 600,
+    height 400,
+    format Jpeg
+  }
+}
+
+
+
 
 ### 3. Get Thumbnail
 
