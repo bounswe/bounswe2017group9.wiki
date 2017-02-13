@@ -204,7 +204,7 @@ Boolean flag for enabling smart cropping. <br />
 
 
 
-###7.Tag Image  
+###7. Tag Image  
   
 This feature of the Computer Vision API creates an output of a list of tags based on the contents of the given image. The tags may include objects, living beings, scenery or actions. To resolve the possible ambiguity may be caused by different meanings of a tag in different contexts, the output may include "hints". The API accepts an uploaded image or image URL as an input. [Reference Web Page](https://westus.dev.cognitive.microsoft.com/docs/services/56f91f2d778daf23d8ec6739/operations/56f91f2e778daf14a499e1ff)  
 **Example:**<br>
