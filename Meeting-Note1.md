@@ -2,7 +2,16 @@
 **Date:** 13.02.2017 - Monday <br />
 **Time:** 12.00 <br />
 **Location:** BM Lounge <br />
-**Attendants:**
+**Attendants:**<br />
+Hilal Dönmez <br/>
+Begün Ünal <br />
+Fatih Güven <br />
+Efehan Atıcı <br />
+Doğa Can Dorum <br />
+Necip Fazıl Ergün <br />
+Emre Kahreman <br />
+İhsan Öztürk <br />
+Mehmet Akif Yücel <br />
 
 
 ###Before Meeting:
