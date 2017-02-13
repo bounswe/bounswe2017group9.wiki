@@ -117,7 +117,7 @@ Example: We test the image.
 
 ![](http://www.w3schools.com/css/img_fjords.jpg)
 
-And successful response will be returned in JSON is the following:
+And successful response returned in JSON is the following:
 
 Pragma no-cache
 apim-request-id 12b73710-cd9c-4b2d-a460-cbe655587426
