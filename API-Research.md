@@ -215,6 +215,35 @@ DSM's also allow you to create powerful model transformations, putting full code
 With 'GET' Http method, 'List Domain Specific Models' operation returns the list of domain-specific models that are supported by the Computer Vision API. 
 Currently, the API only supports one domain-specific model: a celebrity recognizer.
 
+###5. OCR (Optical Character Recognition)
+
+Ocr is a method that allows to convert an image of typed, handwritten and printed text into machine-encoded text. It detects a text in an image and extract the recognized characters into machine usable character stream.
+
+**The supported languages bt OCR:** <br />
+Chinese Simplified, Chinese Traditional, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, and Turkish.
+
+The request method is HTTP POST. Input passed within the POST body.<br/> 
+
+**Supported input methods:** raw image binary or image URL. <br/>
+**Input requirements for Ocr:**<br/>
+Supported image formats: JPEG, PNG, GIF, BMP.<br/>
+The size of the input image must be between 40 x 40 and 32000 x 32000 pixels.<br />
+The image cannot be bigger than 100 megapixels.<br/>
+Image file size must be less than 4MB.<br/>
+
+**Responses for OCR are:**<br/>
+The OCR results in the hierarchy of region/line/word. The results include text, bounding box for regions, lines and words.<br/>
+1. TextAngle - The angle, in degrees, of the detected text with respect to the closest
+horizontal or vertical direction. <br/>
+2. Orientation - Orientation of the text recognized in the image.<br/>
+3. Language - The BCP-47 language code of the text detected in image.<br/>
+4. Regions - An array of objects, where each object represents a region of recognized text.<br/> 
+5. Lines - An array of objects, where each object represents a line of recognized text.<br/>
+6. Words - An array of objects, where each object represents a recognized word.<br/>
+7. BoundingBox - Bounding box of a recognized region, line, or word, depending on the
+parent object.<br/>
+
+**Possible Errors:**InvalidImageUrl, InvalidImageFormat, InvalidImageSize, NotSupportedImage, NotSupportedLanguage, InternalServerError
 
 
 ###7. Tag Image  
