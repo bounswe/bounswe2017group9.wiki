@@ -219,8 +219,8 @@ Currently, the API only supports one domain-specific model: a celebrity recogniz
 
 Ocr is a method that allows to convert an image of typed, handwritten and printed text into machine-encoded text. It detects a text in an image and extract the recognized characters into machine usable character stream.
 
-**The supported languages bt OCR:** <br />
-Chinese Simplified, Chinese Traditional, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, and Turkish.
+**The supported languages by OCR:** <br />
+Chinese Simplified, Chinese Traditional, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, and Turkish.<br/>
 
 The request method is HTTP POST. Input passed within the POST body.<br/> 
 
@@ -233,14 +233,14 @@ Image file size must be less than 4MB.<br/>
 
 **Responses for OCR are:**<br/>
 The OCR results in the hierarchy of region/line/word. The results include text, bounding box for regions, lines and words.<br/>
-1. TextAngle - The angle, in degrees, of the detected text with respect to the closest
+**1. TextAngle** - The angle, in degrees, of the detected text with respect to the closest
 horizontal or vertical direction. <br/>
-2. Orientation - Orientation of the text recognized in the image.<br/>
-3. Language - The BCP-47 language code of the text detected in image.<br/>
-4. Regions - An array of objects, where each object represents a region of recognized text.<br/> 
-5. Lines - An array of objects, where each object represents a line of recognized text.<br/>
-6. Words - An array of objects, where each object represents a recognized word.<br/>
-7. BoundingBox - Bounding box of a recognized region, line, or word, depending on the
+**2. Orientation** - Orientation of the text recognized in the image.<br/>
+**3. Language** - The BCP-47 language code of the text detected in image.<br/>
+**4. Regions** - An array of objects, where each object represents a region of recognized text.<br/> 
+**5. Lines** - An array of objects, where each object represents a line of recognized text.<br/>
+**6. Words** - An array of objects, where each object represents a recognized word.<br/>
+**7. BoundingBox** - Bounding box of a recognized region, line, or word, depending on the
 parent object.<br/>
 
 **Possible Errors:**InvalidImageUrl, InvalidImageFormat, InvalidImageSize, NotSupportedImage, NotSupportedLanguage, InternalServerError
