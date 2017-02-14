@@ -219,19 +219,19 @@ Currently, the API only supports one domain-specific model: a celebrity recogniz
 
 Ocr is a method that allows to convert an image of typed, handwritten and printed text into machine-encoded text. It detects a text in an image and extract the recognized characters into machine usable character stream and is used for search and numerous other purposes ranging from medical records to security and banking. .
 
-**The supported languages by OCR:** <br />
+**The supported languages:** <br />
 Chinese Simplified, Chinese Traditional, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, and Turkish.<br/>
 
 The request method is HTTP POST. Input passed within the POST body.<br/> 
 
 **Supported input methods:** raw image binary or image URL. <br/>
-**Input requirements for Ocr:**<br/>
+**Input requirements for OCR:**<br/>
 Supported image formats: JPEG, PNG, GIF, BMP.<br/>
 The size of the input image must be between 40 x 40 and 32000 x 32000 pixels.<br />
 The image cannot be bigger than 100 megapixels.<br/>
 Image file size must be less than 4MB.<br/>
 
-**Responses for OCR are:**<br/>
+**Responses for OCR:**<br/>
 The OCR results in the hierarchy of region/line/word. The results include text, bounding box for regions, lines and words.<br/>
 **1. TextAngle** - The angle, in degrees, of the detected text with respect to the closest
 horizontal or vertical direction. <br/>
