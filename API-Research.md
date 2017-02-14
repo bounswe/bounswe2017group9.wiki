@@ -217,7 +217,7 @@ Currently, the API only supports one domain-specific model: a celebrity recogniz
 
 ###5. OCR (Optical Character Recognition)
 
-Ocr is a method that allows to convert an image of typed, handwritten and printed text into machine-encoded text. It detects a text in an image and extract the recognized characters into machine usable character stream.
+Ocr is a method that allows to convert an image of typed, handwritten and printed text into machine-encoded text. It detects a text in an image and extract the recognized characters into machine usable character stream and is used for search and numerous other purposes ranging from medical records to security and banking. .
 
 **The supported languages by OCR:** <br />
 Chinese Simplified, Chinese Traditional, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, and Turkish.<br/>
