@@ -5,6 +5,4 @@
 
 
 
-[Linkedin](https://www.linkedin.com/in/emrekahreman)
-
- **E-mail : ekahreman@gmail.com**
+ **Contact : ekahreman@gmail.com**
