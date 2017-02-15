@@ -1,5 +1,6 @@
 ### Project
 * [Project Description](https://github.com/bounswe/bounswe2017group9/wiki/Project-Description)
+* [Communication Plan](https://github.com/bounswe/bounswe2017group9/wiki/Communication-Plan)
 
 ### Project Requirements
 * [Requirements](https://github.com/bounswe/bounswe2017group9/wiki/Requirements)
