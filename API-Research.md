@@ -297,3 +297,8 @@ This feature of the Computer Vision API creates an output of a list of tags base
 
 
 
+***
+
+References:
+
+https://www.microsoft.com/
