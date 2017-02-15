@@ -1,4 +1,6 @@
 # Requirements
+This page will be detailed and categorized later.
+
 
 1. Create pages for upcoming concerts  
   1. Including information on the artist, location, and date  
@@ -29,3 +31,19 @@
   1. Ratings of each concert should be displayed on their individual page  
   2. Comments can be upvoted/downvoted to distinguish between related and unrelated content.  
 8. Web and mobile application support (Android)  
+
+
+
+***
+(This part will be edited)
+
+**1.Functional Requirements**
+
+**2.Non-Functional Requirements**
+2.1 Language
+2.2 Portability
+2.3 Flexibility
+2.4 Reliability
+2.5 Accessibility
+2.6 Performance
+2.7 Security
