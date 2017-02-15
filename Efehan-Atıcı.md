@@ -6,3 +6,4 @@ I am contesting in codeforces.com time to time. Mainly, I use Visual Studio C++.
 
 I am interested in and currently learning Japanese language. I take courses from Mariko Erdoğan as a guest student in Boğaziçi.
 
+E-mail: efehanatici@gmail.com
