@@ -39,11 +39,11 @@ This page will be detailed and categorized later.
 
 **1.Functional Requirements**
 
-**2.Non-Functional Requirements**
-2.1 Language
-2.2 Portability
-2.3 Flexibility
-2.4 Reliability
-2.5 Accessibility
-2.6 Performance
-2.7 Security
+**2.Non-Functional Requirements**<br />
+2.1 Language<br />
+2.2 Portability<br />
+2.3 Flexibility<br />
+2.4 Reliability<br />
+2.5 Accessibility<br />
+2.6 Performance<br />
+2.7 Security<br />
