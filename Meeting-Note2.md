@@ -6,6 +6,8 @@
 
 
 ###Before Meeting:
+* Project description was read carefully by each group member.
+
 ###Meeting Objectives:
 ###Outcomes:
 ###Assignments:
