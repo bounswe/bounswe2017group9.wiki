@@ -35,3 +35,4 @@
 * User part is assigned to Efehan, Hilal, İhsan.
 * System part is assigned to Fatih, Necip, Akif.
 * Non-functional part is assigned to Emre, Begün.
+* All of these assignments should be over until 20.02.2017 midnight. 
