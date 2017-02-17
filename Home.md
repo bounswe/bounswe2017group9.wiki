@@ -13,3 +13,4 @@
 
 ###All Meeting Notes 2017
 * [Meeting Note 1 (February 13)] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note1)
+* [Meeting Note 2 (February 17)] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note2)
