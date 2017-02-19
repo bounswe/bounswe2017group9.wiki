@@ -12,8 +12,12 @@
       * 1.1.2. Registered Users
           * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password.
           * 1.1.2.2 Registered users shall have a profile page.
-
-          * 1.1.2.5 Registered users shall be able to reset their passwords.
+          * 1.1.2.3 Registered users shall edit the profile page.
+          * 1.1.2.4 Registered users shall be able to reset their passwords.
+          * 1.1.2.5 Registered users shall create pages for upcoming concerts.
+          * 1.1.2.6 Registered users shall mark a past concert as "attended”, or as “will attend”  if the concert 
+           date hasn’t arrived yet. 
+         
 
 
 * 1.2. System Requirements
