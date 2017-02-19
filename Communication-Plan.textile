@@ -1,8 +1,8 @@
 This page will be edited later.
-
-| Group9 | Group9 | Group9 | Group9 | Group9 |
-| Group9 | Group9 | Group9 | Group9 | Group9 |
-| Group9 | Group9 | Group9 | Group9 | Group9 |
-| Group9 | Group9 | Group9 | Group9 | Group9 |
-| Group9 | Group9 | Group9 | Group9 | Group9 |
-| Group9 | Group9 | Group9 | Group9 | Group9 |
+			
+| Meeting Type| Purpose | Audience | Place | Delivery Frequency |
+| Customer |To talk with the customers via Piazza | Developers + Customers | Piazza | When required |
+| Customer | To talk about what is expected in the project | Developers + Customers | Boğaziçi University | When needed |
+| Project | To talk about general details,meeting time & place | Developers | Whatsapp | Anytime |
+| Project | To talk about projects tasks and details | Developers | BM Lounge | Weekly |
+| Project | Issue processing | Developers | Github | When needed, mail notification when there is a new issue for the person |
