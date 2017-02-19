@@ -256,19 +256,19 @@ A successful response will be returned in JSON. If the request failed, the respo
 
 Possible Errors:
 
-*InvalidImageUrl 
+*InvalidImageUrl   
 Image URL is badly formatted or not accessible.
 
-*InvalidImageFormat 
+*InvalidImageFormat   
 Input data is not a valid image.
 
-*InvalidImageSize 
+*InvalidImageSize   
 Input image is too large.
 
-*NotSupportedImage 
+*NotSupportedImage   
 Unsupported image, e.g. child pornography.
 
-*BadArgument 
+*BadArgument   
 Unsupported domain-specific model.
 
 ###7. Tag Image  
