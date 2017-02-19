@@ -1,12 +1,12 @@
 # Requirements
-
+``
 
 ## **1.Functional Requirements**
 
 * 1.1. User Requirements 
       * 1.1.1. Unregistered Users
           * 1.1.1.1 Unregistered users shall register to the system by filling registration form. 
-             * 1.1.1.1.1 Registration form shall include a unique username, and e-mail with password. These are mandatory fields. 
+             * 1.1.1.1.1 Registration form shall include a unique `username`, and `e-mail` with `password`. These are mandatory fields. 
              * 1.1.1.1.2 Registration form should include location of user as non-mandatory field.
           * 1.1.1.2 Unregistered users shall be able to search for upcoming concerts.
       * 1.1.2. Registered Users
@@ -15,7 +15,7 @@
           * 1.1.2.3 Registered users shall edit the profile page.
           * 1.1.2.4 Registered users shall be able to reset their passwords.
           * 1.1.2.5 Registered users shall create pages for upcoming concerts.
-          * 1.1.2.6 Registered users shall mark a past concert as "attended”, or as “will attend”  if the concert 
+          * 1.1.2.6 Registered users shall mark a past concert as `attended`, or as `will attend`  if the concert 
            date hasn’t arrived yet. 
          
 
