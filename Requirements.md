@@ -1,5 +1,5 @@
 # Requirements
-This page will be detailed and categorized later.
+
 
 ## **1.Functional Requirements**
 
