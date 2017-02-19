@@ -1,5 +1,5 @@
 # Requirements
-``
+
 
 ## **1.Functional Requirements**
 
@@ -24,13 +24,16 @@
 
 
 ## **2.Non-Functional Requirements**<br />
-2.1 Language<br />
-2.2 Portability<br />
-2.3 Flexibility<br />
-2.4 Reliability<br />
-2.5 Accessibility<br />
-2.6 Performance<br />
-2.7 Security<br />
+* 2.1 Language<br /> 
+      * 2.1.1 User interface shall have English version.
+* 2.2 Portability<br />
+      * 2.2.1 All the system shall have Mobile(Android) and Web version.
+* 2.3 Flexibility<br />
+      * 2.3.1 New features that are requsted by customer should be performed efficiently. 
+* 2.4 Reliability<br />
+* 2.5 Accessibility<br />
+* 2.6 Performance<br />
+* 2.7 Security<br />
 
 References:<br/>
 https://www.tutorialspoint.com/software_engineering/software_requirements.htm <br/>
