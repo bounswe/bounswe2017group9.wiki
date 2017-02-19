@@ -14,15 +14,18 @@ This page will be detailed and categorized later.
   * 3.1. Users shall get notified about concerts that other people attend.
 4. Concert Search Engine
   * 4.1. All the information on concert page shall be considered by search engine.
+    * 4.1.1 Artist name shall be considered.
+    * 4.1.2 Venue name shall be considered.
+    * 4.1.3 Date of the concert shall be considered.
   * 4.2. Semantic search using context information from semantic tags shall be included.
     * 4.2.1. Similar genre, similar artist results should show in semantic search.
   * 4.3. Location based search where user can filter concerts according to their location shall be implemented.  
 5. Concert Recommendations
   * 5.1. Information on user’s page to make recommendations shall be used.
-    * 5.1.1. Concert history
-    * 5.1.2. Followed users
-    * 5.1.3. Genre/Band they liked
-    * 5.1.4. Semantic tags
+    * 5.1.1. Concert history of user shall be used.
+    * 5.1.2. Followed users on user's profile page shall be used.
+    * 5.1.3. User's preferred genre/band shall be used.
+    * 5.1.4. Semantic tags associated with user should be used.
 6. User Page Creation
   * 6.1. Location of the user should be included. (By Google Maps API)
   * 6.2. User's preferred genre/music type shall be included.
