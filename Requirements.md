@@ -11,7 +11,9 @@
           * 1.1.1.2 Unregistered users shall be able to search for upcoming concerts.
       * 1.1.2. Registered Users
           * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password.
-          * 1.1.2.2 Registered users shall be able to reset their passwords.
+          * 1.1.2.2 Registered users shall have a profile page.
+
+          * 1.1.2.5 Registered users shall be able to reset their passwords.
 
 
 * 1.2. System Requirements
