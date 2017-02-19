@@ -17,7 +17,10 @@
           * 1.1.2.5 Registered users shall create pages for upcoming concerts.
           * 1.1.2.6 Registered users shall mark a past concert as `attended`, or as `will attend`  if the concert 
            date hasn’t arrived yet. 
-         
+          * 1.1.2.7 Registered users shall follow or unfollow other registered users.
+          * 1.1.2.8 Registered users shall rate the concerts that they attended as 'up-vote' and 'down-vote'.
+          * 1.1.2.9 Registered users shall comment on the concerts that they attended.
+
 
 
 * 1.2. System Requirements
