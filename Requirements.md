@@ -46,3 +46,8 @@ This page will be detailed and categorized later.
 2.5 Accessibility<br />
 2.6 Performance<br />
 2.7 Security<br />
+
+References:<br/>
+https://www.tutorialspoint.com/software_engineering/software_requirements.htm <br/>
+https://www.quora.com/Whats-the-difference-between-user-requirements-and-system-requirements<br/>
+http://www.inf.ed.ac.uk/teaching/courses/ip/CS2Ah0405-SoftwareRequirements.pdf
