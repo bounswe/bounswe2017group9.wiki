@@ -10,6 +10,7 @@
              * 1.1.1.1.2 Registration form should include location which is non-mandatory fields.
       * 1.1.2. Registered Users
           * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password.
+          * 1.1.2.2 Registered users shall be able to reset their passwords.
 
 
 * 1.2. System Requirements
