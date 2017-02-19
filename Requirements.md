@@ -31,9 +31,13 @@
 * 2.3 Flexibility<br />
       * 2.3.1 New features that are requsted by customer should be performed efficiently. 
 * 2.4 Reliability<br />
+      * 2.4.1 All the system shall be able to backed up everyday.
 * 2.5 Accessibility<br />
+      * 2.5.1 The system shall be able to work 7 days 24 hours.
 * 2.6 Performance<br />
+      * 2.6.1 (this part will be detailed later)
 * 2.7 Security<br />
+      * 2.7.1 User's password and information shall be properly protected.
 
 References:<br/>
 https://www.tutorialspoint.com/software_engineering/software_requirements.htm <br/>
