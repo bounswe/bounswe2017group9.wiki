@@ -245,6 +245,31 @@ parent object.<br/>
 
 **Possible Errors:**InvalidImageUrl, InvalidImageFormat, InvalidImageSize, NotSupportedImage, NotSupportedLanguage, InternalServerError
 
+###6.Recognize Domain Specific Content 
+
+This operation recognizes content within an image by applying a domain-specific model. The list of domain-specific models that are supported by the Computer Vision API can be retrieved using the /models GET request. Currently, the API only provides a single domain-specific model: celebrities. 
+
+Two input methods are supported -- (1) Uploading an image or (2) specifying an image URL.
+
+
+A successful response will be returned in JSON. If the request failed, the response will contain an error code and a message to help understand what went wrong.
+
+Possible Errors:
+
+*InvalidImageUrl 
+Image URL is badly formatted or not accessible.
+
+*InvalidImageFormat 
+Input data is not a valid image.
+
+*InvalidImageSize 
+Input image is too large.
+
+*NotSupportedImage 
+Unsupported image, e.g. child pornography.
+
+*BadArgument 
+Unsupported domain-specific model.
 
 ###7. Tag Image  
   
