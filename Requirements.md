@@ -30,6 +30,7 @@
              * 1.2.1.2.1 Registration form shall request a unique `username`, and `e-mail` with `password`.
              * 1.2.1.2.2 Registration form shall let users have an option to enter `location information`.
           * 1.2.1.3 The system shall let users reset his/her `password` by requesting their `username`/`e-mail address`.
+          * 1.2.1.4 The system should let users integrate their other social media accounts such as Facebook,Twitter,Google+.
       * 1.2.2. Managing Account
           * 1.2.2.1 The system shall let users change their `username`, `e-mail address`, `password` and `location information`.
           * 1.2.2.2 The system shall let users edit their profile page.
