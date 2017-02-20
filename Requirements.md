@@ -6,8 +6,8 @@
 * 1.1. User Requirements 
       * 1.1.1. Unregistered Users
           * 1.1.1.1 Unregistered users shall register to the system by filling registration form. 
-             * 1.1.1.1.1 Registration form shall include a unique `username`, and `e-mail` with `password`. These are mandatory fields. 
-             * 1.1.1.1.2 Registration form should include location of user as non-mandatory field.
+             * 1.1.1.1.1 Unregistered users shall confront a registration form requesting `username`, `e-mail` and `password`. 
+             * 1.1.1.1.2 Unregistered users shall have the option of entering location information on the registration form.
           * 1.1.1.2 Unregistered users shall be able to search for upcoming concerts.
       * 1.1.2. Registered Users
           * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password.
