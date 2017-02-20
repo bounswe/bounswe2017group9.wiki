@@ -58,7 +58,7 @@
       * 1.2.9. Marking
          * 1.2.9.1 The system shall let users mark a concert as `attended` or `will attend`.
       * 1.2.10. Searching
-         * 1.2.10.1 The system shall let users search for concert or users.
+         * 1.2.10.1 The system shall let users search for concerts or users.
          * 1.2.10.2 The results of a search shall based on `concert name`, `username`, `artist`, `location`, `date` or `semantic tag` informations which are related to the given input.
              * 1.2.10.2.1 The system shall include `semantic tags` to the search which can be artist, location and genre information related to the given input.
          * 1.2.10.3 The system shall let users make a location based search.
