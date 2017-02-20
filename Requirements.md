@@ -73,6 +73,7 @@
       * 2.1.1 User interface shall have English version.
 * 2.2 Portability<br />
       * 2.2.1 All the system shall have Mobile(Android) and Web version.
+      * 2.2.2 The location should be provided by Google Maps API.
 * 2.3 Flexibility<br />
       * 2.3.1 New features that are requsted by customer should be performed efficiently. 
       * 2.3.2 The system shall be coded in a readable way and commented properly.
