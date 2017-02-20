@@ -66,7 +66,7 @@
          * 1.2.11.1 The system shall provide recommendations to the users based on their concert history, location information, musical interests and the users they follow.
              * 1.2.11.1.1 The system shall recommend the concerts having common `semantic tags` with the mentioned recommendations above.
       * 1.2.12. Notifying
-         * 1.2.12.1 The system shall give notificatins to users when the users who they follow mark a concert as `will attend`.
+         * 1.2.12.1 The system shall give notifications to users when the users who they follow mark a concert as `will attend`.
 
 ## **2.Non-Functional Requirements**<br />
 * 2.1 Language<br /> 
