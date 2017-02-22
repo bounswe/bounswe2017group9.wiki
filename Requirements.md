@@ -78,14 +78,16 @@
 * 2.3 Flexibility<br />
       * 2.3.1 New features that are requsted by customer should be performed efficiently. 
       * 2.3.2 The system shall be coded in a readable way and commented properly.
+        * 2.3.2.1 Each person who starts the contribute the project shall be able to understand what was done.
 * 2.4 Reliability<br />
       * 2.4.1 All the system shall be able to backed up everyday.
 * 2.5 Accessibility<br />
-      * 2.5.1 The system shall be able to work 7 days 24 hours.
-* 2.6 Performance<br />
-      * 2.6.1 (this part will be detailed later)
-* 2.7 Security<br />
+      * 2.5.1 The system shall be able to work 7 days 24 hours except some updates and system problems.
+      * 2.5.2 Situations that cause problems shall be handled in at most 1 hour. 
+* 2.6 Security<br />
       * 2.7.1 User's password and information shall be properly protected.
+         * 2.7.1.1 Users shall have at least 8 characters in their passwords.
+         * 2.7.1.2 Users shall have at least 1 numeric, 1 special character and 1 letter in their passwords.
 
 References:<br/>
 https://www.tutorialspoint.com/software_engineering/software_requirements.htm <br/>
