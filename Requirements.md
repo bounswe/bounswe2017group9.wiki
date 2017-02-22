@@ -12,14 +12,13 @@
       * 1.1.2. Registered Users
           * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password.
           * 1.1.2.2 Registered users shall have a profile page.
-          * 1.1.2.3 Registered users shall edit the profile page.
+          * 1.1.2.3 Registered users shall be able to edit the profile page.
           * 1.1.2.4 Registered users shall be able to reset their passwords.
-          * 1.1.2.5 Registered users shall create pages for upcoming concerts.
-          * 1.1.2.6 Registered users shall mark a past concert as `attended`, or as `will attend`  if the concert 
-           date hasn’t arrived yet. 
-          * 1.1.2.7 Registered users shall follow or unfollow other registered users.
-          * 1.1.2.8 Registered users shall rate the concerts that they attended as 'up-vote' and 'down-vote'.
-          * 1.1.2.9 Registered users shall comment on the concerts that they attended.
+          * 1.1.2.5 Registered users shall be able to create pages for upcoming concerts.
+          * 1.1.2.6 Registered users shall be able to mark a past concert as `attended`, or as `will attend`  if the concert date hasn’t arrived yet. 
+          * 1.1.2.7 Registered users shall be able to follow or unfollow other registered users.
+          * 1.1.2.8 Registered users shall be able to rate the concerts that they attended as 'up-vote' and 'down-vote'.
+          * 1.1.2.9 Registered users shall be able to comment on the concerts that they attended.
 
 
 
@@ -77,13 +76,14 @@
       * 2.2.2 The location should be provided by Google Maps API.
 * 2.3 Flexibility<br />
       * 2.3.1 New features that are requsted by customer should be performed efficiently. 
-      * 2.3.2 The system shall be coded in a readable way and commented properly.
-        * 2.3.2.1 Each person who starts the contribute the project shall be able to understand what was done.
+      * 2.3.2 The system shall be documented in a readable way and codes shall be commented properly.
+        * 2.3.2.1 Each person who starts to contribute the project shall be able to understand what was done.
 * 2.4 Reliability<br />
       * 2.4.1 All the system shall be able to backed up everyday.
 * 2.5 Accessibility<br />
       * 2.5.1 The system shall be able to work 7 days 24 hours except some updates and system problems.
       * 2.5.2 Situations that cause problems shall be handled in at most 1 hour. 
+      * 2.5.3 Waiting time for any page shall be at most 1 second.    
 * 2.6 Security<br />
       * 2.7.1 User's password and information shall be properly protected.
          * 2.7.1.1 Users shall have at least 8 characters in their passwords.
