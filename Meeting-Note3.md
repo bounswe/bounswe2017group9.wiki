@@ -29,6 +29,6 @@
 
 ###Assignments:
 * The arrangement of communication plan is assigned to Doğa Can Dorum until 27.02.2017 midnight.
-* Mockups are divided into two groups.
+* Mockups are divided into two groups. Its deadline is 27.02.2017 midnight.
        * Web-Mockup is assigned to Emre, Begün, Necip, Efehan, İhsan. 
        * Mobil-Mockup is assigned to Hilal, Fatih, Akif, Doğa Can.
