@@ -8,6 +8,9 @@
 ### Meeting Notes
 * [Meeting Note 1] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note1)
 * [Meeting Note 2] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note2)
+* [Meeting Note 3] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note3)
+
+
 
 ### Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group9/wiki/API-Research)
