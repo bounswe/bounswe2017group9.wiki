@@ -22,10 +22,12 @@
 
 ###Outcomes:
 * Communication plan should be edited and arranged. (Glossary part needs revision)
+* Group members decided on a scenario about mockups.
 * Mockups are divided into two groups.
       * Web-Mockups
       * Mobile-Mockups  
 * The deadline of communication plan and Mockups is 27.02.2017 midnight.
+
 
 ###Assignments:
 * The arrangement of communication plan is assigned to Doğa Can Dorum until 27.02.2017 midnight.
