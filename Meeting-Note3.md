@@ -17,7 +17,18 @@
 * Each group member has knowledge about MOCKUP.
 
 ###Meeting Objectives:
+* The lack of communication plan should be eliminated.
+* There should be some assignments in terms of MOCKUP.  
 
 ###Outcomes:
+* Communication plan should be edited and arranged. 
+* Mockups are divided into two groups.
+      * Web-Mockups
+      * Mobile-Mockups  
+* The deadline of commonication plan and MOCKUP's is 27.02.2017 midnight.
 
 ###Assignments:
+* The arrangement of communication plan is assigned to Doğa Can Dorum until 27.02.2017 midnight.
+* MOCKUP's are divided into two groups.
+       * Web-Mockup is assigned to Emre, Begün, Necip, Efehan, İhsan. 
+       * Mobil-Mockup is assigned to Hilal, Fatih, Akif, Doğa Can.
