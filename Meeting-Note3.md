@@ -1,7 +1,7 @@
 ##MEETING NOTE 3 (February 23)
 **Date:** 23.02.2017 - Thursday <br />
 **Time:** 17.00 <br />
-**Location:** BM Lounge <br />
+**Location:** BM Lounge & Study <br />
 **Attendants:**<br />
 * Hilal Dönmez
 * Begün Ünal
@@ -21,7 +21,7 @@
 * There should be some assignments in terms of MOCKUP.  
 
 ###Outcomes:
-* Communication plan should be edited and arranged. 
+* Communication plan should be edited and arranged. (Glossary part needs revision)
 * Mockups are divided into two groups.
       * Web-Mockups
       * Mobile-Mockups  
