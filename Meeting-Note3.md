@@ -3,7 +3,15 @@
 **Time:** 17.00 <br />
 **Location:** BM Lounge <br />
 **Attendants:**<br />
-
+* Hilal Dönmez
+* Begün Ünal
+* Fatih Güven
+* Efehan Atıcı
+* Doğa Can Dorum
+* Necip Fazıl Ergün
+* Emre Kahreman
+* İhsan Öztürk
+* Mehmet Akif Yücel
 
 ###Before Meeting:
 * Each group member has knowledge about MOCKUP.
