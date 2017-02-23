@@ -2,10 +2,9 @@
 * [Project Description](https://github.com/bounswe/bounswe2017group9/wiki/Project-Description)
 * [Communication Plan](https://github.com/bounswe/bounswe2017group9/wiki/Communication-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2017group9/wiki/Requirements)
-
-### Mockups
-* [Web Mockups](https://github.com/bounswe/bounswe2017group9/wiki/Web-Mockup)
-* [Mobile Mockups](https://github.com/bounswe/bounswe2017group9/wiki/Mobile-Mockup)
+* Mockups
+  * [Web Mockups](https://github.com/bounswe/bounswe2017group9/wiki/Web-Mockup)
+  * [Mobile Mockups](https://github.com/bounswe/bounswe2017group9/wiki/Mobile-Mockup)
 
 ### Meeting Notes
 * [Meeting Note 1] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note1)
