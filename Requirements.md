@@ -8,11 +8,13 @@
           * 1.1.1.1 Unregistered users shall register to the system by filling registration form. 
              * 1.1.1.1.1 Unregistered users shall confront a registration form requesting `username`, `e-mail` and `password`. 
              * 1.1.1.1.2 Unregistered users shall have the option of entering location information on the registration form.
-          * 1.1.1.2 Unregistered users shall be able to search for upcoming concerts and past concerts.
-          * 1.1.1.3 Unregistered users shall be able to view upcoming concerts and past concerts.
-          * 1.1.1.4 Unregistered users shall be able to view the comments.
+          * 1.1.1.2 Unregistered users shall be able to register to the system with social media accounts such as Facebook, Twitter, Google+.
+          * 1.1.1.3 Unregistered users shall  search for upcoming concerts and past concerts.
+          * 1.1.1.4 Unregistered users shall  view upcoming concerts and past concerts.
+          * 1.1.1.5 Unregistered users shall  view the comments.
       * 1.1.2. Registered Users
-          * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password.
+          * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password or social media accounts such as Facebook, Twitter, Google+.
+          
           * 1.1.2.2 Registered users shall have a profile page.
               * 1.1.2.2.1 The profile page shall have the information of the concerts which the registered user will attend.
               * 1.1.2.2.2 The profile page shall have the comments of the registered user about concerts.
