@@ -27,7 +27,7 @@
 
 * **Comment**: Sharing opinions about the concerts, artists and our system.
 
-* **Recommendatio**n: Notifying a user about concerts that he/she can like. 
+* **Recommendation**: Notifying a user about concerts that he/she can like. 
 
 * **Searching**: A part of the system that registred/unregistred users are able to find their interests by typing it.
  
