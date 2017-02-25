@@ -17,6 +17,8 @@
 
 * **Login/Sign in** : Entering the system with using username and password.
 
+* **Registration form**: A page that unregistred user sign up to the system with providing username, password and some personal informations.
+
 * **Profile page**: A page of a registered user where he/she could set her/his concert preferences and add/update personal information. Photos, sharings and comments may be included in the profile.
 
 * **Genre**: Musical preference like rap, rock, pop, jazz.
