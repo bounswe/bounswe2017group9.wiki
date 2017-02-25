@@ -74,7 +74,7 @@ editing profil page, voting concerts etc.
 
 
 
-* 1.2. System Requirements **(Needs Revision)**  
+* 1.2. System Requirements
       * 1.2.1. Signing In/Up  
           * 1.2.1.1 The system shall let users sign in by providing their `username`/`e-mail address` and `password`.
           * 1.2.1.2 The system shall let users register by filling registration form.
