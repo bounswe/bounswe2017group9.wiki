@@ -3,8 +3,8 @@
 1) Unregistred user will see a page like this when he/she joins the website 
 ![](http://i.hizliresim.com/ojz2Ek.png)
 
-3) Registred User's Homepage
+2) Registred User's Homepage
 ![](http://i.hizliresim.com/LyozEa.png)
 
-2) User profile page.
+3) User profile page.
 ![](https://hey.s-ul.eu/tOpHbeA7)
