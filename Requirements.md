@@ -6,14 +6,14 @@
 * **Android**: Mobil application creation service.
 
 * **Users**: The people who will use the system.
-	* **Unregistred User**: A person who enters the website and have limited access.
+	* **Unregistred User**: A person who enters the system and have limited access.
 	* **Registered User**: A person who have created their accounts and use the system.
 
 * **Username**: A unique sequence of characters used to identify a user or an email address.
 
 * **Sign up**: Providing an e-mail and a password and in return being accepted by the system as a registered user. Registered users have privilage interfere with the content on the system.
 
-* **Login/Sign in** : Entering the website with using username and password.
+* **Login/Sign in** : Entering the system with using username and password.
 
 * **Password**: A secret series of characters that enables a user to access his/her own account. The password helps ensure that unauthorized users do not access the that account. In addition, data files and programs may require a password.
 
@@ -25,7 +25,7 @@
 
 * **Rating**: Evaluating or voting concerts/artists by registered users.
 
-* **Comment**: Sharing opinions about the concerts, artists and website.
+* **Comment**: Sharing opinions about the concerts, artists and our system.
 
 * **Recommendatio**n: Notifying a user about concerts that he/she can like. 
 
