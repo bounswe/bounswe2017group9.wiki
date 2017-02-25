@@ -109,11 +109,11 @@ editing profil page, voting concerts etc.
       * 1.2.9. Marking
          * 1.2.9.1 The system shall let users mark a concert as `attended` or `will attend`.
       * 1.2.10. Searching
-         * 1.2.10.1 The system shall let users search for concerts or users.
+         * 1.2.10.1 The system shall let users search and advanced search for concerts or users.
          * 1.2.10.2 The results of a search shall based on `concert name`, `username`, `artist`, `location`, `date` or `semantic tag` informations which are related to the given input.
-         * 1.2.10.3 The system shall let users advanced search for concerts with giving more than one input. 
-             * 1.2.10.2.1 The system shall include `semantic tags` to the search which can be artist, location and genre information related to the given input.
-         * 1.2.10.3 The system shall let users make a location based search.
+            * 1.2.10.2.1 The system shall include `semantic tags` to the search which can be artist, location and genre information related to the given input.
+            * 1.2.10.2.2 The system shall be able to search from more than one given inputs and it may include time intervals.
+         
       * 1.2.11. Recommending
          * 1.2.11.1 The system shall provide recommendations to the users based on their concert history, location information, musical interests and the users they follow.
              * 1.2.11.1.1 The system shall recommend the concerts having common `semantic tags` with the mentioned recommendations above.
