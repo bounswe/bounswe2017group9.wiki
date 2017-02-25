@@ -22,13 +22,13 @@
 * **Profile page**: A page of a registered user where he/she could set her/his concert preferences and add/update personal information. Photos, sharings and comments may be included in the profile.
 
 * **Account**: A record in the system that is used by the registred users to create new concerts, make comments,
-editing profil page, voting concerts etc.**
+editing profil page, voting concerts etc.
 
 * **Genre**: Musical preference like rap, rock, pop, jazz.
 
 * **Location**: Place that concerts will be organized or a place around the user. 
 
-* **Vote**: Evaluation criterion that may be points between 1 and 10, or just like/unlike.
+* **Vote**: Evaluation criterion that may be points between 0 and 10.
 
 * **Rating**: Evaluating or voting concerts/artists by registered users.
 
@@ -107,11 +107,13 @@ editing profil page, voting concerts etc.**
          * 1.2.7.3 The system shall show the previously written comments with respect to the descending number of given votes.
       * 1.2.8. Rating 
          * 1.2.8.1 The system shall let the users who have been marked a concert as `attended` rate the mentioned concert.
+         * 1.2.8.2 The system shall let the users rate the concerts as a number between 0-10.
       * 1.2.9. Marking
          * 1.2.9.1 The system shall let users mark a concert as `attended` or `will attend`.
       * 1.2.10. Searching
          * 1.2.10.1 The system shall let users search for concerts or users.
          * 1.2.10.2 The results of a search shall based on `concert name`, `username`, `artist`, `location`, `date` or `semantic tag` informations which are related to the given input.
+         * 1.2.10.3 The system shall let users advanced search for concerts with giving more than one input. 
              * 1.2.10.2.1 The system shall include `semantic tags` to the search which can be artist, location and genre information related to the given input.
          * 1.2.10.3 The system shall let users make a location based search.
       * 1.2.11. Recommending
