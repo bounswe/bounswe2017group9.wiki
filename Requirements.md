@@ -128,6 +128,7 @@ editing profil page, voting concerts etc.
       * 2.2.2 The location should be provided by Google Maps API.
 * 2.3 Flexibility<br />
       * 2.3.1 New features that are requsted by customer should be performed efficiently. 
+            * 2.3.1.1 Some feautures that are not part of the system like buying tickets to the concerts shall be implemented without so much effort when the customer wants to entegrate them to the system.
       * 2.3.2 The system shall be documented in a readable way and codes shall be commented properly.
         * 2.3.2.1 Each person who starts to contribute the project shall be able to understand what was done.
 * 2.4 Reliability<br />
