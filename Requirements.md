@@ -16,7 +16,7 @@
           * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password or social media accounts such as Facebook, Twitter, Google+.
           
           * 1.1.2.2 Registered users shall have a profile page.
-              * 1.1.2.2.1 The profile page shall have the information of the concerts which the registered user will attend.
+              * 1.1.2.2.1 The profile page shall have the information of the concerts which the registered user will attend and attended.
               * 1.1.2.2.2 The profile page shall have the comments of the registered user about concerts.
               * 1.1.2.2.3 The profile page shall have the information of concerts which the registered user commented about.
               * 1.1.2.2.4 The profile page shall be able to the information of concerts which the registered user rated.
