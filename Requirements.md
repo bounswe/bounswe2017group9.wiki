@@ -43,7 +43,7 @@
               * 1.1.2.2.1 The profile page shall have the information of the concerts which the registered user will attend and attended.
               * 1.1.2.2.2 The profile page shall have the comments of the registered user about concerts.
               * 1.1.2.2.3 The profile page shall have the information of concerts which the registered user commented about.
-              * 1.1.2.2.4 The profile page shall be able to the information of concerts which the registered user rated.
+              * 1.1.2.2.4 The profile page shall have the information of concerts which the registered user rated.
           * 1.1.2.3 Registered users shall be able to edit the profile page.
           * 1.1.2.4 Registered users shall be able to reset their passwords.
           * 1.1.2.5 Registered users shall be able to create pages for upcoming concerts.
