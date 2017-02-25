@@ -28,9 +28,7 @@ editing profil page, voting concerts etc.
 
 * **Location**: Place that concerts will be organized or a place around the user. 
 
-* **Vote**: Evaluation criterion that may be points between 0 and 10.
-
-* **Rating**: Evaluating or voting concerts/artists by registered users.
+* **Rating/Vote**: Evaluating concerts/artists by registered users.
 
 * **Comment**: Sharing opinions about the concerts, artists and our system.
 
