@@ -11,11 +11,11 @@
 
 * **Username**: A unique sequence of characters used to identify a user or an email address.
 
+* **Password**: A secret series of characters that enables a user to access his/her own account. The password helps ensure that unauthorized users do not access the that account. In addition, data files and programs may require a password.
+
 * **Sign up**: Providing an e-mail and a password and in return being accepted by the system as a registered user. Registered users have privilage interfere with the content on the system.
 
 * **Login/Sign in** : Entering the system with using username and password.
-
-* **Password**: A secret series of characters that enables a user to access his/her own account. The password helps ensure that unauthorized users do not access the that account. In addition, data files and programs may require a password.
 
 * **Profile page**: A page of a registered user where he/she could set her/his concert preferences and add/update personal information. Photos, sharings and comments may be included in the profile.
 
