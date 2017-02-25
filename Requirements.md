@@ -28,6 +28,8 @@ editing profil page, voting concerts etc.**
 
 * **Location**: Place that concerts will be organized or a place around the user. 
 
+* **Vote**: Evaluation criterion that may be points between 1 and 10 or just like/unlike.
+
 * **Rating**: Evaluating or voting concerts/artists by registered users.
 
 * **Comment**: Sharing opinions about the concerts, artists and our system.
@@ -49,9 +51,9 @@ editing profil page, voting concerts etc.**
              * 1.1.1.1.1 Unregistered users shall confront a registration form requesting `username`, `e-mail` and `password`. 
              * 1.1.1.1.2 Unregistered users shall have the option of entering location information on the registration form.
           * 1.1.1.2 Unregistered users shall be able to register to the system with social media accounts such as Facebook, Twitter, Google+.
-          * 1.1.1.3 Unregistered users shall  search for upcoming concerts and past concerts.
-          * 1.1.1.4 Unregistered users shall  view upcoming concerts and past concerts.
-          * 1.1.1.5 Unregistered users shall  view the comments.
+          * 1.1.1.3 Unregistered users shall be able to search for upcoming concerts and past concerts.
+          * 1.1.1.4 Unregistered users shall be able to view upcoming concerts and past concerts.
+          * 1.1.1.5 Unregistered users shall be able to view the comments.
       * 1.1.2. Registered Users
           * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password or social media accounts such as Facebook, Twitter, Google+.
           
@@ -95,7 +97,7 @@ editing profil page, voting concerts etc.**
          * 1.2.4.3 The system shall provide comments (if there are any).
       * 1.2.5. Displaying a Profile Page
          * 1.2.5.1 The system shall provide the concert history of the owner of the profile page.
-         * 1.2.5.2 The system shall provide the concerts that are marked as `will attend` by the owner of the profile page.
+         * 1.2.5.2 The system shall provide the concerts that are marked as `attended` or `will attend` by the owner of the profile page.
          * 1.2.5.3 The system shall provide the `musical interest` information of the owner of the profile page.
       * 1.2.6. Following/Unfollowing a User
          * 1.2.6.1 The system shall provide the option of following/unfollowing users to users.
