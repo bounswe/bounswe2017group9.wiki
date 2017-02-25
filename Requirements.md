@@ -21,6 +21,9 @@
 
 * **Profile page**: A page of a registered user where he/she could set her/his concert preferences and add/update personal information. Photos, sharings and comments may be included in the profile.
 
+* **Account**: A record in the system that is used by the registred users to create new concerts, make comments,
+editing profil page, voting concerts etc.**
+
 * **Genre**: Musical preference like rap, rock, pop, jazz.
 
 * **Location**: Place that concerts will be organized or a place around the user. 
