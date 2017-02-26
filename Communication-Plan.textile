@@ -38,4 +38,4 @@ https://github.com/bounswe/bounswe2017group9
 
 * Whatsapp
 -Group name: 352 GROUP-9 
--Members: All Developers except Kasım Bozdağ 
+-Members: All Developers
