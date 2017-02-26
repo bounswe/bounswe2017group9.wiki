@@ -1,40 +1,39 @@
 ### Glossary
-* **System**: The software project that we are developing.
+* **System**: The social platform software about the musical interests and concerts project that we are developing.
 
 * **Mobile application**: A computer program designed to run on mobile phones.
 
-* **Android**: Mobil application creation service.
+* **Android**: Platform for mobile applications to be able to run on.
 
-* **Users**: The people who will use the system.
-	* **Unregistred User**: A person who enters the system and have limited access.
-	* **Registered User**: A person who have created their accounts and use the system.
+* **Users**: The people who will use the mobile and web applications.
+	* **Unregistred User**: A person who enters the system with limited access.
+	* **Registered User**: A person who have created his/her account and use the application with full access.
 
 * **Username**: A unique sequence of characters used to identify a user or an email address.
 
 * **Password**: A secret series of characters that enables a user to access his/her own account. The password helps ensure that unauthorized users do not access the that account. In addition, data files and programs may require a password.
 
-* **Sign up**: Providing an e-mail and a password and in return being accepted by the system as a registered user. Registered users have privilage interfere with the content on the system.
+* **Sign up**: Providing an e-mail and a password and in return being accepted by the system as a registered user. Registered users have privilege interfere with the content on the system.
 
 * **Login/Sign in** : Entering the system with using username and password.
 
-* **Registration form**: A page that unregistred user sign up to the system with providing username, password and some personal informations.
+* **Registration form**: A page that unregistered user sign up to the system with providing username, password and required personal information.
 
-* **Profile page**: A page of a registered user where he/she could set her/his concert preferences and add/update personal information. Photos, sharings and comments may be included in the profile.
+* **Profile page**: A page of a registered user where he/she could set his/her concert preferences and add/update personal information. Photos, sharing and comments may be included in the profile.
 
-* **Account**: A record in the system that is used by the registred users to create new concerts, make comments,
-editing profil page, voting concerts etc.
+* **Account**: A record in the system that is assigned to every registered user.Registered users with accounts can create new concerts, make comments, edit their profile pages, vote on concerts etc.
 
-* **Genre**: Musical preference like rap, rock, pop, jazz.
+* **Genre**: Categories for identifying music types such as; rap, rock, pop, jazz.
 
 * **Location**: Place that concerts will be organized or a place around the user. 
 
 * **Rating/Vote**: Evaluating concerts/artists by registered users.
 
-* **Comment**: Sharing opinions about the concerts, artists and our system.
+* **Comment**: Sharing opinions about the concerts, artists.
 
 * **Recommendation**: Notifying a user about concerts that he/she can like. 
 
-* **Searching**: A part of the system that registred/unregistred users are able to find their interests by typing it.
+* **Searching**: A part of the system that registered/unregistered users are able to find their interests by typing it.
  
 * **Semantic Tag**: Tags that have specific meanings for the object that is defined.
 
