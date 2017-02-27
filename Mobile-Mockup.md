@@ -1,6 +1,6 @@
 1. **Unregistered User Page** </br>
      
-     1.1. The unregistered user will the page which consists of upcoming and past concerts. Thus, the user can recognize the  concerts which will occur soon or occured in the past. 
+     1.1. The unregistered user will have the page which consists of upcoming and past concerts. Thus, the user can recognize the  concerts which will occur soon or occured in the past. 
      Also, when the user wants to see more details about the concerts, the user can reach the concert page by click the 
      image of the concert. Therefore, the user can obtain the concert page.
     
