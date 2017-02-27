@@ -16,9 +16,9 @@
 ![](https://hey.s-ul.eu/tOpHbeA7)
 
 5) Login Activity.<br><br>
-![](http://dosya.web.tr/OPaYaW)
+![](http://i.hizliresim.com/5goJ9j.png)
 <br> <br>
 
 6) Signup Activity.<br><br>
-![](http://dosya.web.tr/N8GnGw)
+![](http://i.hizliresim.com/ojYvnk.png)
 <br><br>
