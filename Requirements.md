@@ -98,7 +98,8 @@
   
          * 1.2.4.1 The system shall let the registered users write comments about the mentioned concert.
          * 1.2.4.2 The system shall let the registered users up-vote/down-vote the comments about the mentioned concert.
-         * 1.2.4.3 The system shall show the latest comments first.
+         * 1.2.4.3 The system shall show the most up-voted comments as default.
+           * 1.2.4.3.1 The system shall have an option to show the latest comments.
   
       * 1.2.5. Rating  
   
