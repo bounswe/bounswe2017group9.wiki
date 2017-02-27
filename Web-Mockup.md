@@ -1,10 +1,16 @@
 (This page and images will be edited regularly)
 
-1) Unregistred user will see a page like this when he/she joins the website 
+1) Unregistred user will see a page like this when he/she joins the website<br><br>
 ![](http://i.hizliresim.com/ojz2Ek.png)
+<br><br>
 
-2) Registred User's Homepage
+2) Unregistered user will see a page like this when he/she opens a concert page.<br><br>
+[![image](http://i.hizliresim.com/z32D8g.png)](http://hizliresim.com/z32D8g)
+<br><br>
+
+3) Registred User's Homepage<br><br>
 ![](http://i.hizliresim.com/LyozEa.png)
+<br><br>
 
-3) User profile page.
+4) User profile page.<br><br>
 ![](https://hey.s-ul.eu/tOpHbeA7)
