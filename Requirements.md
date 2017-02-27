@@ -103,7 +103,7 @@
   
       * 1.2.5. Rating  
   
-         * 1.2.5.1 The system shall let the users who have been marked a concert as `attended` rate the mentioned concert as a number between 1 to 10.
+         * 1.2.5.1 The system shall let the users who have marked a concert as `attended`, rate the mentioned concert as a number between 1 to 10 where 10 being the highest and 1 being the lowest possible rating.
   
       * 1.2.6. Marking
   
@@ -111,7 +111,7 @@
   
       * 1.2.7. Searching
   
-         * 1.2.7.1 The system shall let users a basic and an advanced search for concerts or users.
+         * 1.2.7.1 The system shall let users conduct a basic and an advanced search for concerts or users.
          * 1.2.7.2 The results of a search shall based on `concert name`, `username`, `artist`, `location`, `date` or `semantic tag` information which are related to the given input.
             * 1.2.7.2.1 The system shall include `semantic tags` to the search which can be artist, location and genre information related to the given input.
             * 1.2.7.2.2 The system shall be able to search from more than one given inputs and it may include time intervals.
@@ -130,9 +130,9 @@
       * 2.2.2 The location should be provided by Google Maps API.
 * 2.3 Flexibility<br />
       * 2.3.1 New features that are requested by customer should be performed efficiently. 
-        * 2.3.1.1 Some features that are not part of the system like buying tickets to the concerts shall be implemented without so much effort when the customer wants to integrate them to the system.
+        * 2.3.1.1 Not yet requested features such as buying tickets to the concerts shall be implemented without much effort when the customer wants to integrate them to the system.
       * 2.3.2 The system shall be documented in a readable way and codes shall be commented properly.
-        * 2.3.2.1 Each person who starts to contribute the project shall be able to understand what was done.
+        * 2.3.2.1 Each person who starts to contribute the project shall inform and explain to other team members about the changes they have made.
 * 2.4 Reliability<br />
       * 2.4.1 All the system shall backed up everyday.
 * 2.5 Accessibility<br />
