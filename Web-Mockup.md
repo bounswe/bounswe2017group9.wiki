@@ -22,3 +22,11 @@
 6) Signup Activity.<br><br>
 ![](http://i.hizliresim.com/ojYvnk.png)
 <br><br>
+
+7) Search Page and Recommendations for User.<br><br> 
+![](http://i.hizliresim.com/p0jvEJ.png)
+<br><br>
+
+8) Notifications of User.<br><br>
+![](http://i.hizliresim.com/QaJ1Qv.png)
+<br><br>
