@@ -42,8 +42,9 @@
 
 ## **1.Functional Requirements**
 
-* 1.1. User Requirements 
-      * 1.1.1. Unregistered Users
+* 1.1. User Requirements  
+      * 1.1.1. Unregistered Users  
+  
           * 1.1.1.1 Unregistered users shall register to the system by filling registration form. 
              * 1.1.1.1.1 Unregistered users shall confront a registration form requesting `username`, `e-mail` and `password`. 
              * 1.1.1.1.2 Unregistered users shall have the option of entering location information on the registration form.
@@ -51,9 +52,9 @@
           * 1.1.1.3 Unregistered users shall be able to search for upcoming concerts and past concerts.
           * 1.1.1.4 Unregistered users shall be able to view upcoming concerts and past concerts.
           * 1.1.1.5 Unregistered users shall be able to view the comments.
-      * 1.1.2. Registered Users
+      * 1.1.2. Registered Users  
+  
           * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password or social media accounts such as Facebook, Twitter, Google+.
-          
           * 1.1.2.2 Registered users shall have a profile page.
               * 1.1.2.2.1 The profile page shall have the information of the concerts which the registered user will attend and attended.
               * 1.1.2.2.2 The profile page shall have the comments of the registered user about concerts.
@@ -68,57 +69,56 @@
           * 1.1.2.7 Registered users shall be able to follow or unfollow other registered users.
           * 1.1.2.8 Registered users shall be able to rate the concerts that they attended as 'up-vote' and 'down-vote'.
           * 1.1.2.9 Registered users shall be able to comment on the concerts that they attended.
+          * 1.1.2.10 Registered users shall be able to add their `musical interests` to their profile page.
+              * 1.1.2.10.1 Musical interests can be artist/band name and genre information.
 
 
-
-* 1.2. System Requirements
-      * 1.2.1. Signing In/Up  
-          * 1.2.1.1 The system shall let users sign in by providing their `username`/`e-mail address` and `password`.
-          * 1.2.1.2 The system shall let users register by filling registration form.
-             * 1.2.1.2.1 Registration form shall request a unique `username`, and `e-mail` with `password`.
-             * 1.2.1.2.2 Registration form shall let users have an option to enter `location information`.
-          * 1.2.1.3 The system shall let users reset his/her `password` by requesting their `username`/`e-mail address`.
-          * 1.2.1.4 The system should let users integrate their other social media accounts such as Facebook,Twitter,Google+.
-      * 1.2.2. Managing Account
-          * 1.2.2.1 The system shall let users change their `username`, `e-mail address`, `password` and `location information`.
-          * 1.2.2.2 The system shall let users edit their profile page.
-             * 1.2.2.2.1 The system shall let users unmark the concerts from their concert history, which were previously has been marked as `attended` or `will attend`.
-             * 1.2.2.2.2 The system shall let users change their `musical interests` which can include artist/band name and genre information.
-      * 1.2.3. Creating a Concert Page
-          * 1.2.3.1 The system shall let users create concert pages by providing `concert name`, `artist`, `date` and `location`.
-             * 1.2.3.1.1 The system shall let users have an option to enter `semantic tags` which can be artist, location and genre information related to the concert.
-      * 1.2.4. Displaying a Concert Page
-         * 1.2.4.1 The system shall provide `concert name`, `artist`, `date` and `location` in a concert page.
-             * 1.2.4.1.1 The system may provide `semantic tags` which can be artist, location and genre information related to the concert.
-         * 1.2.4.2 The system shall provide the rating score of a past concert.
-         * 1.2.4.3 The system shall provide comments (if there are any).
-      * 1.2.5. Displaying a Profile Page
-         * 1.2.5.1 The system shall provide the concert history of the owner of the profile page.
-         * 1.2.5.2 The system shall provide the concerts that are marked as `attended` or `will attend` by the owner of the profile page.
-         * 1.2.5.3 The system shall provide the `musical interest` information of the owner of the profile page.
-      * 1.2.6. Following/Unfollowing a User
-         * 1.2.6.1 The system shall provide the option of following/unfollowing users to users.
-      * 1.2.7. Commenting
-         * 1.2.7.1 The system shall let the users who have been marked a concert as `attended` write comments about the mentioned concert.
-         * 1.2.7.2 The system shall let the users who have been marked a concert as `attended` up-vote/down-vote the comments about the mentioned concert.
-         * 1.2.7.3 The system shall show the previously written comments with respect to the descending number of given votes.
-      * 1.2.8. Rating 
-         * 1.2.8.1 The system shall let the users who have been marked a concert as `attended` rate the mentioned concert.
-         * 1.2.8.2 The system shall let the users rate the concerts as a number between 0-10.
-      * 1.2.9. Marking
-         * 1.2.9.1 The system shall let users mark a concert as `attended` or `will attend`.
-      * 1.2.10. Searching
-         * 1.2.10.1 The system shall let users search and advanced search for concerts or users.
-         * 1.2.10.2 The results of a search shall based on `concert name`, `username`, `artist`, `location`, `date` or `semantic tag` information which are related to the given input.
-            * 1.2.10.2.1 The system shall include `semantic tags` to the search which can be artist, location and genre information related to the given input.
-            * 1.2.10.2.2 The system shall be able to search from more than one given inputs and it may include time intervals.
+* 1.2. System Requirements  
+  
+      * 1.2.1. Displaying a Concert Page  
+  
+         * 1.2.1.1 The system shall provide `concert name`, `artist`, `date` and `location` in a concert page.
+             * 1.2.1.1.1 The system should show the `semantic tags` related to the concert, which are given by users.
+         * 1.2.1.2 The information displayed on a concert page shall include comments and ratings.
+  
+      * 1.2.2. Displaying a Profile Page  
+  
+         * 1.2.2.1 The system shall provide the concert history of the owner of the profile page.
+         * 1.2.2.2 The system shall provide the concerts that are marked as `attended` or `will attend` by the owner of the profile page.
+         * 1.2.2.3 The system shall provide the `musical interest` information of the owner of the profile page.
+  
+      * 1.2.3. Following/Unfollowing a User
+  
+         * 1.2.3.1 The system shall provide the option of following/unfollowing users to users.
+         * 1.2.3.2 The system shall give notifications to users when the users who they follow mark a concert as `will attend`.
+  
+      * 1.2.4. Commenting  
+  
+         * 1.2.4.1 The system shall let the registered users write comments about the mentioned concert.
+         * 1.2.4.2 The system shall let the registered users up-vote/down-vote the comments about the mentioned concert.
+         * 1.2.4.3 The system shall show the latest comments first.
+  
+      * 1.2.5. Rating  
+  
+         * 1.2.5.1 The system shall let the users who have been marked a concert as `attended` rate the mentioned concert as a number between 1 to 10.
+  
+      * 1.2.6. Marking
+  
+         * 1.2.6.1 The system shall let users mark a concert as `attended` or `will attend`.
+  
+      * 1.2.7. Searching
+  
+         * 1.2.7.1 The system shall let users search and advanced search for concerts or users.
+         * 1.2.7.2 The results of a search shall based on `concert name`, `username`, `artist`, `location`, `date` or `semantic tag` information which are related to the given input.
+            * 1.2.7.2.1 The system shall include `semantic tags` to the search which can be artist, location and genre information related to the given input.
+            * 1.2.7.2.2 The system shall be able to search from more than one given inputs and it may include time intervals.
          
-      * 1.2.11. Recommending
-         * 1.2.11.1 The system shall provide recommendations to the users based on their concert history, location information, musical interests and the users they follow.
-             * 1.2.11.1.1 The system shall recommend the concerts having common `semantic tags` with the mentioned recommendations above.
-      * 1.2.12. Notifying
-         * 1.2.12.1 The system shall give notifications to users when the users who they follow mark a concert as `will attend`.
-
+      * 1.2.8. Recommending
+  
+         * 1.2.8.1 The system shall provide recommendations to the users based on their concert history, location information, musical interests and the users they follow.
+             * 1.2.8.1.1 The system shall recommend the concerts having common `semantic tags` with the mentioned recommendations above.
+  
+  
 ## **2.Non-Functional Requirements**<br />
 * 2.1 Language<br /> 
       * 2.1.1 User interface shall have English version.
