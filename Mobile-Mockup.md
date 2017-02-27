@@ -1,6 +1,6 @@
 1. **Unregistered User Page** </br>
      
-     1.1. The unregistered user will have the page which consists of upcoming and past concerts. Thus, the user can recognize the  concerts which will occur soon or occured in the past. 
+     1.1. The unregistered user will have the page which consists of upcoming and past concerts. Thus, the user can recognize the  concerts which will occur soon or occurred in the past. 
      Also, when the user wants to see more details about the concerts, the user can reach the concert page by click the 
      image of the concert. Therefore, the user can obtain the concert page.
     
@@ -12,7 +12,7 @@
 
 2. **Registered User Page** </br>
       
-      2.1. If the registered user enters the mobile app, the user has to log into the app. Therefore, he/she has to reach the login page. The user can log into the mobile app with username/e-mail or social media account that are Facebook,Twitter. 
+      2.1. If the registered user enters the mobile app, the user has to log into the app. Therefore, he/she has to reach the login page. The user can log into the mobile app with username/e-mail or social media accounts that are related with Facebook,Twitter. 
      ![](http://i.hizliresim.com/ZZWgjo.png)
   
       2.2. User will see concert page like that, when he/she scrolls down the page, it can also see some comments, specifications about concert. But because this is just mockup, let's ignore these details now.
