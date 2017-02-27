@@ -14,3 +14,11 @@
 
 4) User profile page.<br><br>
 ![](https://hey.s-ul.eu/tOpHbeA7)
+
+5) Login Activity.<br><br>
+![](http://dosya.web.tr/OPaYaW)
+<br> <br>
+
+6) Signup Activity.<br><br>
+![](http://dosya.web.tr/N8GnGw)
+<br><br>
