@@ -28,7 +28,7 @@
 * The groups , which was determined previous week , have been valid for Mockup assignment.
 * Each group member deals with the mistakes and the shortcomings of Mockup which the member has studied on before.
 * There is a meeting with the customer in terms of Mockups.
-  * It is the meeting outcome.(page) 
+  * It is the [Customer Meeting] (https://github.com/bounswe/bounswe2017group9/wiki/Customer-Meeting1) 
 * The use cases are determined.
   * Case Diagram 
   * Sign up
