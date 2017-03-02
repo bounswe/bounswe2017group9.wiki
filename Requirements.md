@@ -103,7 +103,7 @@
   
       * 1.2.5. Rating  
   
-         * 1.2.5.1 The system shall let the users who have marked a concert as `attended`, rate the mentioned concert as a number between 1 to 10 where 10 being the highest and 1 being the lowest possible rating.
+         * 1.2.5.1 The system shall let the users who have marked a concert as `attended`, rate the mentioned concert as a number between 1 to 5 where 5 being the highest and 1 being the lowest possible rating.
   
       * 1.2.6. Marking
   
