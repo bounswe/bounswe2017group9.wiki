@@ -21,7 +21,7 @@ He tries to attend the concert, but he is greeted with sign-up page.
 He fills out the form, creates his account. He gets transferred to his home page.
 
 4) Registered User's Homepage<br><br>
-![](http://i.hizliresim.com/LyozEa.png)
+![](http://i.hizliresim.com/1LYNMp.png)
 <br><br>
 
 He searches for the `Rihanna` concert that he wanted attend in first place.
