@@ -21,5 +21,5 @@
 * Create Concert Page, Basic Search and Advanced Search Page should exist in Mockups.
 * The issue about the ticket shouldn't be included into the application.
 * Advanced Search Page should contain the price range, concert name, date/time, location, genre.
-* Before an user create a concert , the user can search the the same concert.
+* Before a user create a concert , the user can search the the same concert.
 * The comments should be sorted by lastest comment and popular comments.  
