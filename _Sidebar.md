@@ -5,6 +5,7 @@
 * Mockups
   * [Web Mockups](https://github.com/bounswe/bounswe2017group9/wiki/Web-Mockup)
   * [Mobile Mockups](https://github.com/bounswe/bounswe2017group9/wiki/Mobile-Mockup)
+* [Use Cases](https://github.com/bounswe/bounswe2017group9/wiki/Use-Cases)
 
 ### Meeting Notes
 * [Meeting Note 1] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note1)
