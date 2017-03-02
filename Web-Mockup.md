@@ -3,7 +3,7 @@
 The main character in this scenario is "Rudolph Sweeney". Rudolph hears about our website from one of his friends and decides to check it out. He opens the webpage and the first page he sees is:
 
 1) Unregistered user page<br><br>
-![](http://i.hizliresim.com/ojz2Ek.png)
+![](http://i.hizliresim.com/8MlPYa.png)
 <br><br>
 
 After that, he wants to check out the concerts on the main page. He clicks on an upcoming `Rihanna` concert.
