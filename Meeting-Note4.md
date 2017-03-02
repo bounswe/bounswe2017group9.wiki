@@ -1,7 +1,7 @@
 ##MEETING NOTE 4 (March 2)
 **Date:** 02.03.2017 - Thursday <br />
 **Time:** 15.00 <br />
-**Location:** BM Lounge & Study <br />
+**Location:** BM Lounge <br />
 **Attendants:**<br />
 * Hilal Dönmez
 * Begün Ünal
