@@ -9,7 +9,7 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
 After that, he wants to check out the concerts on the main page. He clicks on an upcoming `Rihanna` concert.
 
 2) Concert page.<br><br>
-[![image](http://i.hizliresim.com/z32D8g.png)](http://hizliresim.com/z32D8g)
+[![image](http://i.hizliresim.com/4PLGRY.png)](http://hizliresim.com/4PLGRY)
 <br><br>
 
 He tries to attend the concert, but he is greeted with sign-up page.
@@ -31,11 +31,9 @@ He searches for the `Rihanna` concert that he wanted attend in first place.
 <br><br>
 
 He finds the concert page and clicks on attend this time.
-
-# Foto değiştirilmeli!
-
+  
 6) Concert page.<br><br>
-[![image](http://i.hizliresim.com/z32D8g.png)](http://hizliresim.com/z32D8g)
+[![image](http://i.hizliresim.com/69Zy6k.png)](http://hizliresim.com/69Zy6k)
 <br><br>
 
 He comes back to his profile page to edit his information.
@@ -54,3 +52,9 @@ He checks his notification page.
 9) Notifications of User.<br><br>
 ![](http://i.hizliresim.com/QaJ1Qv.png)
 <br><br>
+
+The next day, he discovers that there is an upcoming `Twenty One Pilots` concert in Istanbul.
+He searches for it, but he cannot find the concert he has discovered. He creates a concert page for that concert.
+
+10) Create a Concert Page.<br><br>
+[![image](http://i.hizliresim.com/X0BEYO.png)](http://hizliresim.com/X0BEYO)
