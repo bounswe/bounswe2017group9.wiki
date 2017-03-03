@@ -9,7 +9,7 @@ Use Case Diagram goes here!
 
 **Steps:**
 
-**Post-conditions:** 
+**Postconditions:** 
 
 ## #2 Login
 **Actor(s):**
@@ -20,7 +20,7 @@ Use Case Diagram goes here!
 
 **Steps:**
 
-**Post-conditions:** 
+**Postconditions:** 
 
 ## #3 Forgot Password
 **Actor(s):**
@@ -31,7 +31,7 @@ Use Case Diagram goes here!
 
 **Steps:**
 
-**Post-conditions:** 
+**Postconditions:** 
 
 ## #4 Search
 **Actor(s):**
@@ -42,7 +42,7 @@ Use Case Diagram goes here!
 
 **Steps:**
 
-**Post-conditions:** 
+**Postconditions:** 
 
 ## #5 Edit Profile
 **Actor(s):**
@@ -53,7 +53,7 @@ Use Case Diagram goes here!
 
 **Steps:**
 
-**Post-conditions:** 
+**Postconditions:** 
 
 ## #6 Create Concerts
 **Actor(s):** Registered Users
@@ -73,7 +73,7 @@ Use Case Diagram goes here!
   * Date
 * Registered user completes the creation by clicking the confirm button.
 
-**Post-conditions:** 
+**Postconditions:** 
 
 * System will create a new concert page according to the information given by user.
 
@@ -87,7 +87,7 @@ Use Case Diagram goes here!
 
 **Steps:**
 
-**Post-conditions:** 
+**Postconditions:** 
 
 ## #8 Delete Concerts
 **Actor(s):**
@@ -98,7 +98,7 @@ Use Case Diagram goes here!
 
 **Steps:**
 
-**Post-conditions:** 
+**Postconditions:** 
 
 ## #9 Create Comments
 **Actor(s):** Registered User
@@ -164,7 +164,7 @@ Use Case Diagram goes here!
 
 **Steps:**
 
-**Post-conditions:** 
+**Postconditions:** 
 
 ## #13 Up/down vote for comments
 **Actor(s):**
@@ -175,7 +175,7 @@ Use Case Diagram goes here!
 
 **Steps:**
 
-**Post-conditions:** 
+**Postconditions:** 
 
 ## #14 Up/down vote for concerts
 **Actor(s):**
@@ -186,7 +186,7 @@ Use Case Diagram goes here!
 
 **Steps:**
 
-**Post-conditions:** 
+**Postconditions:** 
 
 ## #15 Follow user
 **Actor(s):**
@@ -197,7 +197,7 @@ Use Case Diagram goes here!
 
 **Steps:**
 
-**Post-conditions:** 
+**Postconditions:** 
 
 ## #16 Concert information flag
 **Actor(s):**
@@ -208,4 +208,4 @@ Use Case Diagram goes here!
 
 **Steps:**
 
-**Post-conditions:** 
+**Postconditions:** 
