@@ -1,10 +1,60 @@
 Use Case Diagram goes here!
 
 ## #1 Sign up
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #2 Login
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #3 Forgot Password
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #4 Search
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #5 Edit Profile
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #6 Create Concerts
 **Actor(s):** Registered Users
 
@@ -29,7 +79,27 @@ Use Case Diagram goes here!
 
 
 ## #7 Edit Concerts
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #8 Delete Concerts
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #9 Create Comments
 **Actor(s):** Registered User
 
@@ -51,9 +121,78 @@ Use Case Diagram goes here!
 * Topic is added to user's commented on list.
 
 ## #10 Edit Comments
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #11 Delete Comments
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #12 Sort Comments
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #13 Up/down vote for comments
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #14 Up/down vote for concerts
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #15 Follow user
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
+
 ## #16 Concert information flag
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Post-conditions:** 
