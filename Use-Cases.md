@@ -121,26 +121,39 @@ Use Case Diagram goes here!
 * Topic is added to user's commented on list.
 
 ## #10 Edit Comments
-**Actor(s):**
+**Actor(s):** Registered users.
 
-**Goal:**
+**Goal:** Editing a comment.
 
-**Preconditions:** 
+**Preconditions:**
+* User shall sign in the system.
 
 **Steps:**
 
-**Post-conditions:** 
+* User will click on "Edit" tab for which comment will be changed.
+* User will change the comment.
+
+
+**Postconditions:**
+* Admins shall be able to see the past version of the change.
+* User who edited the comment shall be able to see the past version of the change.
 
 ## #11 Delete Comments
-**Actor(s):**
+**Actor(s):** System Admins and User who added the comment.
 
-**Goal:**
+**Goal:** Deleting comment or comments
 
-**Preconditions:** 
+**Preconditions:**
+* Admin or User who added the comment shall find the comment inappropriate.
 
 **Steps:**
 
-**Post-conditions:** 
+* Admin/User will click on the comment.
+* Admin/User will check the delete option.
+* Admin/User will approve that.
+
+**Postconditions:**
+* Admin/User removed the comment and it becomes invisible for users.
 
 ## #12 Sort Comments
 **Actor(s):**
