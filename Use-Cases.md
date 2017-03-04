@@ -188,15 +188,25 @@ Use Case Diagram goes here!
 **Postconditions:** 
 
 ## #14 Create Review
-**Actor(s):**
+**Actor(s):** Registered User
 
-**Goal:**
+**Goal:** Create a review for an attended concert to be displayed on the user's profile page.
 
 **Preconditions:** 
+* The action must be completed by a registered user only.
 
 **Steps:**
+* Registered user clicks on an attended concert page.
+* Registered user clicks on <create review> button
+* Registered user fills the review form.
+* Registered user rates the concert on a scale of 1 to 5 where 1 is lowest and 5 is highest.
+* Registered user clicks on <apply> button.
 
-**Postconditions:** 
+**Postconditions:**
+* System creates a review for the concert.
+* The review is displayed under the concert page.
+* The review and rating are displayed on the user's profile page.
+* Concert average rating changes according to the new rating.
 
 ## #15 Edit Review
 **Actor(s):**
