@@ -41,25 +41,43 @@ Use Case Diagram goes here!
 ## #3 Forgot Password
 **Actor(s):** Registered User
 
-**Goal:**
+**Goal:** Change the registerd users password 
 
 **Preconditions:** 
+* User can not login to system.
+* Only registered users can use successfully because of mail system.
 
 **Steps:**
+* User clicks on the 'Forgot Password?' button and go to page.
+* User writes his mail and click to send button.
+* User gets an email from system about creating new password.
+* User writes his new password  and save.
+* User can sign in with new password.
 
 **Postconditions:** 
+* System will save the new password of the user.
 
 ## #4 Search
-**Actor(s):**
+**Actor(s):** Registered and Unregistered User
 
-**Goal:**
+**Goal:** Search upcoming concerts with any key , date , genre , location or price.
 
 **Preconditions:** 
+* Both registered and unregistered users can search. 
 
 **Steps:**
+* User clicks on the explore button and go to the search page.
+* User can search the concerts according to the these conditions;
+   - Any keyword
+   - Genres  
+   - Location
+   - Date
+   - Price Range
+* User clicks on the search button and see the results.
 
 **Postconditions:** 
-
+* System will search the concerts with the criteria that user writes and show the results to user.
+ 
 ## #5 Edit Profile
 **Actor(s):** Registered User
 
