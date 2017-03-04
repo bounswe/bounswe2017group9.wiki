@@ -20,9 +20,14 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
    ![](http://i.hizliresim.com/017dgD.png)
 
 4. **Search Page and  Recommendations for User** </br>
+    
+    ![](http://i.hizliresim.com/W0nAzP.png)
+    ![](http://i.hizliresim.com/37DB55.png)
 
 5. **User Profile** </br>
 
+    ![](http://i.hizliresim.com/p0gqAJ.png)
+    
 6. **Login Activity** </br>
 
     He logs-out from the system. But then he gets a notification from his mobile application. He tries to log back in.
@@ -34,11 +39,13 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
    ![](http://i.hizliresim.com/gq4dWb.png)
 
 8. **Create a Concert Page** </br>
+ 
+     ![](http://i.hizliresim.com/yEM8W9.png)
+     ![](http://i.hizliresim.com/6927BE.png)
 
-   
 10. **Concert Page** </br>   
 
-     ![](http://i.hizliresim.com/P0Y8r7.png)
+     ![](http://i.hizliresim.com/GBYQ7N.png)
      
 
 
