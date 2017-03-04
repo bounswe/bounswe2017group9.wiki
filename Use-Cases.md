@@ -121,28 +121,48 @@ Use Case Diagram goes here!
 
 * System will create a new concert page according to the information given by user.
 
-
 ## #7 Edit Concerts
-**Actor(s):**
+**Actor(s):** Registered Users
 
-**Goal:**
+**Goal:** Edit a concert page which has been created by the same registered user.
 
 **Preconditions:** 
+* The action must be completed by a registered user only.
+* The registered user shall be on the concert page that he/she has previously created.
 
 **Steps:**
+* Registered user clicks on a concert page that he/she has previously created.
+* Registered user clicks on edit concert button.
+* Registered user edits the information about the concert which he/she wants to edit:
+  * Artist/Band name
+  * Location
+  * Date
+  * Tags
+* Registered user clicks on apply button.
 
 **Postconditions:** 
+* System edits the related concert page.
+* The other information, comments, ratings and attendee informations remain the same as they were before editing.
+* The edited concert page is displayed.
 
 ## #8 Delete Concerts
-**Actor(s):**
+**Actor(s):** Registered Users
 
-**Goal:**
+**Goal:** Delete a concert page which has been created by the same registered user.
 
 **Preconditions:** 
+* The action must be completed by a registered user only.
+* The registered user shall be on the concert page that he/she has previously created.
 
 **Steps:**
+* Registered user clicks on a concert page that he/she has previously created.
+* Registered user clicks on delete concert button.
+* A warning window pops up.
+* Registered user completes the process by clicking the confirm button.
 
 **Postconditions:** 
+* The related concert page becomes invisible for everyone.
+* System deletes all related information.
 
 ## #9 Create Comments
 **Actor(s):** Registered User
