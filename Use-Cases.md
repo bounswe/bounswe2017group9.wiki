@@ -215,7 +215,7 @@ Use Case Diagram goes here!
 * Registered user clicks on an attended concert page.
 * Registered user clicks on <create review> button
 * Registered user fills the review form.
-* Registered user rates the concert on a scale of 1 to 5 where 1 is lowest and 5 is highest.
+* Registered user rates the concert on a scale of 1 to 5 where 1 is the lowest and 5 is the highest.
 * Registered user clicks on <apply> button.
 
 **Postconditions:**
@@ -234,15 +234,15 @@ Use Case Diagram goes here!
 
 **Steps:**
 * Registered user clicks on an attended concert page.
-* Registered user clicks on <edit review> button.
+* Registered user clicks on edit review button.
 * Registered user edits the part of the form which he/she wants to edit.
-* Registered user clicks on <apply> button.
+* Registered user clicks on apply button.
 
 
 **Postconditions:** 
 * System edits the review for the concert.
-* The review is displayed under the concert page.
-* The review and rating are displayed on the user's profile page.
+* The review which is edited is displayed under the concert page.
+* The review and rating that are edited are displayed on the user's profile page.
 
 
 ## #16 Follow user
