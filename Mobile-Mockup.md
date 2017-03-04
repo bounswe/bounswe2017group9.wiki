@@ -34,7 +34,7 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
 
 6. **User Profile** </br>
 
-    When he wants to look at Fatih Güven which is the following user , he sees Fatih Güven's profile page.  
+    He comes back to his own profile page to edit his information.  
    
     ![](http://i.hizliresim.com/p0gqAJ.png)
     
