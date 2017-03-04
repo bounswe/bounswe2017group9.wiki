@@ -214,7 +214,6 @@ Use Case Diagram goes here!
 **Postconditions:**
 * Comments were listed from latest comment to earlier.
 
-
 ## #13 Up/down vote for comments
 **Actor(s):** Registered users.
 
@@ -223,13 +222,14 @@ Use Case Diagram goes here!
 **Preconditions:**
 * User shall sign in the system.
 * User like or dislike a comment.
+* User shall see the number of likes and dislikes of the comment.
 
 **Steps:**
 * User will click on the like or dislike button.
 
 **Postconditions:** 
 * System increases by one the number of likes or dislikes of the comment.
-* User that voted the comment shall see the number of likes and dislikes of the comment.
+* User shall see the number of likes and dislikes of the comment with the change of his/her vote.
 
 ## #14 Create Review
 **Actor(s):** Registered User
