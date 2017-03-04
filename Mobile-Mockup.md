@@ -27,7 +27,7 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
 
 5. **Search Page and  Recommendations for User** </br>
     
-    He finds the concert page and clicks on attend this time. In addition, when he scrolls down the page , he notices the recommendations. 
+    He wants to find Twenty One Pilots Concert in Istanbul. Thus, he searchs this concert in details. In addition, when he scrolls down the page , he notices the recommendations. 
     
     ![](http://i.hizliresim.com/W0nAzP.png)
     ![](http://i.hizliresim.com/37DB55.png)
