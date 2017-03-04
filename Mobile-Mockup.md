@@ -4,7 +4,7 @@
      Also, when the user wants to see more details about the concerts, the user can reach the concert page by click the 
      image of the concert. Therefore, the user can obtain the concert page.
     
-     ![](http://i.hizliresim.com/4PD2Wq.png)
+     ![](http://i.hizliresim.com/EgVoN9.png)
     
      1.2. The unregistered user has to `sign up ` for the application to reach all properties of the mobile app. Thus, the unregistered user has to reach sign up page. 
      
