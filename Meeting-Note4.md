@@ -51,6 +51,7 @@
 ###Assignments:
 * The arrangements of the web Mockups are assigned to Begün, Emre, İhsan, Efe, Necip.
 * The arrangements of the mobile Mockups are assigned to Fatih and Hilal.
+* The deadline for the mockups assginments is 4 March midnight for each group.
 * The case diagram is assigned to Doğa Can until 5 March midnight.
 * The deadline of the following use cases which are determined in the meeting  is 4 March at 18:00.
   * Sign up and Login are assigned to Begün.
