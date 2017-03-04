@@ -225,15 +225,25 @@ Use Case Diagram goes here!
 * Concert average rating changes according to the new rating.
 
 ## #15 Edit Review
-**Actor(s):**
+**Actor(s):** Registered User
 
-**Goal:**
+**Goal:** Edit a review for an attended concert to be displayed on the user's profile page.
 
 **Preconditions:** 
+* The action must be completed by a registered user only.
 
 **Steps:**
+* Registered user clicks on an attended concert page.
+* Registered user clicks on <edit review> button.
+* Registered user edits the part of the form which he/she wants to edit.
+* Registered user clicks on <apply> button.
+
 
 **Postconditions:** 
+* System edits the review for the concert.
+* The review is displayed under the concert page.
+* The review and rating are displayed on the user's profile page.
+
 
 ## #16 Follow user
 **Actor(s):**
