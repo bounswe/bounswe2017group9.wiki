@@ -8,13 +8,13 @@
     
      1.2. The unregistered user has to `sign up ` for the application to reach all properties of the mobile app. Thus, the unregistered user has to reach sign up page. 
      
-      ![](http://i.hizliresim.com/m3djR4.png)
+      ![](http://i.hizliresim.com/dPnplZ.png)
 
 2. **Registered User Page** </br>
       
       2.1. If the registered user enters the mobile app, the user has to `log into ` the app. Therefore, he/she has to reach the login page. The user can log into the mobile app with username/e-mail or social media accounts that are related with Facebook,Twitter. 
 
-     ![](http://i.hizliresim.com/ZZWgjo.png)
+     ![](http://i.hizliresim.com/2r2AW0.png)
   
       2.2. User will see ` concert page ` like that, when he/she scrolls down the page, it can also see some comments, specifications about concert. But because this is just mockup, let's ignore these details now.
 
@@ -30,7 +30,7 @@
 
       2.5. The registered user will reach the ` home page `. The user will obtain the information about the upcoming concerts the comments of the other user which he/she follows. The user will see the date and the location of the concerts in this page. 
 
-      ![](http://i.hizliresim.com/9QR8Ao.png)
+      ![](http://i.hizliresim.com/017dgD.png)
      
 
 
