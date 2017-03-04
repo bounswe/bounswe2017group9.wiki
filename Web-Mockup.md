@@ -27,7 +27,7 @@ He fills out the form, creates his account. He gets transferred to his home page
 He searches for the `Rihanna` concert that he wanted attend in first place.
 
 5) Search Page and Recommendations for User.<br><br> 
-![](http://i.hizliresim.com/p0jvEJ.png)
+![](http://i.hizliresim.com/z3ARJB.png)
 <br><br>
 
 He finds the concert page and clicks on attend this time.
