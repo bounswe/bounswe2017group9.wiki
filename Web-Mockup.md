@@ -39,7 +39,7 @@ He finds the concert page and clicks on attend this time.
 He comes back to his profile page to edit his information.
 
 7) User profile page.<br><br>
-![](https://i.hizliresim.com/nRA8QB.png)
+![](https://i.hizliresim.com/1LYzGA.png)
 
 He logs-out from the system. But then he gets a notification from his mobile application. He tries to log back in.
 
