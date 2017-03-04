@@ -12,6 +12,7 @@
 * [Meeting Note 2] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note2)
 * [Meeting Note 3] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note3)
 * [Meeting Note 4] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note4)
+  * [Customer Meeting] (https://github.com/bounswe/bounswe2017group9/wiki/Customer-Meeting1) 
 
 
 ### Assignments
