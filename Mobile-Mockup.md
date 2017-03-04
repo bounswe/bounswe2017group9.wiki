@@ -17,7 +17,7 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
 
    He sees the Beyonce concert which is upcoming . 
    
-   ![](http://i.hizliresim.com/017dgD.png)
+   ![](http://i.hizliresim.com/z3A2DO.png)
 
 4. **Search Page and  Recommendations for User** </br>
     
