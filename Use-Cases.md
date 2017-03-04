@@ -1,29 +1,45 @@
 Use Case Diagram goes here!
 
 ## #1 Sign up
-**Actor(s):**
+**Actor(s):** Unegistered User 
 
-**Goal:**
+**Goal:** Creating an account succesfully.
 
-**Preconditions:** 
+**Preconditions:** User shall not have an account before.
 
 **Steps:**
+* User will enter the website.
+* User will press the sign-up button.
+* User will be directed to sign-up page. 
+* User will fill the registration form.(Reguired fields are name, e-mail and password).
+* User will click the 'Create Account' button.
+* System check the username and e-mail is not in the account database and the password is valid.
+* An activation e-mail will be sent to the given e-mail address.
+* The user clicks to the sent link.
 
 **Postconditions:** 
+* An account will be created for the user after verification.
 
 ## #2 Login
-**Actor(s):**
+**Actor(s):** Registered User
 
-**Goal:**
+**Goal:** Successfully logging in into user account
 
-**Preconditions:** 
+**Preconditions:** The user shall have a verified account.
 
 **Steps:**
+* User will open the website.
+* User will press the login button.
+* The user will be directed to the login page.
+* The user will fill name/email field and enter his/her password or press the 'Continue with Facebook' button.
+* System will check the password and name/email are matching.
 
 **Postconditions:** 
+* If the name/email matches the password or the system recognizes the given Facebook account, the user will be able to access his/her account and headed to the homepage.
+* If the information is invalid, the system will warn user for the invalid information.
 
 ## #3 Forgot Password
-**Actor(s):**
+**Actor(s):** Registered User
 
 **Goal:**
 
