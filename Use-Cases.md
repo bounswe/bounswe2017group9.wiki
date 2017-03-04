@@ -187,7 +187,7 @@ Use Case Diagram goes here!
 
 **Postconditions:** 
 
-## #14 Up/down vote for concerts
+## #14 Create Review
 **Actor(s):**
 
 **Goal:**
@@ -198,7 +198,7 @@ Use Case Diagram goes here!
 
 **Postconditions:** 
 
-## #15 Follow user
+## #15 Edit Review
 **Actor(s):**
 
 **Goal:**
@@ -209,7 +209,18 @@ Use Case Diagram goes here!
 
 **Postconditions:** 
 
-## #16 Concert information flag
+## #16 Follow user
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions:** 
+
+**Steps:**
+
+**Postconditions:** 
+
+## #17 Concert information flag
 **Actor(s):**
 
 **Goal:**
