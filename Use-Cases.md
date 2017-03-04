@@ -242,7 +242,8 @@ Use Case Diagram goes here!
 **Postconditions:** 
 * System edits the review for the concert.
 * The review which is edited is displayed under the concert page.
-* The review and rating that are edited are displayed on the user's profile page.
+* The review and/or rating that are edited are displayed on the user's profile page.
+* If the registered user edits the rate of the concert, the concert average rating changes according to the new rating.
 
 
 ## #16 Follow user
