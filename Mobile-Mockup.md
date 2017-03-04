@@ -2,7 +2,7 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
 
 1. **Unregistered User Page** </br>
 
-     After that, he wants to check out the concerts on the main page. He clicks on an upcoming Zeytinli Rock Fest . He tries to attend the concert, but he is greeted with sign-up page.
+     After that, he wants to check out the concerts on the main page. He clicks on an upcoming Beyonce Concert. He tries to attend the concert, but he is greeted with sign-up page.
      
      ![](http://i.hizliresim.com/4PL7YQ.png)
       
