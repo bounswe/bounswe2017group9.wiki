@@ -11,7 +11,7 @@ Use Case Diagram goes here!
 * User will enter the website.
 * User will press the sign-up button.
 * User will be directed to sign-up page. 
-* User will fill the registration form.(Reguired fields are name, e-mail and password).
+* User will fill the registration form.(Required fields are name, e-mail and password).
 * User will click the 'Create Account' button.
 * System check the username and e-mail is not in the account database and the password is valid.
 * An activation e-mail will be sent to the given e-mail address.
@@ -200,26 +200,36 @@ Use Case Diagram goes here!
 * Admin/User removed the comment and it becomes invisible for users.
 
 ## #12 Sort Comments
-**Actor(s):**
+**Actor(s):** Registered users.
 
-**Goal:**
+**Goal:** Looking the comments with chosen choice, taken most like comment to fewer, or latest comment to earlier.
 
-**Preconditions:** 
+**Preconditions:**
+* User shall sign in the system.
+* Comments were listed from taken most like comment to fewer. 
 
 **Steps:**
+* User will click on the sort comments option.
 
-**Postconditions:** 
+**Postconditions:**
+* Comments were listed from latest comment to earlier.
+
 
 ## #13 Up/down vote for comments
-**Actor(s):**
+**Actor(s):** Registered users.
 
-**Goal:**
+**Goal:** Showing a users' thougth about a comment.
 
-**Preconditions:** 
+**Preconditions:**
+* User shall sign in the system.
+* User like or dislike a comment.
 
 **Steps:**
+* User will click on the like or dislike button.
 
 **Postconditions:** 
+* System increases by one the number of likes or dislikes of the comment.
+* User that voted the comment shall see the number of likes and dislikes of the comment.
 
 ## #14 Create Review
 **Actor(s):** Registered User
