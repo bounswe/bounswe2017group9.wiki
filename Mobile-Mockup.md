@@ -11,7 +11,7 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
     He fills out the form, creates his account. He gets transferred to his home page.
 
 
-    ![](http://i.hizliresim.com/9QVnB8.png)
+    ![](http://i.hizliresim.com/ojAGmk.png)
 
 3. **Registered User's Homepage** </br>
 
