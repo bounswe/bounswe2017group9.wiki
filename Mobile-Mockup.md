@@ -18,22 +18,19 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
 
    He sees the Beyonce concert which is upcoming . 
 
-4. **Search Page and Recommendations for User** </br>
+4. **Search Page and   for User** </br>
 
 5. **User Profile** </br>
 
 6. **Login Activity** </br>
 
+   ![](http://i.hizliresim.com/P05yZd.png)
 7. **Notifications for User** </br>
 
-8. **Create aConcert Page** </br>
+8. **Create a Concert Page** </br>
 
-
- 
-5. **Log in** </br>
    
-
-2. **Concert Page** </br>   
+10. **Concert Page** </br>   
 
      ![](http://i.hizliresim.com/P0Y8r7.png)
      
