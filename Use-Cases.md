@@ -45,15 +45,25 @@ Use Case Diagram goes here!
 **Postconditions:** 
 
 ## #5 Edit Profile
-**Actor(s):**
+**Actor(s):** Registered User
 
-**Goal:**
+**Goal:** Change the information displayed on the user's profile page.
 
 **Preconditions:** 
+* The action must be completed by a registered user only.
 
 **Steps:**
+* Registered user clicks on his profile page.
+* Registered user clicks on "edit info" button.
+* Registered user changes the information:
+  * Location
+  * Interests
+  * Name/Surname
+  * Attending concert status
 
 **Postconditions:** 
+* System changes the information on user's profile page according to the user's input.
+* User's profile information is available for all users to see.
 
 ## #6 Create Concerts
 **Actor(s):** Registered Users
