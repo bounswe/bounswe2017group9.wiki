@@ -275,23 +275,35 @@ Use Case Diagram goes here!
 
 
 ## #16 Follow user
-**Actor(s):**
+**Actor(s):**Registered User
 
-**Goal:**
+**Goal:**Following a user successfully
 
 **Preconditions:** 
+* The action must be completed by a registered user only.
 
 **Steps:**
+* User will click on the user's profile page link which will be followed.
+* On the profile page, user will click on the follow button.
+* The system will inform that "Following completed".
 
-**Postconditions:** 
+**Postconditions:** All things about the user will appear when posted.
 
 ## #17 Concert information flag
-**Actor(s):**
+**Actor(s):**Registered User
 
-**Goal:**
+**Goal:**Affirm the location of Concert
 
 **Preconditions:** 
+* The action must be completed by a registered user only.
+* User has knowledge about location of concert
+* User shall be on the concert page.
 
 **Steps:**
+* Registered user clicks on a concert page.
+* User will click on the true(tick) or false(cross) button at the location.
+* When cross button is clicked an alternative location must be given. 
 
 **Postconditions:** 
+* System increases by one the number of ticks or crosses.
+* When number of crosses reaches the limit an alternative location will be selected.
