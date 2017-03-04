@@ -21,7 +21,7 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
 
 4. **Registered User's Homepage** </br>
 
-   He sees the Beyonce concert which is upcoming . 
+   He sees the Beyonce concert which is upcoming . Also, John which Rudolph follows commented about this concert. Rudolph sees John's comment at his home page.  
    
    ![](http://i.hizliresim.com/z3A2DO.png)
 
