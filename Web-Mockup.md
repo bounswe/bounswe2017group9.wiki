@@ -50,7 +50,7 @@ He logs-out from the system. But then he gets a notification from his mobile app
 He checks his notification page.
 
 9) Notifications of User.<br><br>
-![](http://i.hizliresim.com/QaJ1Qv.png)
+![](http://i.hizliresim.com/LyaOoo.png)
 <br><br>
 
 The next day, he discovers that there is an upcoming `Twenty One Pilots` concert in Istanbul.
