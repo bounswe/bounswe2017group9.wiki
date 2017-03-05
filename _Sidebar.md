@@ -19,7 +19,7 @@
 * [API Research] (https://github.com/bounswe/bounswe2017group9/wiki/API-Research)
 
 ### Diagrams
-*
+* [Use Case Diagram] (https://github.com/bounswe/bounswe2017group9/wiki/Use-Case-Diagram)
 
 ### Side-Notes
 * [Notes (In Turkish)] (https://github.com/bounswe/bounswe2017group9/wiki/Notes-(28.02.2017,--In-Turkish))
