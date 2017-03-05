@@ -332,6 +332,7 @@ Use Case Diagram goes here!
 **Actor(s):**Registered and Unregistered User
 
 **Goal:**See the concert details
+
 **Preconditions:**
 * The action can be completed by both registered and unregistered users.
 * User is interested in the concert
