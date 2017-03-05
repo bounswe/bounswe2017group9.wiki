@@ -327,3 +327,19 @@ Use Case Diagram goes here!
 **Postconditions:** 
 * System increases by one the number of ticks or crosses.
 * When number of crosses reaches the limit an alternative location will be selected.
+
+## #18 View Concert Page
+**Actor(s):**Registered and Unregistered User
+
+**Goal:**See the concert details
+**Preconditions:**
+* The action can be completed by both registered and unregistered users.
+* User is interested in the concert
+
+**Steps:**
+* Any user clicks on a concert page link in anywhere.
+* User will gather information about the concert by looking at concert page and scrolling down (if necessary)
+
+**Postconditions:**
+* Registered user might decide to attend this concert.
+* Unregistered user might signup into application.
