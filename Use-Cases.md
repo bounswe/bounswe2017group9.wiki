@@ -1,4 +1,4 @@
-Use Case Diagram goes here!
+Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017group9/wiki/Use-Case-Diagram)
 
 ## #1 Sign up
 **Actor(s):** Unegistered User 
