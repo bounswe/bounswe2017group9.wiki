@@ -17,7 +17,7 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
     He fills out the form, creates his account. He gets transferred to his home page.
 
 
-    ![](http://i.hizliresim.com/ojAGmk.png)
+    ![](http://i.hizliresim.com/Qal4EA.png)
 
 4. **Registered User's Homepage** </br>
 
@@ -42,7 +42,7 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
 
     He logs-out from the system. But then he gets a notification from his mobile application. He tries to log back in.
 
-   ![](http://i.hizliresim.com/P05yZd.png)
+   ![](http://i.hizliresim.com/ZZVAWZ.png)
    
 8. **Notifications for User** </br>
 
