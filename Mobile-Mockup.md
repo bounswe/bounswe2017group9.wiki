@@ -10,7 +10,7 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
     
      Then,he wants to check out the concerts on the main page. He clicks on an upcoming Zeytinli Rock Fest.
 
-    ![](http://i.hizliresim.com/GBYQ7N.png)
+    ![](http://i.hizliresim.com/M0yPg1.png)
    
 3. **Sign up** </br>
 
@@ -36,7 +36,7 @@ The main character in this scenario is "Rudolph Sweeney". Rudolph hears about ou
 
     He comes back to his own profile page to edit his information.  
    
-    ![](http://i.hizliresim.com/p0gqAJ.png)
+    ![](http://i.hizliresim.com/Qal4Yy.png)
     
 7. **Login Activity** </br>
 
