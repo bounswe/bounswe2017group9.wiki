@@ -15,7 +15,7 @@ After that, he wants to check out the concerts on the main page. He clicks on an
 He tries to attend the concert, but he is greeted with sign-up page.
 
 3) Sign-up.<br><br>
-![](http://i.hizliresim.com/ojYvnk.png)
+![](http://i.hizliresim.com/X0oYQj.png)
 <br><br>
 
 He fills out the form, creates his account. He gets transferred to his home page.
@@ -44,7 +44,7 @@ He comes back to his profile page to edit his information.
 He logs-out from the system. But then he gets a notification from his mobile application. He tries to log back in.
 
 8) Login Activity.<br><br>
-![](http://i.hizliresim.com/5goJ9j.png)
+![](http://i.hizliresim.com/R0V67a.png)
 <br> <br>
 
 He checks his notification page.
