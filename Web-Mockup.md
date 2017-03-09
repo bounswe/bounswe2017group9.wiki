@@ -44,7 +44,7 @@ He comes back to his profile page to edit his information.
 He logs-out from the system. But then he gets a notification from his mobile application. He tries to log back in.
 
 8) Login Activity.<br><br>
-![](http://i.hizliresim.com/R0V67a.png)
+![](http://i.hizliresim.com/m35k2V.png)
 <br> <br>
 
 He checks his notification page.
