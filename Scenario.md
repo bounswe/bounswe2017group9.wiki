@@ -31,6 +31,6 @@
 * 2.10. Then she clicks the Beyonce Concert Page, marks as attended and rate the concert with point 4 over 5.
 * 2.11. She looks comments of the concert, clicks latest comments on the comment bar and sees recently added comments. She clicks like button for the last comment. 
 * 2.12. Next she goes to the homepage of the website and sees the recommended concerts part at the right.
-* 2.13. She sees Rihanna Concert in the recommended concerts, the reason of the seeing Rihanna concert is that she follows the Rudolph and Rudolph will attend the Rihanna Concert. 
+* 2.13. She sees Rihanna Concert in the recommended concerts. The reason of the seeing Rihanna concert is that she follows the Rudolph and Rudolph will attend the Rihanna Concert. 
 * 2.14. There is another concerts on the recommended concerts like Adele Concert which will be in Amsterdam. She sees this because she previously marked a concert as attended that is arranged in Amsterdam.
-* 2.15. She plans go to the Rihanna Concert with Rudolph, so she checks attend button for that concert.
+* 2.15. She plans to go to the Rihanna Concert with Rudolph, so she checks attend button for that concert.
