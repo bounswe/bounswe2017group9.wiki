@@ -12,6 +12,10 @@ Sequence Diagrams will be added.
 
 ![](http://i.hizliresim.com/Eg6dD8.png)
 
+# Edit Review Diagram:
+
+![] (http://i.hizliresim.com/YDW7Bl.png)
+
 # Add Comment Diagram:
 
 ![](http://i.hizliresim.com/m37AEY.png)
