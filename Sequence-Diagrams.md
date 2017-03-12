@@ -19,3 +19,7 @@ Sequence Diagrams will be added.
 # Add Comment Diagram:
 
 ![](http://i.hizliresim.com/m37AEY.png)
+
+# Edit Comment Diagram:
+
+![](http://i.hizliresim.com/GB2ODN.png)
