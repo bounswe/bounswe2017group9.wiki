@@ -31,4 +31,4 @@ Sequence Diagrams will be added.
 ![](http://i.hizliresim.com/4PqXgL.png)
 
 # Fallow User Diagram:
-[![](http://i.hizliresim.com/vb8kLR.png)
+![](http://i.hizliresim.com/vb8kLR.png)
