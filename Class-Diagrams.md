@@ -3,7 +3,7 @@ Class Diagrams
 -----
 tagName: String<br/>
 tagID: long<br/>
-relatedTags: List<SemanticTag><br/>
+relatedTags: List/<SemanticTag/><br/>
 
 getName(): String<br/>
 getID(): long<br/>
