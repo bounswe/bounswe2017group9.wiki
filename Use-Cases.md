@@ -60,7 +60,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 ## #4 Search
 **Actor(s):** Registered and Unregistered User
 
-**Goal:** Search upcoming concerts with any key , date , genre , location or price.
+**Goal:** Search users and upcoming concerts with any key , date , genre , location or price.
 
 **Preconditions:** 
 * Both registered and unregistered users can search. 
