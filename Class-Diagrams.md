@@ -1,10 +1,10 @@
 Class Diagrams
-SemanticTag:
--------
-tagName: String
-tagID: long
-relatedTags: List<SemanticTag>
--------
-getName(): String
-getID(): long
-getTag(): List<SemanticTag>
+**SemanticTag**:
+-----
+tagName: String<br/>
+tagID: long<br/>
+relatedTags: List<SemanticTag><br/>
+
+getName(): String<br/>
+getID(): long<br/>
+getTag(): List<SemanticTag><br/>
