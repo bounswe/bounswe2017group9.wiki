@@ -38,3 +38,6 @@ Sequence Diagrams will be added.
 
 # Search Diagram : 
 ![] (http://i.hizliresim.com/DP6z5Z.png)
+
+# Concert information flag Diagram : 
+![] (http://i.hizliresim.com/AL6o57.png)
