@@ -25,4 +25,4 @@ Sequence Diagrams will be added.
 ![](http://i.hizliresim.com/GB2ODN.png)
 
 # Sign Up Diagram:
-![](http://i.hizliresim.com/m37nZR.png)
+![](http://i.hizliresim.com/4Pq5Nq.png)
