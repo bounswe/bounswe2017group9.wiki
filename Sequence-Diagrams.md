@@ -25,7 +25,7 @@ Sequence Diagrams will be added.
 ![](http://i.hizliresim.com/GB2ODN.png)
 
 # Sign Up Diagram:
-![](http://i.hizliresim.com/4Pq5Nq.png)
+![](http://i.hizliresim.com/qb8V8R.png)
 
 # Login Diagram:
 ![](http://i.hizliresim.com/4PqXgL.png)
