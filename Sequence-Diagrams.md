@@ -32,3 +32,9 @@ Sequence Diagrams will be added.
 
 # Fallow User Diagram:
 ![](http://i.hizliresim.com/vb8kLR.png)
+
+# Forgot Password Diagram : 
+![] (http://i.hizliresim.com/1LD1p5.png)
+
+# Search Diagram : 
+![] (http://i.hizliresim.com/DP6z5Z.png)
