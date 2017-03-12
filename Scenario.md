@@ -28,7 +28,7 @@
 * 2.7. Next, she wants to mark some concerts that she previously attended and rate/comment some of them.
 * 2.8. She clicks the explore button to make advanced search. Advanced search page is open.
 * 2.9. She enters keywords: Genre: Pop, Location: Amsterdam. Clicks the search button and sees all the list of pop concerts in Amsterdam. 
-* 2.10. Then she clicks the Beyonce Concert Page, marks as attended and rate the concert with point 4.5 over 5.
+* 2.10. Then she clicks the Beyonce Concert Page, marks as attended and rate the concert with point 4 over 5.
 * 2.11. She looks comments of the concert, clicks latest comments on the comment bar and sees recently added comments. She clicks like button for the last comment. 
 * 2.12. Next she goes to the homepage of the website and sees the recommended concerts part at the right.
 * 2.13. She sees Rihanna Concert in the recommended concerts, the reason of the seeing Rihanna concert is that she follows the Rudolph and Rudolph will attend the Rihanna Concert. 
