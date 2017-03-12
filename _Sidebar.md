@@ -6,8 +6,9 @@
   * [Web Mockups](https://github.com/bounswe/bounswe2017group9/wiki/Web-Mockup)
   * [Mobile Mockups](https://github.com/bounswe/bounswe2017group9/wiki/Mobile-Mockup)
 * [Use Cases](https://github.com/bounswe/bounswe2017group9/wiki/Use-Cases)
+  * [Scenarios](https://github.com/bounswe/bounswe2017group9/wiki/Scenario)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group9/wiki/Sequence-Diagrams)
-* [Scenario](https://github.com/bounswe/bounswe2017group9/wiki/Scenario)
+
 
 ### Meeting Notes
 * [Meeting Note 1] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note1)
