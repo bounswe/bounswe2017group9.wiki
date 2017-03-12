@@ -10,6 +10,7 @@ getID(): long<br/>
 getTag(): List\<SemanticTag\><br/>
 
 ### **Notifications**:
+![](http://i.hizliresim.com/Npgy3Q.png)
 
 
 
