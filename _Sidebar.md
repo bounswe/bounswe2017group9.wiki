@@ -12,6 +12,7 @@
 ### Diagrams
 * [Use Case Diagram] (https://github.com/bounswe/bounswe2017group9/wiki/Use-Case-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group9/wiki/Sequence-Diagrams)
+* [Class Diagrams](https://github.com/bounswe/bounswe2017group9/wiki/Class-Diagrams)
 
 
 ### Meeting Notes
