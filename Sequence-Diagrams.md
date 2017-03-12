@@ -29,3 +29,6 @@ Sequence Diagrams will be added.
 
 # Login Diagram:
 ![](http://i.hizliresim.com/4PqXgL.png)
+
+# Fallow User Diagram:
+[![](http://i.hizliresim.com/vb8kLR.png)
