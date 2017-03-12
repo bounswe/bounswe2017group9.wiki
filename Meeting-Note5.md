@@ -39,7 +39,7 @@
 ###Assignments:
 * The deadline of all assignments is 12 March midnight.
 * The revision of the use case diagram is assigned to Doğa Can. 
-* The creation of the scenario for use case is assigned to Emre.  
+* The creation of the scenario for use case is assigned to Emre. (after feedback from the customer) 
 * Each member generated some use cases in previous week. Each member will generate the sequence diagram of the use case which was assigned to the same member in previous week.    
 * Classes which are specified for the class diagram are assigned to the group members. The diagram for each class will be created by the group members which take in charge.
   * User Class is assigned to Fatih.
