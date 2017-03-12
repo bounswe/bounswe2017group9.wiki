@@ -7,6 +7,10 @@
   * [Mobile Mockups](https://github.com/bounswe/bounswe2017group9/wiki/Mobile-Mockup)
 * [Use Cases](https://github.com/bounswe/bounswe2017group9/wiki/Use-Cases)
   * [Scenarios](https://github.com/bounswe/bounswe2017group9/wiki/Scenario)
+
+
+### Diagrams
+* [Use Case Diagram] (https://github.com/bounswe/bounswe2017group9/wiki/Use-Case-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group9/wiki/Sequence-Diagrams)
 
 
@@ -21,8 +25,6 @@
 ### Assignments
 * [API Research] (https://github.com/bounswe/bounswe2017group9/wiki/API-Research)
 
-### Diagrams
-* [Use Case Diagram] (https://github.com/bounswe/bounswe2017group9/wiki/Use-Case-Diagram)
 
 ### Side-Notes
 * [Notes (In Turkish)] (https://github.com/bounswe/bounswe2017group9/wiki/Notes-(28.02.2017,--In-Turkish))
