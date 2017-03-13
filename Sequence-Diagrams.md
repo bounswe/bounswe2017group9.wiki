@@ -30,7 +30,7 @@ Sequence Diagrams will be added.
 # Login Diagram:
 ![](http://i.hizliresim.com/4PqXgL.png)
 
-# Fallow User Diagram:
+# Follow User Diagram:
 ![](http://i.hizliresim.com/vb8kLR.png)
 
 # Forgot Password Diagram : 
@@ -41,3 +41,9 @@ Sequence Diagrams will be added.
 
 # Concert information flag Diagram : 
 ![] (http://i.hizliresim.com/AL6o57.png)
+
+# Edit Concert Page Diagram : 
+![] (http://i.hizliresim.com/M0gz8M.jpg)
+
+# Delete Concert Page Diagram : 
+![] (http://i.hizliresim.com/aLM4p2.jpg)
