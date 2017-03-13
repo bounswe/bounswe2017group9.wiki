@@ -91,3 +91,21 @@ setType()<br/>
 
 
 
+**Location**:
+---
+
+longitude: Double
+latitude : Double
+city : String
+address : String
+
+getLongitude() : Double
+getLatitude() : Double
+getCity() : String
+getAddress() : String
+setLongitude(Double) : Void
+setLatitude(Double) : Void 
+setCity(String) : Void
+setAddress(String) : Void
+pullLocation(String) : Void 
+isLocationValid() : Boolean
