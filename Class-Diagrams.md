@@ -1,6 +1,7 @@
-Class Diagrams
-**SemanticTag**:
------
+Class Diagrams will be added.
+  
+**SemanticTag**:  
+---
 tagName: String<br/>
 tagID: long<br/>
 relatedTags: List\<SemanticTag\><br/>
@@ -9,7 +10,11 @@ getName(): String<br/>
 getID(): long<br/>
 getTag(): List\<SemanticTag\><br/>
 
-### **Notifications**:
+<br>
+
+**Notifications**:  
+---  
+  
 **Notification :** <br/>
    typeNotification: Integer<br/>
    titleNotification: String <br/>
@@ -30,6 +35,59 @@ getType()<br/>
 setType()<br/>
 
 ![](http://i.hizliresim.com/Npgy3Q.png)
+
+<br>
+
+**Concert**:  
+---  
+  
+-concertName: String  
+-concertID: Long Integer  
+-creatorID: Long Integer  
+-artistName: String  
+-location: Location  
+-date: String  
+-time: String  
+-semanticTagList:  List\<semanticTagID:Long Integer\>  
+-priceRange: Pair\<Float\>  
+-rate: Float  
+-commentList: List\<commentID:Long Integer\>  
+-attendeeList: List\<userID:Long Integer\>  
+-concertImagePath: String  
+-reports: Array\<  Pair\< voteCount:Integer, suggestion:String \>  \>  
+-approved: Array\<Integer\>  
+  
++getConcertName(): String  
++getConcertID(): Long Integer  
++getCreatorID(): Long Integer  
++getArtistName(): String  
++getLocation(): Location  
++getDate(): String  
++getTime(): String  
++getSemanticTagList():  List\<Long Integer\>  
++getPriceRange(): Pair\<Float\>  
++getRate(): Float  
++getCommentList(): List\<Comment\>  
++getAttendeeList(): List\<User\>  
++getConcertImagePath(): String  
++getReported(): Array\<Pair\< voteCount:Integer, suggestion:String \>  \>  
++getApproved(): Array\<Integer\>  
++setConcertName(String): Void  
++setArtistName(String): Void  
++setLocation(Location): Void  
++setDate(String): Void  
++setTime(String): Void  
++addSemanticTag(SemanticTag): Void  
++deleteSemanticTag(SemanticTag): Void  
++setPriceRange(Pair\<Float\>): Void  
++calculateRate(Float): Void  
++addComment(Comment): Void  
++deleteComment(Comment): Void  
++addAttendee(User): Void  
++deleteAttendee(User): Void  
++setConcertImagePath(String): Void  
++reportInfo(fieldID:Integer, suggestion:String): Void  
++approve(fieldID:Integer): Void  
 
 
 
