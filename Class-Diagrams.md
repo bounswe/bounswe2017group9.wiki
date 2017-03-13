@@ -70,7 +70,7 @@ setType()<br/>
 +getCommentList(): List\<Comment\>  
 +getAttendeeList(): List\<User\>  
 +getConcertImagePath(): String  
-+getReported(): Array\<Pair\< voteCount:Integer, suggestion:String \>  \>  
++getReports(): Array\<Pair\< voteCount:Integer, suggestion:String \>  \>  
 +getApproved(): Array\<Integer\>  
 +setConcertName(String): Void  
 +setArtistName(String): Void  
@@ -86,7 +86,7 @@ setType()<br/>
 +addAttendee(User): Void  
 +deleteAttendee(User): Void  
 +setConcertImagePath(String): Void  
-+reportInfo(fieldID:Integer, suggestion:String): Void  
++report(fieldID:Integer, suggestion:String): Void  
 +approve(fieldID:Integer): Void  
 
 
