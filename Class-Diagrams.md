@@ -1,4 +1,4 @@
-Class Diagrams will be added.
+![Class Diagram](http://i.hizliresim.com/5gMYQd.jpg)
   
 **SemanticTag**:  
 ---
