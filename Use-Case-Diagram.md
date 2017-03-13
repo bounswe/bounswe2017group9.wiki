@@ -1,1 +1,1 @@
-![](https://github.com/bounswe/bounswe2017group9/blob/master/usecasediagram.jpg)
+![](https://github.com/bounswe/bounswe2017group9/blob/master/usecasediagram-edited.jpg)
