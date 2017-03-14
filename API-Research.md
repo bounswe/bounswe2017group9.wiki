@@ -237,13 +237,13 @@ The OCR results in the hierarchy of region/line/word. The results include text, 
 horizontal or vertical direction. <br/>
 **2. Orientation** - Orientation of the text recognized in the image.<br/>
 **3. Language** - The BCP-47 language code of the text detected in image.<br/>
-**4. Regions** - An array of objects, where each object represents a region of recognized text.<br/> 
+**4. Regions** - An array of objects, where each object represents a region of recognized text.<br/>
 **5. Lines** - An array of objects, where each object represents a line of recognized text.<br/>
 **6. Words** - An array of objects, where each object represents a recognized word.<br/>
 **7. BoundingBox** - Bounding box of a recognized region, line, or word, depending on the
 parent object.<br/>
 
-**Possible Errors:**InvalidImageUrl, InvalidImageFormat, InvalidImageSize, NotSupportedImage, NotSupportedLanguage, InternalServerError
+**Possible Errors:** InvalidImageUrl, InvalidImageFormat, InvalidImageSize, NotSupportedImage, NotSupportedLanguage, InternalServerError
 
 ### 6.Recognize Domain Specific Content 
 
