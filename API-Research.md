@@ -201,7 +201,7 @@ Height of the thumbnail. It must be between 1 and 1024.  <br />
 **smartCropping (optional)**  <br />
 Boolean flag for enabling smart cropping. <br />
 
-###4.List Domain Specific Models 
+### 4.List Domain Specific Models 
 
 Domain specific languages are special-purpose languages designed to solve a particular
 range of problems. HTML and SQL are common examples of these languages.
@@ -215,7 +215,7 @@ DSM's also allow you to create powerful model transformations, putting full code
 With 'GET' Http method, 'List Domain Specific Models' operation returns the list of domain-specific models that are supported by the Computer Vision API. 
 Currently, the API only supports one domain-specific model: a celebrity recognizer.
 
-###5. OCR (Optical Character Recognition)
+### 5. OCR (Optical Character Recognition)
 
 Ocr is a method that allows to convert an image of typed, handwritten and printed text into machine-encoded text. It detects a text in an image and extract the recognized characters into machine usable character stream and is used for search and numerous other purposes ranging from medical records to security and banking. .
 
@@ -245,7 +245,7 @@ parent object.<br/>
 
 **Possible Errors:**InvalidImageUrl, InvalidImageFormat, InvalidImageSize, NotSupportedImage, NotSupportedLanguage, InternalServerError
 
-###6.Recognize Domain Specific Content 
+### 6.Recognize Domain Specific Content 
 
 This operation recognizes content within an image by applying a domain-specific model. The list of domain-specific models that are supported by the Computer Vision API can be retrieved using the /models GET request. Currently, the API only provides a single domain-specific model: celebrities. 
 
@@ -256,22 +256,22 @@ A successful response will be returned in JSON. If the request failed, the respo
 
 Possible Errors:
 
-*InvalidImageUrl   
+* InvalidImageUrl   
 Image URL is badly formatted or not accessible.
 
-*InvalidImageFormat   
+* InvalidImageFormat   
 Input data is not a valid image.
 
-*InvalidImageSize   
+* InvalidImageSize   
 Input image is too large.
 
-*NotSupportedImage   
+* NotSupportedImage   
 Unsupported image, e.g. child pornography.
 
-*BadArgument   
+* BadArgument   
 Unsupported domain-specific model.
 
-###7. Tag Image  
+### 7. Tag Image  
   
 This feature of the Computer Vision API creates an output of a list of tags based on the contents of the given image. The tags may include objects, living beings, scenery or actions. To resolve the possible ambiguity may be caused by different meanings of a tag in different contexts, the output may include "hints". The API accepts an uploaded image or image URL as an input. [Reference Web Page](https://westus.dev.cognitive.microsoft.com/docs/services/56f91f2d778daf23d8ec6739/operations/56f91f2e778daf14a499e1ff)  
 **Example:**<br>
