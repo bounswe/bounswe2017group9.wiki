@@ -1,4 +1,5 @@
-###Members:
+### Members: 
+
 * [Hilal Dönmez](https://github.com/bounswe/bounswe2017group9/wiki/Hilal-D%C3%B6nmez)
 * [Begün Ünal](https://github.com/bounswe/bounswe2017group9/wiki/Beg%C3%BCn-%C3%9Cnal)
 * [Fatih Güven](https://github.com/bounswe/bounswe2017group9/wiki/Fatih-G%C3%BCven)
@@ -10,10 +11,11 @@
 * [Mehmet Akif Yücel](https://github.com/bounswe/bounswe2017group9/wiki/Mehmet-Akif-Y%C3%BCcel)
 * [Kasım Bozdağ](https://github.com/bounswe/bounswe2017group9/wiki/Kas%C4%B1m-Bozda%C4%9F)
 
-###All Meeting Notes 2017
-* [Meeting Note 1 (February 13)] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note1)
-* [Meeting Note 2 (February 17)] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note2)
-* [Meeting Note 3 (February 23)] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note3)
-* [Meeting Note 4 (March 2)] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note4)
-   * [Customer Meeting] (https://github.com/bounswe/bounswe2017group9/wiki/Customer-Meeting1) 
-* [Meeting Note 5 (March 10)] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note5)
+### All Meeting Notes 2017
+
+* [Meeting Note 1 (February 13)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note1)
+* [Meeting Note 2 (February 17)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note2)
+* [Meeting Note 3 (February 23)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note3)
+* [Meeting Note 4 (March 2)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note4)
+   * [Customer Meeting](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Meeting1) 
+* [Meeting Note 5 (March 10)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note5)
