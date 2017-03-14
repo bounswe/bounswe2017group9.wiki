@@ -1,4 +1,4 @@
-##MEETING NOTE 2 (February 17)
+## MEETING NOTE 2 (February 17)
 **Date:** 17.02.2017 - Friday <br />
 **Time:** 17.00 <br />
 **Location:** BM Lounge <br />
@@ -12,24 +12,24 @@
 * İhsan Öztürk
 * Doğa Can Dorum
 
-###Before Meeting:
+### Before Meeting:
 * Project description was read carefully by each group member.
 
-###Meeting Objectives:
+### Meeting Objectives:
 * Comment on project description.
 * Assignment work division.
 * Negotiation about non-functional and functional requirements by looking at lecture notes. 
 
-###Outcomes:
+### Outcomes:
 * The weekly meeting date has been changed to Thursday 17:00. 
 * Requirements are divided into two parts.
 * They are functional and non-functional requirements.
-     * Functional requirements are divided into two groups.
-         * User
-         * System 
-     * Non-functional requirements.
+  * Functional requirements are divided into two groups.
+    * User
+    * System 
+  * Non-functional requirements.
 
-###Assignments:
+### Assignments:
 * Communication Plan is assigned to Doğa Can Dorum until 20.02.2017 midnight .
 * Each member should contribute to Communication Plan in addition to Doğa Can.
 * User part is assigned to Efehan, Hilal, İhsan.
