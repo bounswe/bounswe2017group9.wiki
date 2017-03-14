@@ -1,4 +1,4 @@
-##MEETING NOTE 5 (March 10)
+## MEETING NOTE 5 (March 10)
 **Date:** 10.03.2017 - Friday <br />
 **Time:** 13.30 <br />
 **Location:** BM Lounge <br />
@@ -13,17 +13,17 @@
 * Mehmet Akif Yücel
 * Kasım Bozdağ
 
-###Before Meeting:
+### Before Meeting:
 * Each group member has knowledge about new assignment which is related with sequence diagram and class diagram.
 * Each group member examines use cases and use case diagram in detail.
 
-###Meeting Objectives:
+### Meeting Objectives:
 * The shortcomings and mistakes of the use case diagram should be eliminated. 
 * There should be some arrangements about the use case diagram and the use case scenario.
 * Some classes should be determined for the class diagram.
 * All sequence diagrams which are necessary should be drawn.
 
-###Outcomes:
+### Outcomes:
 * The use case diagram will revised according to the explanation of the lecture on Tuesday.
 * Some members will create some sequence diagrams.
 * Some classes are determined for the class diagram.
@@ -36,7 +36,7 @@
   * Notification
 
 
-###Assignments:
+### Assignments:
 * The deadline of all assignments is 12 March midnight.
 * The revision of the use case diagram is assigned to Doğa Can. 
 * The creation of the scenario for use case is assigned to Emre. (after feedback from the customer) 
