@@ -37,13 +37,13 @@ Sequence Diagrams will be added.
 ![] (http://i.hizliresim.com/1LD1p5.png)
 
 # Search Diagram : 
-![] (http://i.hizliresim.com/DP6z5Z.png)
+![](http://i.hizliresim.com/DP6z5Z.png)
 
 # Concert information flag Diagram : 
-![] (http://i.hizliresim.com/AL6o57.png)
+![](http://i.hizliresim.com/AL6o57.png)
 
 # Edit Concert Page Diagram : 
-![] (http://i.hizliresim.com/M0gz8M.jpg)
+![](http://i.hizliresim.com/M0gz8M.jpg)
 
 # Delete Concert Page Diagram : 
-![] (http://i.hizliresim.com/aLM4p2.jpg)
+![](http://i.hizliresim.com/aLM4p2.jpg)
