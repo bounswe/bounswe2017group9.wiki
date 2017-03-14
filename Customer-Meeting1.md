@@ -7,17 +7,17 @@
  * Fatih Güven
  * Necip Fazıl Ergün
 
-###Before Meeting:
+### Before Meeting:
 * There are some questions about Mockups in the team meeting 4.
 * These questions are arranged during the team meeting.
 * Three members are chosen to go to the customer meeting.
 
-###Meeting Objectives:
+### Meeting Objectives:
 * The aim is to determine which case should be included in Mockups.
 * Another aim is to determine whether the information about the ticket and the price exists into the application.
 * Another one is to state what the search page contains.  
 
-###Outcomes:
+### Outcomes:
 * Create Concert Page, Basic Search and Advanced Search Page should exist in Mockups.
 * The issue about the ticket shouldn't be included into the application.
 * Advanced Search Page should contain the price range, concert name, date/time, location, genre.
