@@ -10,18 +10,18 @@
 
 
 ### Diagrams
-* [Use Case Diagram] (https://github.com/bounswe/bounswe2017group9/wiki/Use-Case-Diagram)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2017group9/wiki/Use-Case-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group9/wiki/Sequence-Diagrams)
 * [Class Diagrams](https://github.com/bounswe/bounswe2017group9/wiki/Class-Diagrams)
 
 
 ### Meeting Notes
-* [Meeting Note 1] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note1)
-* [Meeting Note 2] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note2)
-* [Meeting Note 3] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note3)
-* [Meeting Note 4] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note4)
-  * [Customer Meeting] (https://github.com/bounswe/bounswe2017group9/wiki/Customer-Meeting1) 
-* [Meeting Note 5] (https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note5)
+* [Meeting Note 1](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note1)
+* [Meeting Note 2](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note2)
+* [Meeting Note 3](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note3)
+* [Meeting Note 4](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note4)
+  * [Customer Meeting](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Meeting1) 
+* [Meeting Note 5](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note5)
 
 ### Assignments
-* [API Research] (https://github.com/bounswe/bounswe2017group9/wiki/API-Research)
+* [API Research](https://github.com/bounswe/bounswe2017group9/wiki/API-Research)
