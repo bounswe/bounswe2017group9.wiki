@@ -10,6 +10,7 @@ Meeting Note Feedback:
 ---
 * Kişisel assignmentlar tablo halinde belirtilebilir. (Daha açık olur)
 * Exact deadline istiyor hoca.
+* Exact deadline derken, herkese aynı deadline vermememizi istiyor. Yani önceki aşamada class diagram, sequence diagram'dan önce yapılmalıydı dedi, fakat biz deadline'ları aynı verdiğimiz için karışmış.
   
 ***
   
