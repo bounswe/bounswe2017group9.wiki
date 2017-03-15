@@ -22,6 +22,7 @@
 * [Meeting Note 4](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note4)
   * [Customer Meeting](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Meeting1) 
 * [Meeting Note 5](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note5)
+* [Meeting Note 6](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note6)
 
 ### Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group9/wiki/API-Research)
