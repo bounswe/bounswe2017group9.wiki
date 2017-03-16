@@ -45,7 +45,7 @@
 **Assignments:**
 
 | Who | Assignment | Deadline (Date and Time)|
-| Fatih | Create a Google Doc for the suggestions of the functions of the classes |  17.03.2017 - 12.00|
+| Fatih | Create a Google Doc for the suggestions of the functions of the classes |  17.03.2017 - 17.00|
 | Each group member | Fill out the Google Doc for the suggestions of the functions of the classes | 18.03.2017 - 12.00|
 | Fatih | Revise the class diagram | 18.03.2017 - 23.59 |
 | Each group member | Revise the own sequence diagrams | 19.03.2017 - 23.59 |
