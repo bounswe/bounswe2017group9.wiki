@@ -14,7 +14,7 @@ Sequence Diagrams will be added.
 
 # Edit Review Diagram:
 
-![] (http://i.hizliresim.com/YDW7Bl.png)
+![](http://i.hizliresim.com/YDW7Bl.png)
 
 # Add Comment Diagram:
 
