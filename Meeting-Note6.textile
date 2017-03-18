@@ -27,7 +27,7 @@
   * May the activities which are independent from each other be in the same milestone?
   * Does this project planning contain the milestones from CmpE 451 Course?
   * Which criteria are important for milestone to be divided?
-* There should be a meeting with the customer in order for these questions to be eliminated.   
+* These questions should be asked to the customer via Piazza.    
 * The customer meeting will be on 17 March between 12:00-13:30. 
 * Each member will specify the functions of classes which was created in previous week. The suggestions of the functions will be in Google doc. 
 * The class diagram will be arranged according to these functions.
