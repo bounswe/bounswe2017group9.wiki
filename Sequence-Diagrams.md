@@ -10,7 +10,7 @@ Sequence Diagrams will be added.
 
 # Create Review Diagram:
 
-![](http://i.hizliresim.com/Eg6dD8.png)
+![](http://i.hizliresim.com/p0EXWJ.png)
 
 # Edit Review Diagram:
 
