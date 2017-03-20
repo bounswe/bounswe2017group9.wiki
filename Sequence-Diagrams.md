@@ -2,11 +2,11 @@ Sequence Diagrams will be added.
 
 # Edit Profile Page Diagram:
 
-![](http://i.hizliresim.com/X0qjg7.png)
+![](http://i.hizliresim.com/ldE3yJ.png)
 
 # Create a Concert Page Diagram:
 
-![](http://i.hizliresim.com/oj85aQ.png)
+![](http://i.hizliresim.com/5gYL2L.png)
 
 # Create Review Diagram:
 
