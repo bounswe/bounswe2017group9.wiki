@@ -51,7 +51,15 @@
 | Each group member | Revise the own sequence diagrams | 19.03.2017 - 23.59 |
 | Each group member | Create milestones, activities, tasks and the gantt charts | 19.03.2017 - 23.59 |
 | Begün | Arrange the Group Wiki Page | 20.03.2017 - 23.59 |
-| Begün | Arrange the Group Wiki Page | 20.03.2017 - 23.59 |
-| Begün | Arrange the Group Wiki Page | 20.03.2017 - 23.59 |
-| Begün | Arrange the Group Wiki Page | 20.03.2017 - 23.59 |
-| Begün | Arrange the Group Wiki Page | 20.03.2017 - 23.59 |
+| Efehan Atıcı | Milestone-1 | 21.03.2017 - 09.00 |
+| Emre Kahreman | Milestone-1 | 21.03.2017 - 09.00 |
+| Necip Fazıl Ergün | Milestone-2 | 21.03.2017 - 09.00 |
+| Mehmet Akif  | Milestone-2 | 21.03.2017 - 09.00 |
+| Begün Ünal  | Milestone-3 | 21.03.2017 - 09.00 |
+| Hilal Dönmez  | Milestone-3 | 21.03.2017 - 09.00 |
+| İhsan Öztürk  | Milestone-4 | 21.03.2017 - 09.00 |
+| Doğa Can Dorum  | Milestone-4 | 21.03.2017 - 09.00 |
+| Fatih Güven  | Milestone-5 | 21.03.2017 - 09.00 |
+| Emre Kahreman  | Milestone-6 | 21.03.2017 - 09.00 |
+| Efehan Atıcı  | Milestone-6 | 21.03.2017 - 09.00 |
+| Kasım Bozdağ  | Milestone-7 | 21.03.2017 - 09.00 |
