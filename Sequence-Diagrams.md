@@ -47,3 +47,9 @@
 
 # Delete Concert Page Diagram : 
 ![](http://i.hizliresim.com/aLM4p2.jpg)
+
+# Sort Comments Diagram : 
+![](http://i.hizliresim.com/j8ByRJ.png)
+
+# Up/Down For Comments Diagram : 
+![](http://i.hizliresim.com/7qA6ZW.png)
