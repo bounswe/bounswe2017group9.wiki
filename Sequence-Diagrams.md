@@ -34,10 +34,10 @@
 ![](http://i.hizliresim.com/vb8kLR.png)
 
 # Forgot Password Diagram : 
-![](http://i.hizliresim.com/1LD1p5.png)
+![](http://i.hizliresim.com/O0Eomn.png)
 
 # Search Diagram : 
-![](http://i.hizliresim.com/DP6z5Z.png)
+![](http://i.hizliresim.com/ojEOoX.png)
 
 # Concert information flag Diagram : 
 ![](http://i.hizliresim.com/AL6o57.png)
