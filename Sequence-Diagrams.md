@@ -1,4 +1,4 @@
-Sequence Diagrams will be added.
+
 
 # Edit Profile Page Diagram:
 
@@ -14,7 +14,7 @@ Sequence Diagrams will be added.
 
 # Edit Review Diagram:
 
-![](http://i.hizliresim.com/YDW7Bl.png)
+![](http://i.hizliresim.com/r3EJvm.png)
 
 # Add Comment Diagram:
 
