@@ -25,6 +25,9 @@
 * [Meeting Note 5](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note5)
 * [Meeting Note 6](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note6)
 
+### Milestones
+* [Milestone #1](https://github.com/bounswe/bounswe2017group9/wiki/Milestone-%231)
+
 ### Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group9/wiki/API-Research)
   
