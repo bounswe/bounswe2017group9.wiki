@@ -7,6 +7,7 @@
   * [Mobile Mockups](https://github.com/bounswe/bounswe2017group9/wiki/Mobile-Mockup)
 * [Use Cases](https://github.com/bounswe/bounswe2017group9/wiki/Use-Cases)
   * [Scenarios](https://github.com/bounswe/bounswe2017group9/wiki/Scenario)
+* [Project Plan](https://github.com/bounswe/bounswe2017group9/wiki/Project-Plan)
 
 
 ### Diagrams
