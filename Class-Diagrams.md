@@ -1,4 +1,4 @@
-![Class Diagram](http://i.hizliresim.com/5gMYQd.jpg)
+![Class Diagram](http://i.hizliresim.com/7qAgLr.png)
   
 **SemanticTag**:  
 ---
