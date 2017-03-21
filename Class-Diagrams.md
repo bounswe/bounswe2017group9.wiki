@@ -1,4 +1,6 @@
 ![Class Diagram](http://i.hizliresim.com/7qAgLr.png)
+
+[XML file for Class Diagram](https://github.com/bounswe/bounswe2017group9/blob/master/Class%20Diagram.xml)
   
 **SemanticTag**:  
 ---
