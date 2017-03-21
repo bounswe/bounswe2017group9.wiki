@@ -43,10 +43,10 @@
 ![](http://i.hizliresim.com/AL6o57.png)
 
 # Edit Concert Page Diagram : 
-![](http://i.hizliresim.com/M0gz8M.jpg)
+![](http://i.hizliresim.com/QaQ2nA.png)
 
 # Delete Concert Page Diagram : 
-![](http://i.hizliresim.com/aLM4p2.jpg)
+![](http://i.hizliresim.com/dPXBJZ.png)
 
 # Sort Comments Diagram : 
 ![](http://i.hizliresim.com/j8ByRJ.png)
