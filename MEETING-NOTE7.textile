@@ -1,0 +1,62 @@
+*MEETING NOTE 7 (March 20)*
+**Date:** 20.03.2017 - Monday <br />
+**Time:** 15.00 <br />
+**Location:** BM Lounge <br />
+**Attendants:**<br />
+* Hilal Dönmez
+* Begün Ünal
+* Fatih Güven
+* Efehan Atıcı
+* Emre Kahreman
+* Necip Fazıl Ergün
+* İhsan Öztürk
+* Doğa Can Dorum
+
+**Before Meeting:**
+* Each group member has knowledge about new assignment which is related with the milestone.
+* Each group member has read the mail taken from Can Tunca.
+* Each group member has thought about the part of the project which he/she will be interested in. 
+
+**Meeting Objectives:**
+* Milestones and deliverable parts should be determined. 
+* Some future events and the future plan should be specified.
+* Gantt Chart for the activities should be drawn.
+
+**Outcomes:**
+* Our project is divided into four parts.
+  * Web Service
+  * Web BackEnd
+  * Web FrontEnd
+  * Android
+
+* Each member is assigned to one of these parts according to technical and personal skills. 
+* There are 7 milestones which are determined during meeting.
+* In order to generate the milestones , members are classified.
+* Each group deals with a milestone.
+* These milestones gather around the same table. Thus, Google Doc is generated. 
+
+
+**Specific partition of the project:**
+
+| Who | Major Work|
+| Fatih Güven - Mehmet Akif Yücel - Kasım Bozdağ | Web Service|
+| Begün Ünal - İhsan Öztürk | Web BackEnd|
+| Efehan Atıcı - Doğa Can Dorum - Emre Kahreman | Web FrontEnd|
+| Fatih Güven - Hilal Dönmez - Necip Fazıl Ergün - Emre Kahreman | Android| 
+
+**Assignments:**
+
+| Who | Assignment | Deadline (Date and Time)|
+| Fatih | Create a Google Doc for the milestones |  20.03.2017 - 16.30|
+| Efehan Atıcı | Milestone-1 | 21.03.2017 - 09.00 |
+| Emre Kahreman | Milestone-1 | 21.03.2017 - 09.00 |
+| Necip Fazıl Ergün | Milestone-2 | 21.03.2017 - 09.00 |
+| Mehmet Akif  | Milestone-2 | 21.03.2017 - 09.00 |
+| Begün Ünal  | Milestone-3 | 21.03.2017 - 09.00 |
+| Hilal Dönmez  | Milestone-3 | 21.03.2017 - 09.00 |
+| İhsan Öztürk  | Milestone-4 | 21.03.2017 - 09.00 |
+| Doğa Can Dorum  | Milestone-4 | 21.03.2017 - 09.00 |
+| Fatih Güven  | Milestone-5 | 21.03.2017 - 09.00 |
+| Emre Kahreman  | Milestone-6 | 21.03.2017 - 09.00 |
+| Efehan Atıcı  | Milestone-6 | 21.03.2017 - 09.00 |
+| Kasım Bozdağ  | Milestone-7 | 21.03.2017 - 09.00 |
