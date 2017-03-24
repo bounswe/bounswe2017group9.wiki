@@ -20,3 +20,4 @@
    * [Customer Meeting](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Meeting1) 
 * [Meeting Note 5 (March 10)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note5)
 * [Meeting Note 6 (March 16)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note6)
+  * [Meeting Note 6S (March 20)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note6S)
