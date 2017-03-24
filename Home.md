@@ -25,6 +25,7 @@ Here is the [project description.](https://github.com/bounswe/bounswe2017group9/
   * [Meeting Note 6S (March 20)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note6S)
 
 ### Recent News 
+* [Milestones](https://github.com/bounswe/bounswe2017group9/wiki/Milestone-%231) have been an important part of the project. Work on it.
 * Project Design has developed with [Sequence Diagrams](https://github.com/bounswe/bounswe2017group9/wiki/Sequence-Diagrams).
 * [Class Diagram](https://github.com/bounswe/bounswe2017group9/wiki/Class-Diagrams) has been created. 
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group9/wiki/Use-Case-Diagram) has contributed to project development. Check it out. 
