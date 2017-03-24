@@ -1,4 +1,4 @@
-Here is the [project description](https://github.com/bounswe/bounswe2017group9/wiki/Project-Description)
+Here is the [project description.](https://github.com/bounswe/bounswe2017group9/wiki/Project-Description)
 
 ### Members: 
 
@@ -23,3 +23,12 @@ Here is the [project description](https://github.com/bounswe/bounswe2017group9/w
 * [Meeting Note 5 (March 10)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note5)
 * [Meeting Note 6 (March 16)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note6)
   * [Meeting Note 6S (March 20)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note6S)
+
+### Recent News 
+* Project Design has developed with [Sequence Diagrams](https://github.com/bounswe/bounswe2017group9/wiki/Sequence-Diagrams).
+* [Class Diagram](https://github.com/bounswe/bounswe2017group9/wiki/Class-Diagrams) has been created. 
+* [Use Case Diagram](https://github.com/bounswe/bounswe2017group9/wiki/Use-Case-Diagram) has contributed to project development. Check it out. 
+* [Use Cases](https://github.com/bounswe/bounswe2017group9/wiki/Use-Cases) are prepared. Take a look at them.  
+* Work on the mockups which are [web mockups](https://github.com/bounswe/bounswe2017group9/wiki/Web-Mockup) 
+and [mobile mockups](https://github.com/bounswe/bounswe2017group9/wiki/Mobile-Mockup).
+* We have started to work the project with [communication plan](https://github.com/bounswe/bounswe2017group9/wiki/Communication-Plan) and [requirements](https://github.com/bounswe/bounswe2017group9/wiki/Requirements).
