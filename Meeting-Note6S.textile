@@ -11,6 +11,7 @@
 * Necip Fazıl Ergün
 * İhsan Öztürk
 * Doğa Can Dorum
+* Mehmet Akif Yücel
 
 **Before Meeting:**
 * Each group member has knowledge about new assignment which is related with the milestone.
