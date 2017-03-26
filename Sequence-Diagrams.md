@@ -14,7 +14,7 @@
 
 # Edit Review Diagram:
 
-![](http://i.hizliresim.com/r3EJvm.png)
+![](http://i.hizliresim.com/GBBdqZ.png)
 
 # Add Comment Diagram:
 
