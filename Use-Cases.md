@@ -115,7 +115,9 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
   * Genre
   * Location
   * Date
-* Registered user completes the creation by clicking the confirm button.
+* System searches and displays concerts for given input.
+* If the user agrees that there's a duplicate concert, the page can't be created.
+* If the user doesn't agree that there's a duplicate concert, user completes the creation by clicking the confirm button.
 
 **Postconditions:** 
 
@@ -262,7 +264,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 **Steps:**
 * Registered user clicks on an attended concert page.
 * Registered user clicks on <create review> button
-* Registered user fills the review form.
+* Registered user writes his/her review.
 * Registered user rates the concert on a scale of 1 to 5 where 1 is the lowest and 5 is the highest.
 * Registered user clicks on <apply> button.
 
@@ -321,8 +323,13 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 
 **Steps:**
 * Registered user clicks on a concert page.
-* User will click on the true(tick) or false(cross) button at the location.
-* When cross button is clicked an alternative location must be given. 
+* User will click on the true(tick) or false(cross) button for one of the following property:
+  * Location
+  * Date
+  * Artist name
+  * Concert name
+  * Price
+* When cross button is clicked a substitute information must be given. 
 
 **Postconditions:** 
 * System increases by one the number of ticks or crosses.
