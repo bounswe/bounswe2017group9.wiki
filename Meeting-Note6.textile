@@ -33,10 +33,8 @@
 * The class diagram will be arranged according to these functions.
 * Each member will revise the own sequence diagrams according to the class diagram which will be revised.
 * Our group wiki page will be arranged.  
-* There are two types of milestones which are the assignments from beginning of the course up to now and the assignments from now to the end of the semester. 
-* There are two groups for these two types of milestones. 
-  * First group:
-  * Second group:
+* There are some types of milestones which are the assignments from beginning of the course up to now and the assignments from now to the end of the semester. 
+* These types of milestones will be determined exactly after the customer meeting. 
 * Each member will search a tool for gantt charts and share it into WhatsApp CmpE352 group.
 * After these two groups prepare the milestones , they will generate the gantt charts of the milestones.  
  
