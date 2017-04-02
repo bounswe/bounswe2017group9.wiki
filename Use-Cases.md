@@ -57,7 +57,23 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 **Postconditions:** 
 * System will save the new password of the user.
 
-## #4 Search
+## #4 Basic Search
+**Actor(s):** Registered and Unregistered User
+
+**Goal:** Search users, upcoming concerts, locations and artists with any key.
+
+**Preconditions:** 
+* Both registered and unregistered users can search. 
+
+**Steps:**
+* User clicks on the explore button and go to the search page.
+* User can search the concerts by writing a keyword. 
+* User clicks on the search button and see the results.
+
+**Postconditions:** 
+* System will search, and according to the criteria that user writes it will show the results to user.
+
+## #5 Advanced Search
 **Actor(s):** Registered and Unregistered User
 
 **Goal:** Search users and upcoming concerts with any key , date , genre , location or price.
@@ -73,12 +89,13 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
    - Location
    - Date
    - Price Range
+* User can combine the filters by choosing different conditions.
 * User clicks on the search button and see the results.
 
 **Postconditions:** 
 * System will search the concerts with the criteria that user writes and show the results to user.
- 
-## #5 Edit Profile
+  
+## #6 Edit Profile
 **Actor(s):** Registered User
 
 **Goal:** Change the information displayed on the user's profile page.
@@ -99,7 +116,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 * System changes the information on user's profile page according to the user's input.
 * User's profile information is available for all users to see.
 
-## #6 Create Concerts
+## #7 Create Concerts
 **Actor(s):** Registered Users
 
 **Goal:** Create a page about an upcoming concert.
@@ -123,7 +140,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 
 * System will create a new concert page according to the information given by user.
 
-## #7 Edit Concerts
+## #8 Edit Concerts
 **Actor(s):** Registered Users
 
 **Goal:** Edit a concert page which has been created by the same registered user.
@@ -147,7 +164,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 * The other information, comments, ratings and attendee informations remain the same as they were before editing.
 * The edited concert page is displayed.
 
-## #8 Delete Concerts
+## #9 Delete Concerts
 **Actor(s):** Registered Users
 
 **Goal:** Delete a concert page which has been created by the same registered user.
@@ -166,7 +183,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 * The related concert page becomes invisible for everyone.
 * System deletes all related information.
 
-## #9 Create Comments
+## #10 Create Comments
 **Actor(s):** Registered User
 
 **Goal:** Adding a Comment on a Concert
@@ -186,7 +203,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 * Comment is added to end of the list.
 * Topic is added to user's commented on list.
 
-## #10 Edit Comments
+## #11 Edit Comments
 **Actor(s):** Registered users.
 
 **Goal:** Editing a comment.
@@ -204,7 +221,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 * Admins shall be able to see the past version of the change.
 * User who edited the comment shall be able to see the past version of the change.
 
-## #11 Delete Comments
+## #12 Delete Comments
 **Actor(s):** System Admins and User who added the comment.
 
 **Goal:** Deleting comment or comments
@@ -221,7 +238,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 **Postconditions:**
 * Admin/User removed the comment and it becomes invisible for users.
 
-## #12 Sort Comments
+## #13 Sort Comments
 **Actor(s):** Registered users.
 
 **Goal:** Looking the comments with chosen choice, taken most like comment to fewer, or latest comment to earlier.
@@ -236,7 +253,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 **Postconditions:**
 * Comments were listed from latest comment to earlier.
 
-## #13 Up/down vote for comments
+## #14 Up/down vote for comments
 **Actor(s):** Registered users.
 
 **Goal:** Showing a users' thougth about a comment.
@@ -253,7 +270,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 * System increases by one the number of likes or dislikes of the comment.
 * User shall see the number of likes and dislikes of the comment with the change of his/her vote.
 
-## #14 Create Review
+## #15 Create Review
 **Actor(s):** Registered User
 
 **Goal:** Create a review for an attended concert to be displayed on the user's profile page.
@@ -274,7 +291,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 * The review and rating are displayed on the user's profile page.
 * Concert average rating changes according to the new rating.
 
-## #15 Edit Review
+## #16 Edit Review
 **Actor(s):** Registered User
 
 **Goal:** Edit a review for an attended concert to be displayed on the user's profile page.
@@ -296,7 +313,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 * If the registered user edits the rate of the concert, the concert average rating changes according to the new rating.
 
 
-## #16 Follow user
+## #17 Follow user
 **Actor(s):**Registered User
 
 **Goal:**Following a user successfully
@@ -311,7 +328,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 
 **Postconditions:** All things about the user will appear when posted.
 
-## #17 Concert information flag
+## #18 Concert information flag
 **Actor(s):**Registered User
 
 **Goal:**Affirm the location of Concert
@@ -335,7 +352,7 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 * System increases by one the number of ticks or crosses.
 * When number of crosses reaches the limit an alternative location will be selected.
 
-## #18 View Concert Page
+## #19 View Concert Page
 **Actor(s):**Registered and Unregistered User
 
 **Goal:**See the concert details
