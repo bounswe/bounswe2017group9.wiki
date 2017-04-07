@@ -13,11 +13,32 @@
 
 **Before Meeting:**
 * Each group member has knowledge about new assignment which is related with API. 
+* Each group member reviews the assignments up to now.
+* Each group member takes care of the mistakes and the shortcomings.
 
 **Meeting Objectives:**
+* Customer feedback taken on 22/03/2017 should be evaluated carefully.
+* Mistakes and the shortcomings should be eliminated.
+* New assignment which is associated with API should be considered. Necessary division of labor should be determined.
+  
 
 **Outcomes:**
+* The mistakes and the shortcomings are determined according to the customer feedback.
+* There should be some arrangements about the class diagram, the sequence diagrams, the use case diagram.
+* The Gantt Chart should be drawn after the milestones are revised.
+* The recommendation part of the project should be considered more carefully. 
+* The Google Doc which was created before should be shared with team members again via WhatsAPP in order to update the class diagram and recommendation part.
+* Example code should be searched for each member to understand API features more clearly. Hilal should share it with team members until 07.04.2017 midnight.
+* There should be a meeting on 10.04.2017 between 13:00-14:00 in order to talk about the API in more detail.
 
 **Assignments:**
 
 | Who | Assignment | Deadline (Date and Time)|
+| Hilal | Share Google Doc to arrange the class diagram | 07.04.2017-24.00 |
+| Hilal | Search the example code to understand API | 07.04.2017-24.00 |
+| Each team member | Revise the own milestone | 09.04.2017-18.00 |
+| Each team member | Revise and update Google Doc to arrange class diagram | 09.04.2017-19.00 |
+| Hilal | Create the Gantt Chart | 09.04.2017-24.00 |
+| Each team member | Revise her/his own sequence diagrams | 09.04.2017-24.00 |
+| Emre | Revise the use case scenario | 09.04.2017-24.00|
+| Doğa Can | Revise and update the use case diagram | 09.04.2017-24.00 |
