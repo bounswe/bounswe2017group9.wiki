@@ -3,7 +3,7 @@
 Rudolph was born in England and he is 26 years old. One day in high school his friends encourage him to go to Quenn
 Concert in Hyde Park. At these years, Rudolph was unsocial and he had too few things to do as hobies. He decides 
 to go with their friends and discovers his most favorite hobby, going concerts. In the following years, this activity
-makes the Rudolph happier and whenever he faces with some struggles, misfortunes or undesired incidents he prefers to go concerts to feel good. He searches blogs, facebook groops, twitter and some websites on the internet to follow the concerts and musical activities. One day he sees "concerter.com" on the google while he searching about artists:
+makes the Rudolph happier and whenever he faces with some struggles, misfortunes or undesired incidents he prefers to go concerts to feel good. He searches blogs, facebook groops, twitter and some websites on the internet to follow the concerts and musical activities. One day he sees "concerter.com" on the google while he was searching about artists:
 
 * 1.1. He opens the webpage and the first page he sees is the unregistered user page.
 * 1.2. After that, he wants to check out the concerts on the main page. He clicks on an upcoming Rihanna concert.
