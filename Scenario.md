@@ -22,19 +22,20 @@ makes the Rudolph happier and whenever he faces with some struggles, misfortunes
 * 1.15. He fills out the information needed to create a concert, and after he created the concert, it is displayed in his profile page.
 
 
-# Scenario 2
-* 2.1. The main character in this scenario is "Sarah Sweeney" who is the sister of the "Rudolph Sweeney" mentioned in the the first scenario.
-* 2.2. Sarah hears about our website from his brother and decides to check it out.
-* 2.3. She opens the webpage and she wants to sign-up to the website.
-* 2.4. She signs-up to the website with following the steps mentioned in the first scenario.
-* 2.5. After registering, she uses the search bar and types "Rudolph Sweeney".
-* 2.6. She sees "Rudolph Sweeney"s profile page and clicks on `follow` button in that page.
-* 2.7. Next, she wants to mark some concerts that she previously attended and rate/comment some of them.
-* 2.8. She clicks the explore button to make advanced search. Advanced search page is open.
-* 2.9. She enters keywords: Genre: Pop, Location: Amsterdam. Clicks the search button and sees all the list of pop concerts in Amsterdam. 
-* 2.10. Then she clicks the Beyonce Concert Page, marks as attended and rate the concert with point 4 over 5.
-* 2.11. She looks comments of the concert, clicks latest comments on the comment bar and sees recently added comments. She clicks like button for the last comment. 
-* 2.12. Next she goes to the homepage of the website and sees the recommended concerts part at the right.
-* 2.13. She sees Rihanna Concert in the recommended concerts. The reason of the seeing Rihanna concert is that she follows the Rudolph and Rudolph will attend the Rihanna Concert. 
-* 2.14. There is another concerts on the recommended concerts like Adele Concert which will be in Amsterdam. She sees this because she previously marked a concert as attended that is arranged in Amsterdam.
-* 2.15. She plans to go to the Rihanna Concert with Rudolph, so she checks attend button for that concert.
+### # Scenario 2
+# Sarah Sweeney
+Sarah is 43 years old and she is sister of the Rudolph Sweeney. She lives in London and she is a music teacher in primary school. She likes to spent time with his students and she sings lively songs with them. Her musical interest started when she was 5. Sarah imitated popstars on tv when she was a child and she saw them sometimes in her dreams. This passion made her a teacher. Sarah is registered a lot of website related to musics,concerts and artists to learn and share information with her students. One day she wants to surprise her intelligent students and she decides to go to concert with them. She is uncertain about which concert to go. Eventulally,she shares this idea with her brother and Rudolph suggests concerter.com to Sarah. Thus, Sarah can discover the website and the new concerts now:
+
+* 2.1. Sarah opens the webpage and she wants to sign-up to the website.
+* 2.2. She signs-up to the website with following the steps mentioned in the first scenario.
+* 2.3. After registering, she uses the search bar and types "Rudolph Sweeney".
+* 2.4. She sees "Rudolph Sweeney"s profile page and clicks on `follow` button in that page.
+* 2.5. Next, she wants to mark some concerts that she previously attended and rate/comment some of them.
+* 2.6. She clicks the explore button to make advanced search. Advanced search page is open.
+* 2.7. She enters keywords: Genre: Pop, Location: Amsterdam. Clicks the search button and sees all the list of pop concerts in Amsterdam. 
+* 2.8. Then she clicks the Beyonce Concert Page, marks as attended and rate the concert with point 4 over 5.
+* 2.9. She looks comments of the concert, clicks latest comments on the comment bar and sees recently added comments. She clicks like button for the last comment. 
+* 2.10. Next she goes to the homepage of the website and sees the recommended concerts part at the right.
+* 2.11. She sees Rihanna Concert in the recommended concerts. The reason of the seeing Rihanna concert is that she follows the Rudolph and Rudolph will attend the Rihanna Concert. 
+* 2.12. There is another concerts on the recommended concerts like Adele Concert which will be in Amsterdam. She sees this because she previously marked a concert as attended that is arranged in Amsterdam.
+* 2.13. She decides to go to the Rihanna Concert with her students, so she checks attend button for that concert.
