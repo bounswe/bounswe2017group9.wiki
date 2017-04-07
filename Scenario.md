@@ -1,9 +1,7 @@
 ### # Scenario 1
 # Rudolph Sweeney
 Rudolph was born in England and he is 26 years old. One day in high school his friends encourage him to go to Quenn
-Concert in Hyde Park. At these years, Rudolph was unsocial and he had too few things to do as hobies. He decides 
-to go with their friends and discovers his most favorite hobby, going concerts. In the following years, this activity
-makes the Rudolph happier and whenever he faces with some struggles, misfortunes or undesired incidents he prefers to go concerts to feel good. He searches blogs, facebook groops, twitter and some websites on the internet to follow the concerts and musical activities. One day he sees "concerter.com" on the google while he was searching about artists:
+Concert in Hyde Park. At these years, Rudolph was not an outgoing person and he didn't have anything to do as hobby. That day, he decides to go with their friends and discovers his most favorite hobby, going concerts. In the following years, this activity makes the Rudolph happier and whenever he faces with some struggles, misfortunes or undesired incidents he prefers to go concerts to feel good. He searches blogs, facebook groops, twitter and some websites on the internet to follow the concerts and musical activities. One day he sees "concerter.com" on the google while he was searching about artists:
 
 * 1.1. He opens the webpage and the first page he sees is the unregistered user page.
 * 1.2. After that, he wants to check out the concerts on the main page. He clicks on an upcoming Rihanna concert.
@@ -24,7 +22,7 @@ makes the Rudolph happier and whenever he faces with some struggles, misfortunes
 
 ### # Scenario 2
 # Sarah Sweeney
-Sarah is 43 years old and she is the sister of the Rudolph Sweeney. She lives in London and she is a music teacher in primary school. She likes to spent time with her students and she sings lively songs with them. Her musical interest started when she was 5. Sarah imitated popstars on tv when she was a child and she sometimes saw them in her dreams. This passion made her a teacher. Sarah is registered a lot of website related to musics,concerts and artists to learn and share information with her students. One day she wants to surprise her intelligent students and she decides to go to concert with them. She is uncertain about which concert to go. Eventulally,she shares this idea with her brother and Rudolph suggests concerter.com to Sarah. Thus, Sarah can discover the website and the new concerts now:
+Sarah is 43 years old and she is the older sister of the Rudolph Sweeney. She lives in London and she is a music teacher in primary school. She likes to spent time with her students and she sings lively songs with them. Her musical interest started when she was 5. Sarah imitated popstars on tv when she was a child and she sometimes saw them in her dreams. This passion made her a teacher. Sarah has registered to a lot of websites related to music, concerts and artists to learn and share information with her students. One day she wants to surprise her intelligent students and she decides to go to concert with them. She is uncertain about which concert to go. Eventually,she shares this idea with her brother and Rudolph suggests concerter.com to Sarah. Thus, Sarah can discover the website and the new concerts now:
 
 * 2.1. Sarah opens the webpage and she wants to sign-up to the website.
 * 2.2. She signs-up to the website with following the steps mentioned in the first scenario.
