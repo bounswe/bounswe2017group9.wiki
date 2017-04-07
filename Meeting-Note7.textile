@@ -35,7 +35,7 @@
 
 | Who | Assignment | Deadline (Date and Time)|
 | Hilal | Share Google Doc to arrange the class diagram | 07.04.2017-24.00 |
-| Hilal | Search the example code to understand API | 07.04.2017-24.00 |
+| Hilal | Search and share the example code to understand API | 07.04.2017-24.00 |
 | Each team member | Revise the own milestone | 09.04.2017-18.00 |
 | Each team member | Revise and update Google Doc to arrange class diagram | 09.04.2017-19.00 |
 | Hilal | Create the Gantt Chart | 09.04.2017-24.00 |
