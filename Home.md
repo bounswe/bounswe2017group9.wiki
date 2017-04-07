@@ -23,6 +23,7 @@ Here is the [project description.](https://github.com/bounswe/bounswe2017group9/
 * [Meeting Note 5 (March 10)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note5)
 * [Meeting Note 6 (March 16)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note6)
   * [Meeting Note 6S (March 20)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note6S)
+* [Meeting Note 7 (April 7)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note7)
 
 ### Recent News 
 * [Milestones](https://github.com/bounswe/bounswe2017group9/wiki/Milestone-%231) have been an important part of the project. Work on it.
