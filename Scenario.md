@@ -1,21 +1,25 @@
-# Scenario 1
-* 1.1. The main character in this scenario is "Rudolph Sweeney".
-* 1.2. Rudolph hears about our website from one of his friends and decides to check it out.
-* 1.3. He opens the webpage and the first page he sees is the unregistered user page.
-* 1.4. After that, he wants to check out the concerts on the main page. He clicks on an upcoming Rihanna concert.
-* 1.5. He comes across the concert page for Rihanna concert on 09.04.2017 which will be held on Vodafone Arena.
-* 1.6. He tries to attend the concert, but he is greeted with sign-up page.
-* 1.7. He signs-up to the website by providing an username, e-mail and a password.
-* 1.8. He fills out the form and creates his account. He gets transferred to his home page.
-* 1.9. Where, he can see his timeline and recommended concerts to him.
-* 1.10. He searches for the Rihanna concert that he wanted attend in first place.
-* 1.11. He finds the concert page and clicks on attend concert. He has successfully attended the Rihanna concert.
-* 1.12. He uses the website for about a month. And a month later, he comes back to his profile page to edit some information.
-* 1.13. He logs-out from the system. But then he gets a notification from the mobile application. He logs back in.
-* 1.14. And checks his notifications page.
-* 1.15. The next day, he discovers that there is an upcoming Twenty One Pilots concert in Istanbul. 
-* 1.16. He searches for it, but he cannot find the concert he has discovered. He creates a concert page for that concert.
-* 1.17. He fills out the information needed to create a concert, and after he created the concert, it is displayed in his profile page.
+### # Scenario 1
+# Rudolph Sweeney
+Rudolph was born in England and he is 26 years old. One day in high school his friends encourage him to go to Quenn
+Concert in Hyde Park. At these years, Rudolph was unsocial and he had too few things to do as hobies. He decides 
+to go with their friends and discovers his most favorite hobby, going concerts. In the following years, this activity
+makes the Rudolph happier and whenever he faces with some struggles, misfortunes or undesired incidents he prefers to go concerts to feel good. He searches blogs, facebook groops, twitter and some websites on the internet to follow the concerts and musical activities. One day he sees "concerter.com" on the google while he searching about artists:
+
+* 1.1. He opens the webpage and the first page he sees is the unregistered user page.
+* 1.2. After that, he wants to check out the concerts on the main page. He clicks on an upcoming Rihanna concert.
+* 1.3. He comes across the concert page for Rihanna concert on 09.04.2017 which will be held on Vodafone Arena.
+* 1.4. He tries to attend the concert, but he is greeted with sign-up page.
+* 1.5. He signs-up to the website by providing an username, e-mail and a password.
+* 1.6. He fills out the form and creates his account. He gets transferred to his home page.
+* 1.7. Where, he can see his timeline and recommended concerts to him.
+* 1.8. He searches for the Rihanna concert that he wanted attend in first place.
+* 1.9. He finds the concert page and clicks on attend concert. He has successfully attended the Rihanna concert.
+* 1.10. He uses the website for about a month. And a month later, he comes back to his profile page to edit some information.
+* 1.11. He logs-out from the system. But then he gets a notification from the mobile application. He logs back in.
+* 1.12. And checks his notifications page.
+* 1.13. The next day, he discovers that there is an upcoming Twenty One Pilots concert in Istanbul. 
+* 1.14. He searches for it, but he cannot find the concert he has discovered. He creates a concert page for that concert.
+* 1.15. He fills out the information needed to create a concert, and after he created the concert, it is displayed in his profile page.
 
 
 # Scenario 2
