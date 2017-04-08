@@ -123,26 +123,39 @@
   
   
 ## **2.Non-Functional Requirements**<br />
+
+***
 * 2.1 Language<br /> 
+
       * 2.1.1 User interface shall have English version.
+
 * 2.2 Portability<br />
-      * 2.2.1 All the system shall have Mobile(Android) and Web version.
-      * 2.2.2 The location should be provided by Google Maps API.
+
+      *  2.2.1 All the system shall have Mobile(Android) and Web version.
+      *  2.2.2 The location should be provided by Google Maps API.
+
 * 2.3 Flexibility<br />
+
       * 2.3.1 New features that are requested by customer should be performed efficiently. 
-        * 2.3.1.1 Not yet requested features such as buying tickets to the concerts shall be implemented without much effort when the customer wants to integrate them to the system.
+              * 2.3.1.1 Not yet requested features such as buying tickets to the concerts shall be implemented without much effort when the customer wants to integrate them to the system.
       * 2.3.2 The system shall be documented in a readable way and codes shall be commented properly.
-        * 2.3.2.1 Each person who starts to contribute the project shall inform and explain to other team members about the changes they have made.
+              * 2.3.2.1 Each person who starts to contribute the project shall inform and explain to other team members about the changes they have made.
+
 * 2.4 Reliability<br />
+
       * 2.4.1 All the system shall backed up everyday.
+
 * 2.5 Accessibility<br />
+
       * 2.5.1 The system shall be able to work 7 days 24 hours, not accounting for unexpected downtimes and planned updates.
       * 2.5.2 Situations that cause problems shall be handled in at most 1 hour. 
-      * 2.5.3 Waiting time for any page shall be at most 1 second.    
+      * 2.5.3 Waiting time for any page shall be at most 1 second.
+    
 * 2.6 Security<br />
-      * 2.7.1 User's password and information shall be properly protected.
-         * 2.7.1.1 Users shall have at least 8 characters in their passwords.
-         * 2.7.1.2 Users shall have at least 1 numeric, 1 special character and 1 letter in their passwords.
+
+      * 2.6.1 User's password and information shall be properly protected.
+           * 2.6.1.1 Users shall have at least 8 characters in their passwords.
+           * 2.6.1.2 Users shall have at least 1 numeric, 1 special character and 1 letter in their passwords.
 
 References:<br/>
 https://www.tutorialspoint.com/software_engineering/software_requirements.htm <br/>
