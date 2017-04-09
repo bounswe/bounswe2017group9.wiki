@@ -1,1 +1,1 @@
-Project Plan
+Our project plan with Gantt Chart is [here](https://app.smartsheet.com/b/publish?EQBCT=d24a6330f30b433eb22bcf2cfb10f510)
