@@ -10,7 +10,7 @@
 
 # Create Review Diagram:
 
-![](http://i.hizliresim.com/p0EXWJ.png)
+![](http://i.hizliresim.com/j8qyAL.png)
 
 # Edit Review Diagram:
 
