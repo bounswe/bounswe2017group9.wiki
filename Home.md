@@ -26,6 +26,7 @@ Here is the [project description.](https://github.com/bounswe/bounswe2017group9/
 * [Meeting Note 7 (April 7)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note7)
 
 ### Recent News 
+* [Project Plan](https://app.smartsheet.com/b/publish?EQBCT=d24a6330f30b433eb22bcf2cfb10f510) is created with Gantt Chart. 
 * [Milestones](https://github.com/bounswe/bounswe2017group9/wiki/Milestone-%231) have been an important part of the project. Work on it.
 * Project Design has developed with [Sequence Diagrams](https://github.com/bounswe/bounswe2017group9/wiki/Sequence-Diagrams).
 * [Class Diagram](https://github.com/bounswe/bounswe2017group9/wiki/Class-Diagrams) has been created. 
