@@ -16,9 +16,9 @@
 
 ![](http://i.hizliresim.com/GBBdqZ.png)
 
-# Add Comment Diagram:
+# Create(Add) Comment Diagram:
 
-![](http://i.hizliresim.com/m37AEY.png)
+![](http://i.hizliresim.com/Lyv5OG.png)
 
 # Edit Comment Diagram:
 
