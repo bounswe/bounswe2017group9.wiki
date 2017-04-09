@@ -2,11 +2,11 @@
 
 # Edit Profile Page Diagram:
 
-![](http://i.hizliresim.com/ldE3yJ.png)
+![](http://i.hizliresim.com/r30O8B.png)
 
 # Create a Concert Page Diagram:
 
-![](http://i.hizliresim.com/5gYL2L.png)
+![](http://i.hizliresim.com/LyvbEJ.png)
 
 # Create Review Diagram:
 
