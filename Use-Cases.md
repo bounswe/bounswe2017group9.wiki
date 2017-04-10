@@ -218,25 +218,24 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 
 
 **Postconditions:**
-* Admins shall be able to see the past version of the change.
 * User who edited the comment shall be able to see the past version of the change.
 
 ## #12 Delete Comments
-**Actor(s):** System Admins and User who added the comment.
+**Actor(s):** Registered user who added the comment.
 
 **Goal:** Deleting comment or comments
 
 **Preconditions:**
-* Admin or User who added the comment shall find the comment inappropriate.
+* Registered user who added the comment shall find the comment inappropriate.
 
 **Steps:**
 
-* Admin/User will click on the comment.
-* Admin/User will check the delete option.
-* Admin/User will approve that.
+* User will click on the comment.
+* User will check the delete option.
+* User will approve that.
 
 **Postconditions:**
-* Admin/User removed the comment and it becomes invisible for users.
+* User removed the comment and it becomes invisible for users.
 
 ## #13 Sort Comments
 **Actor(s):** Registered users.
