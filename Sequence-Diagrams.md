@@ -39,6 +39,9 @@
 # Search Diagram : 
 ![](http://i.hizliresim.com/ojEOoX.png)
 
+# Advanced Search Diagram :
+![](http://i.hizliresim.com/dPL9l7.png)
+
 # Concert information flag Diagram : 
 ![](http://i.hizliresim.com/AL6o57.png)
 
