@@ -382,4 +382,4 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 * System searches for recommended concerts using semantic tags and displays them on the same page.
 
 **Postconditions:**
-* ??
+* Registered user might decide to go one of the recommended concerts.
