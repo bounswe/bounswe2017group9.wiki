@@ -67,7 +67,7 @@
               * 1.1.2.5.2 Registered user shall be able to provide `semantic tags` which can be artist, location and genre information related to the concert.
           * 1.1.2.6 Registered users shall be able to mark a past concert as `attended`, or as `will attend`  if the concert date hasn’t arrived yet. 
           * 1.1.2.7 Registered users shall be able to follow or unfollow other registered users.
-          * 1.1.2.8 Registered users shall be able to rate the conserts that they attended .
+          * 1.1.2.8 Registered users shall be able to rate the concerts that they attended .
           * 1.1.2.9 Registered users shall be able to comment on the concerts that they attended as 'up-vote' and 'down-vote'.
           * 1.1.2.10 Registered users shall be able to add their `musical interests` to their profile page.
               * 1.1.2.10.1 Musical interests can be artist/band name and genre information.
