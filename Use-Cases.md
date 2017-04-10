@@ -367,3 +367,19 @@ Please click to see [Use Case Diagram](https://github.com/bounswe/bounswe2017gro
 **Postconditions:**
 * Registered user might decide to attend this concert.
 * Unregistered user might signup into application.
+
+## #20 Get Recommendations
+**Actor(s):**Registered User
+
+**Goal:**See the recommended concerts
+
+**Preconditions:**
+* The action can be completed by only registered users.
+* User must have a concert history and interested genres.
+
+**Steps:**
+* The user clicks on "get recommendations" button, on the search page.
+* System searches for recommended concerts using semantic tags and displays them on the same page.
+
+**Postconditions:**
+* ??
