@@ -153,7 +153,7 @@
     
 * 2.6 Security<br />
 
-      * 2.6.1 User's password and information shall be properly protected.
+      * 2.6.1 User's password and information shall be protected.
            * 2.6.1.1 Users shall have at least 8 characters in their passwords.
            * 2.6.1.2 Users shall have at least 1 numeric, 1 special character and 1 letter in their passwords.
 
