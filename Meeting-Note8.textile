@@ -1,0 +1,58 @@
+*MEETING NOTE 8 (April 10)*
+**Date:** 10.04.2017 - Monday <br />
+**Time:** 13.00 <br />
+**Location:** BM Lounge <br />
+**Attendants:**<br />
+* Hilal Dönmez
+* Begün Ünal
+* Fatih Güven
+* Efehan Atıcı
+* Emre Kahreman
+* Necip Fazıl Ergün
+* İhsan Öztürk
+* Kasım Bozdağ
+
+**Before Meeting:**
+* Each group member has knowledge about new assignment which is related with API. 
+* Each group member takes care of the mistakes and the shortcomings.
+* Each group member takes care of sequence diagrams and class diagram.
+
+**Meeting Objectives:**
+* Programming language should be determined to create API.
+* There should be some API functions and their assignments.
+* A framework should be determined to create a RESTful API.
+* A tool should be specified to test our API.
+* There should be some changes and arrangements on class diagram and sequence diagrams.
+
+**Outcomes:**
+* Gantt Chart will revised by Hilal until 15.04.2017 midnight.
+* Concert Manager and User Manager classes will added into class diagram.
+* Changes will be specified into Google Drive link. It will be published in WhatsApp. 
+* Each sequence diagram will revised according to the class diagram. 
+* JAVA is chosen for programming language to create an API.
+* JAX-RS is chosen as a framework to create RESTful API. 
+* Some functions are determined to assign each member.
+* Postman is chosen as a testing API tool. 
+
+**Assignments:**
+| Who | Assignment | Deadline (Date and Time)|
+| Hilal | Revise the Gantt Chart | 15.04.2017 - 23.59 |
+| Each member | Revise the Google drive link for class diagram | 17.04.2017 - 23.59 |
+| Each member | Revise their own sequence diagrams | 18.04.2017 - 23.59 |
+| Fatih | Create DataBase | 18.04.2017 - 23.59 |
+| İhsan | View/Create Concert | 23.04.2017 - 23.59 |
+| Fatih | Edit/Delete Concert | 23.04.2017 - 23.59 | 
+| Hilal | Login - Sign up | 23.04.2017 - 23.59 |
+| Efehan | Search Concert - Write Comment | 23.04.2017 - 23.59 |
+| Begün | GetCommentsForConcert - ConcertRating | 23.04.2017 - 23.59 |
+| Kasım | GetFollowersForUsers - FollowUser | 23.04.2017 - 23.59 |
+| Emre | GetUserProfile - CommentRating | 23.04.2017 - 23.59 |
+| Necip Fazıl | GetFollowingsForUser - AttendConcert | 23.04.2017 - 23.59 |
+| Doğa Can | GetAttendedListForConcert | 23.04.2017 - 23.59 |
+| Mehmet Akif | GetPreferences - SetPreferences | 23.04.2017 - 23.59 |
+
+   
+
+
+
+
