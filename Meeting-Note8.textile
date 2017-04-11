@@ -27,7 +27,7 @@
 **Outcomes:**
 * Gantt Chart will revised by Hilal until 15.04.2017 midnight.
 * Concert Manager and User Manager classes will added into class diagram.
-* Changes will be specified into Google Drive link. It will be published in WhatsApp. 
+* Changes will be specified into Google Drive link. It will be published in WhatsApp Group. 
 * Each sequence diagram will be revised according to the class diagram. 
 * JAVA is chosen for the programming language to create an API.
 * JAX-RS is chosen as a framework to create RESTful API. 
