@@ -1,4 +1,5 @@
-*MEETING NOTE 9 (May 5)*
+***MEETING NOTE 9 (May 5)***
+
 **Date:** 05.05.2017 - Friday <br />
 **Time:** 13.00 <br />
 **Location:** BM Lounge <br />
@@ -14,7 +15,9 @@
 * Each group member has knowledge about new assignment which is related with Quality Assurance
 
 **Meeting Objectives:**
-* THIS PART WILL BE DETAILED
+* Determining the test cases for acceptance tests.
+* Determining the test cases for unit tests.
+* Deciding on a framework for unit tests.
 
 
 **Outcomes:**
