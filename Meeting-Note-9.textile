@@ -23,8 +23,7 @@
 **Outcomes:**
 * Test cases for requirements are determined and assigned to some members.
 * Each member who contributed to our API will create JUnit Test of related functions.
-* JUnit Tests will be created for API Test by the related member.
-* The member will create own tests on own branch. 
+* The member will create own JUnit Test on own branch. 
 * JUnit Test will be merged by means of pull requests.  
  
 
