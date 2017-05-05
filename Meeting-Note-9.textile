@@ -21,20 +21,20 @@
 
 
 **Outcomes:**
-* THIS PART WILL BE DETAILED 
+* 
+(THIS PART WILL BE DETAILED) 
 
 **Assignments:**
 Test Case topics and member who is responsible for them are listed below.
-(THIS PART WILL BE DETAILED )
 
 | Who | Assignment | Deadline (Date and Time)|
-| TBA | Sign-up/Login With Social Media Accounts | TBA  |
-| TBA  | Search for registeren and unregistred user | TBA  |
-| TBA  | Following User | TBA  |
-| TBA  | Rating Concert and Comment | TBA |
-| TBA  | Attend Concert | TBA |
-| TBA  | Notification | TBA |
-| TBA  | Duplicate Concert Test | TBA |
-| TBA  | Getting Recommendation | TBA |
-| TBA  | Concert Creating | TBA |
+| İhsan Öztürk | Sign-up/Login With Social Media Accounts | 08.05.2017 - 23:59  |
+| İhsan Öztürk  | Rating Concert and Comment | 08.05.2017 - 23:59 |
+| Emre Kahreman  | Following User | 08.05.2017 - 23:59 |
+| Emre Kahreman  | Notification/Report | 08.05.2017 - 23:59 |
+| Mehmet Akif Yücel  | Search for registered and unregistred user | 08.05.2017 - 23:59  |
+| Necip Fazıl Ergün  | Attend Concert | 08.05.2017 - 23:59 |
+| Necip Fazıl Ergün | Duplicate Concert Test | 08.05.2017 - 23:59 |
+| Kasım Bozdağ  | Getting Recommendation | 08.05.2017 - 23:59 |
+| Doğa Can Dorum  | Concert Creating | 08.05.2017 - 23:59 |
 
