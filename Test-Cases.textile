@@ -11,10 +11,10 @@
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to user profile page | - | Loading user page | - | - | - |
-| 2 | Click Follow Button | - | The user account will be in following list of the user. The user will receive a “new follower” notification. | - | - | - |
+| 1 | Go to user profile page | URL | Loading user page | - | - | - |
+| 2 | Click Follow Button | Follow Button | The user account will be in following list of the user.  | - | - | - |
 	
-**Postconditions**: - 
+**Postconditions**: The followed user will receive a “new follower” notification.
 
 
 ***
