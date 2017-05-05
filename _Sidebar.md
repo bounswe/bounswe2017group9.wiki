@@ -8,12 +8,15 @@
 * [Use Cases](https://github.com/bounswe/bounswe2017group9/wiki/Use-Cases)
   * [Scenarios](https://github.com/bounswe/bounswe2017group9/wiki/Scenario)
 * [Project Plan](https://github.com/bounswe/bounswe2017group9/wiki/Project-Plan)
+* [Test Cases](https://github.com/bounswe/bounswe2017group9/wiki/Test-Cases)
 
 
 ### Diagrams
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group9/wiki/Use-Case-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group9/wiki/Sequence-Diagrams)
 * [Class Diagrams](https://github.com/bounswe/bounswe2017group9/wiki/Class-Diagrams)
+
+
 
 
 ### Meeting Notes
