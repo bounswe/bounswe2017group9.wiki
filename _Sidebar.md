@@ -27,6 +27,8 @@
   * [Meeting Note 6S](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note6S) 
 * [Meeting Note 7](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note7)
 * [Meeting Note 8](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note8)
+* [Meeting Note 9](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-9)
+
 
 ### Milestones
 * [Milestone #1](https://github.com/bounswe/bounswe2017group9/wiki/Milestone-%231)
