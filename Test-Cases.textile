@@ -1,0 +1,37 @@
+#Test Case 1
+
+**Test Title**: Following a User
+
+**Description**: A registered user shall be able to follow another user.
+
+**Related Requirement**:  1.1.2.7
+
+**Preconditions**:  User must be logged in, the user shouldn’t be following the user account already.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to user profile page | - | Loading user page | - | - | - |
+| 2 | Click Follow Button | - | The user account will be in following list of the user. The user will receive a “new follower” notification. | - | - | - |
+	
+**Postconditions**: - 
+
+
+***
+
+#Test Case 2
+
+**Test Title**:  ...
+
+**Description**: ...
+
+**Related Requirement**:  ...
+
+**Preconditions**:  ...
+
+**Steps**: 
+
+**Postconditions**:
+
+
+***
