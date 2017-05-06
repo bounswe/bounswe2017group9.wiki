@@ -38,3 +38,43 @@
 **Postconditions**:-
 
 ***
+
+#Test Case 3
+
+**Test Title**: ...
+
+**Description**: ...
+
+**Related Requirement**:  ...
+
+**Preconditions**:  ...
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | - | - | - | - | - | - |
+| 2 | - | - | - | - | - | - |
+	
+**Postconditions**:-
+
+***
+
+#Test Case 4
+
+**Test Title**: ...
+
+**Description**: ...
+
+**Related Requirement**:  ...
+
+**Preconditions**:  ...
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | - | - | - | - | - | - |
+| 2 | - | - | - | - | - | - |
+	
+**Postconditions**:-
+
+***
