@@ -14,24 +14,27 @@
 | 1 | Go to user profile page | URL | Loading user page | - | - | - |
 | 2 | Click Follow Button | Follow Button | The user account will be in following list of the user.  | - | - | - |
 	
-**Postconditions**: The followed user will receive a “new follower” notification.
+**Postconditions**:-
 
 
 ***
 
 #Test Case 2
 
-**Test Title**:  ...
+**Test Title**:  Getting Notification
 
-**Description**: ...
+**Description**: Registered user is notified when the users who they follow mark a concert as `will attend`.
 
-**Related Requirement**:  ...
+**Related Requirement**:  1.2.3.2 
 
-**Preconditions**:  ...
+**Preconditions**: Registered user follows the user @sweeney who marks a concert as `will attend`.
 
 **Steps**: 
 
-**Postconditions**:
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | @sweeney clicks attend button for a concert | topic_title="Bogazici Jazz Choir Concert" | - | - | - | - |
+| 2 | Notification sent to the user | message="Sweeney will attend Bogazici Jazz Choir concert in Istanbul" | - | - | - | - |
 
+**Postconditions**:-
 
 ***
