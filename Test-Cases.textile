@@ -45,7 +45,7 @@
 
 **Description**: A registered user marks a concert as "will attend".
 
-**Related Requirement**: 1.2.6.1
+**Related Requirement**: 1.1.2.6 and 1.2.6.1
 
 **Preconditions**:
    * User must be logged in to the system. (@sweeney)
@@ -54,10 +54,14 @@
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | - | - | - | - | - | - |
-| 2 | - | - | - | - | - | - |
+| 1 | @sweeney goes to "Twenty One Pilots Show" concert page | URL | "Twenty One Pilots Show" concert page shows up. | - | - | - |
+| 2 | @sweeney clicks "Will Attend checkbox" | Checkbox | Checkbox turns from empty to tick(✓). | - | - | - |
+| 3 | @sweeney sees a pop-up message | Pop-up feedback | Pop-up message appears and says "Successfully added to your upcoming concerts." | - | - | - |
 	
-**Postconditions**:-
+**Postconditions**:
+   * The user (@sweeney) will be added to the attendees of the concert (Twenty One Pilots Show).
+   * The concert (Twenty One Pilots Show) will be added to the upcoming concerts list on the user's (@sweeney) profile page.
+   * The followers of the user (@sweeney) will be notified.
 
 ***
 
@@ -71,13 +75,24 @@
 
 **Preconditions**:  
    * User must be logged in to the system. (@sweeney)
-   * Registered user opened create a concert page. (Twenty One Pilots Show)
+   * Registered user clicks "Create a new concert page" link from the navigation bar.
+   * A concert page was created with the information of concert name:Twenty One Pilots Show, artist name:Twenty One Pilots, location:Küçük Çiftlik Park/İstanbul, date:17.04.2017, time:21:00, ticket price:$100.
 
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | - | - | - | - | - | - |
-| 2 | - | - | - | - | - | - |
+| 1 | Create new concert page opens | URL | Create new concert page shows up. | - | - | - |
+| 2 | @sweeney fills up the form (from the viewpoint of the the system, inputs are 
+"name='Twenty One Pilots Show', 
+artistName='Twenty One Pilots', 
+location=<city='İstanbul', address='Küçük Çiftlik Park'>, 
+dateTime='2017-04-17T21:00:00Z'") | Similar concerts search/recommendation according to given values. | 5 concert pages shows up on the side menu with similar information with respect to the ones @sweeney entered. The uppermost one is the concert with information of 
+concert name:Twenty One Pilots Show, 
+artist name:Twenty One Pilots, 
+location:Küçük Çiftlik Park/İstanbul, 
+date:17.04.2017, time:21:00, 
+ticket price:$100.| - | - | - |
+| 3 | @sweeney clicks "Same Concert" button under the concert which is the uppermost concert of the side menu. | "Same Concert" button | System does not create a concert page and displays the related previously created concert page.  | - | - | - |
 	
 **Postconditions**:-
 
