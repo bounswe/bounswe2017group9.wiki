@@ -41,11 +41,55 @@
 
 #Test Case 3
 
+**Test Title**: Attend Concert
+
+**Description**: A registered user marks a concert as "will attend".
+
+**Related Requirement**: 1.2.6.1
+
+**Preconditions**:
+   * User must be logged in to the system. (@sweeney)
+   * Registered user opened an existing concert page. (Twenty One Pilots Show)
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | - | - | - | - | - | - |
+| 2 | - | - | - | - | - | - |
+	
+**Postconditions**:-
+
+***
+
+#Test Case 4
+
+**Test Title**: Duplicate Concert Test
+
+**Description**: User tries to create a duplicate of an existing concert page, system warns the user about this issue; then, user sees that the concert page he/she is currently creating was created before, and the user cancels process.
+
+**Related Requirement**:   1.2.1.3 
+
+**Preconditions**:  
+   * User must be logged in to the system. (@sweeney)
+   * Registered user opened create a concert page. (Twenty One Pilots Show)
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | - | - | - | - | - | - |
+| 2 | - | - | - | - | - | - |
+	
+**Postconditions**:-
+
+***
+
+#Test Case 5
+
 **Test Title**: ...
 
 **Description**: ...
 
-**Related Requirement**:  ...
+**Related Requirement**: ...
 
 **Preconditions**:  ...
 
@@ -59,7 +103,7 @@
 
 ***
 
-#Test Case 4
+#Test Case 6
 
 **Test Title**: ...
 
