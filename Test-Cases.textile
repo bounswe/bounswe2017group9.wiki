@@ -137,3 +137,21 @@ ticket price:$100.| - | - | - |
 **Postconditions**:-
 
 ***
+#Test Case 7
+
+**Test Title**: Getting Recommendation
+
+**Description**: A registered user shall be able to get recommendations from system according to the users' history.
+
+**Related Requirement**:  1.2.8. Recommending
+
+**Preconditions**:  User should be registered.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to Home Page  | URL | Home page will be loaded with the timeline activities and the recommended concerts| - | - | - |
+| 2 | Click Search Button | Search Button | Search page will be loaded with the basic, advanced search parts and the recommendations.  | - | - | - |
+	
+**Postconditions**: Recommended concerts and users can affect the next recommendations of the user.
+
