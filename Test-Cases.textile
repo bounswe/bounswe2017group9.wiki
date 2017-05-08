@@ -164,7 +164,7 @@ ticket price:$100.| - | - | - |
 
 **Related Requirement**:   1.1.1.2 and 1.1.2.1 
 
-**Preconditions**:  
+**Preconditions**:  Users must have Google+, Facebook or Twitter account. 
 
 **Steps**: 
 
