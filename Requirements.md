@@ -80,8 +80,8 @@
          * 1.2.1.1 The system shall provide `concert name`, `artist`, `date` and `location` in a concert page.
              * 1.2.1.1.1 The system should show the `semantic tags` related to the concert, which are given by users.
          * 1.2.1.2 The information displayed on a concert page shall include comments and ratings.
-         * 1.2.1.3 The system shall offer `refute` option in order to prevent false concert announcements by using crowd-sourced information.
-         * 1.2.1.4 The system shall offer `repetition` option in order have only one page for each concert  by using crowd-sourced information.
+         * 1.2.1.3 The system shall offer tick(✓) and cross(x) option to the registered users in order to prevent false concert announcements by using crowd-sourced information.
+         * 1.2.1.4 The system shall offer similar concerts option when creating a concert page in order have only one page for each concert  by using crowd-sourced information.
   
       * 1.2.2. Displaying a Profile Page  
   
