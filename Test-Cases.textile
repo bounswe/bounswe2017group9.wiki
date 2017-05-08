@@ -155,3 +155,24 @@ ticket price:$100.| - | - | - |
 	
 **Postconditions**: Recommended concerts and users can affect the next recommendations of the user.
 
+***
+#Test Case 8
+
+**Test Title**: Sign-up/Login With Social Media Accounts
+
+**Description**: Unregistered user can sign up by using social media accounts and registered users can login to the system by using their social media accounts.
+
+**Related Requirement**:   1.1.1.2 and 1.1.2.1 
+
+**Preconditions**:  
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Unregistered user goes to sign-up page | Sign-up button | Sign-up page is loaded with the social media accounts options and email-password sign-up option| - | - | - |
+| 2 | Click Sign-up with 'Facebook' | Sign-up with Facebook Button | Login page of the Facebook will be loaded | - | - | -|
+| 3 | Login to Facebook  | URL | User logins to facebook | - | - | - |
+| 4 | User is transferred to his homepage | URL | Home page of the new registered user will be loaded | - | - | - |
+
+**Postconditions**: Recommended concerts and users can affect the next recommendations of the user.
+
