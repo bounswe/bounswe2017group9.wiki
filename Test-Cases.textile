@@ -96,48 +96,9 @@ ticket price:$100.| - | - | - |
 	
 **Postconditions**:-
 
-***
 
+***
 #Test Case 5
-
-**Test Title**: ...
-
-**Description**: ...
-
-**Related Requirement**: ...
-
-**Preconditions**:  ...
-
-**Steps**: 
-
-| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | - | - | - | - | - | - |
-| 2 | - | - | - | - | - | - |
-	
-**Postconditions**:-
-
-***
-
-#Test Case 6
-
-**Test Title**: ...
-
-**Description**: ...
-
-**Related Requirement**:  ...
-
-**Preconditions**:  ...
-
-**Steps**: 
-
-| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | - | - | - | - | - | - |
-| 2 | - | - | - | - | - | - |
-	
-**Postconditions**:-
-
-***
-#Test Case 7
 
 **Test Title**: Getting Recommendation
 
@@ -156,7 +117,7 @@ ticket price:$100.| - | - | - |
 **Postconditions**: Recommended concerts and users can affect the next recommendations of the user.
 
 ***
-#Test Case 8
+#Test Case 6
 
 **Test Title**: Sign-up/Login With Social Media Accounts
 
@@ -176,3 +137,26 @@ ticket price:$100.| - | - | - |
 
 **Postconditions**: Recommended concerts and users can affect the next recommendations of the user.
 
+***
+
+This part is a draft for a new case
+
+#Test Case 7
+
+**Test Title**: ...
+
+**Description**: ...
+
+**Related Requirement**: ...
+
+**Preconditions**:  ...
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | - | - | - | - | - | - |
+| 2 | - | - | - | - | - | - |
+	
+**Postconditions**:-
+
+***
