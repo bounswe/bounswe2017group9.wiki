@@ -28,6 +28,7 @@ Here is the [project description.](https://github.com/bounswe/bounswe2017group9/
 * [Meeting Note 9 (May 5)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-9)
 
 ### Recent News 
+* [Test Cases for Concerter Project](https://github.com/bounswe/bounswe2017group9/wiki/Test-Cases) is ready now.
 * [Project Plan](https://app.smartsheet.com/b/publish?EQBCT=d24a6330f30b433eb22bcf2cfb10f510) is created with Gantt Chart. 
 * [Milestones](https://github.com/bounswe/bounswe2017group9/wiki/Milestone-%231) have been an important part of the project. Work on it.
 * Project Design has developed with [Sequence Diagrams](https://github.com/bounswe/bounswe2017group9/wiki/Sequence-Diagrams).
