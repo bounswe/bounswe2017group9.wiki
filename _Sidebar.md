@@ -32,6 +32,8 @@
 * [Meeting Note 8](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note8)
 * [Meeting Note 9](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-9)
 
+### Deployment
+* [API Deployment](https://github.com/bounswe/bounswe2017group9/wiki/API-Deployment)
 
 ### Milestones
 * [Milestone #1](https://github.com/bounswe/bounswe2017group9/wiki/Milestone-%231)
