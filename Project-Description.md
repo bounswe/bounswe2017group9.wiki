@@ -31,4 +31,4 @@ The attendees of a concert will be able to rate it and comment on it. The commen
 up-voted/down-voted so that inaccurate or unrelated content can be distinguished in a crowdsourced
 manner.
 
-The application will have a web and mobile (Android) client.
+The application will have a web and mobile (Android)client.
