@@ -1,0 +1,61 @@
+*MEETING NOTE 1 (September 25)*
+
+**Date:** 25.09.2017 - Monday <br />
+**Time:** 18.00 <br />
+**Location:** BM Lounge <br />
+**Attendants:**<br />
+
+* Begün Ünal 
+* Hilal Dönmez
+* Fatih Güven
+* Necip Fazıl Ergün
+* İhsan Öztürk
+* Kasım Bozdağ
+* Ahmet Buğrahan Taşdan
+* Mehmet Akif Yücel
+
+**Meeting Objectives:**
+* All requirements, mockups, design and project plan should be revised.
+* Division of the labor between members should be considered and revised.
+
+
+**Outcomes:**
+* Group members should divided into four group to revise all requirements , mockups, design and project plan. 
+1. Begün - İhsan - Hilal for requirements
+2. Kasım - Mehmet Akif  for mockups
+3. Doğacan - Harun - Emre for design
+4. Fatih - Ahmet Buğrahan - Necip Fazıl for project plan 
+ 
+* Our project was divided into four parts in [Meeting 6s](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note6S).
+1. Web Service
+2. Web BackEnd
+3. Web FrontEnd
+4. Android
+
+* Each member is assigned to one of these parts according to technical and personal skills again. 
+* Spring Java is determined to implement web backend.
+* Web Backend and Frontend members should generate an outline for the web part of the project. 
+
+
+**Specific partition of the project:**
+
+| Who | Major Work |
+| Fatih Güven - Mehmet Akif Yücel - Kasım Bozdağ - Begün Ünal - İhsan Öztürk | Web Service |
+| Begün Ünal - İhsan Öztürk - Hilal Dönmez | Web BackEnd|
+| Doğa Can Dorum - Harun Zengin - Emre Kahreman | Web FrontEnd|
+| Fatih Güven - Ahmet Buğrahan Taşdan - Necip Fazıl Ergün | Android| 
+ 
+
+**Assignments:**
+Test Case topics and member who is responsible for them are listed below.
+
+| Who | Assignment | Deadline (Date and Time)|
+| Begün - İhsan - Hilal | Revise requirements | 26.09.2017 - 23.59 |
+| Kasım - Mehmet Akif | Revise mockups | 27.09.2017 - 23.59 |
+| Doğacan - Harun - Emre | Revise design | 27.09.2017 - 23.59 |
+| Fatih - Ahmet Buğrahan - Necip Fazıl | Revise project plan | 27.09.2017 - 23.59 |
+| Web Service Members | DataBase design and generate web services | 04.10.2017 - 23.59 |
+| Web Backend Members | Setup Spring JAVA and Page partition | 30.09.2017 - 23.59 |
+| Web Frontend Members | Determine a Framework | 30.09.2017 - 23.59 |
+| Android Members | Determine Requirements for Android and Create a menu | 04.10.2017 - 23.59 |
+ 
