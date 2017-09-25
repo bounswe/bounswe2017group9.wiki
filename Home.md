@@ -17,7 +17,7 @@ Here is the [project description.](https://github.com/bounswe/bounswe2017group9/
 
 
 ### All Meeting Notes 2017
-
+## Spring  ##
 * [Meeting Note 1 (February 13)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note1)
 * [Meeting Note 2 (February 17)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note2)
 * [Meeting Note 3 (February 23)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note3)
@@ -29,6 +29,7 @@ Here is the [project description.](https://github.com/bounswe/bounswe2017group9/
 * [Meeting Note 7 (April 7)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note7)
 * [Meeting Note 8 (April 10)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note8)
 * [Meeting Note 9 (May 5)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-9)
+## Fall ##
 
 ### Recent News 
 * [Test Cases for Concerter Project](https://github.com/bounswe/bounswe2017group9/wiki/Test-Cases) is ready now.
