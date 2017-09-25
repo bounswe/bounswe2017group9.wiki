@@ -20,7 +20,7 @@
 
 
 **Outcomes:**
-* Group members should divided into four group to revise all requirements , mockups, design and project plan. 
+* Group members should be divided into four groups to revise all requirements , mockups, design and project plan. 
 1. Begün - İhsan - Hilal for requirements
 2. Kasım - Mehmet Akif  for mockups
 3. Doğacan - Harun - Emre for design
@@ -34,6 +34,7 @@
 
 * Each member is assigned to one of these parts according to technical and personal skills again. 
 * Spring Java is determined to implement web backend.
+* Web Frontend members should determined the framework after they do research about frameworks and libraries.
 * Web Backend and Frontend members should generate an outline for the web part of the project. 
 
 
