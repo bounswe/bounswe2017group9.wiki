@@ -23,7 +23,7 @@
 * Group members should be divided into four groups to revise all requirements , mockups, design and project plan. 
 1. Begün - İhsan - Hilal for requirements
 2. Kasım - Mehmet Akif  for mockups
-3. Doğacan - Harun - Emre for design
+3. Doğa Can - Harun - Emre for design
 4. Fatih - Ahmet Buğrahan - Necip Fazıl for project plan 
  
 * Our project was divided into four parts at Meeting 6S.
