@@ -32,9 +32,9 @@
 * Our repository and wiki page should be revised. 
 * Presentation for the first milestone should be outlined. Outline of the presentation will be generated on upcoming meeting with all members. 
 * We determined the work sharing of the presentation. All members are assigned to following parts of the presentation.
-  * Preparing slides
-  * Demo partitions 
-  * Present to the class
+   ** Preparing slides
+   ** Demo partitions 
+   ** Present to the class
 
 **Assignments:**
 
