@@ -48,7 +48,6 @@
  
 
 **Assignments:**
-Test Case topics and member who is responsible for them are listed below.
 
 | Who | Assignment | Deadline (Date and Time)|
 | Begün - İhsan - Hilal | Revise requirements | 26.09.2017 - 23.59 |
