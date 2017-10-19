@@ -32,7 +32,7 @@ Here is the [project description.](https://github.com/bounswe/bounswe2017group9/
 ## Fall ##
 * [Meeting Note 1 (September 25)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-1-Fall)
 * [Meeting Note 2 (October 19)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-2-Fall)
-  * [Customer Feedback Note](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Feedback-Notes-(October-19))
+  * [Customer Feedback Note](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Feedback-Note-(October-19))
 
 ### Recent News 
 * [Test Cases for Concerter Project](https://github.com/bounswe/bounswe2017group9/wiki/Test-Cases) is ready now.
