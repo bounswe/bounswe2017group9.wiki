@@ -1,0 +1,57 @@
+*MEETING NOTE 2 (October 19)*
+
+**Date:** 19.10.2017 - Thursay <br />
+**Time:** 15.00 <br />
+**Location:** BM Lounge <br />
+**Attendants:**<br />
+
+* Begün Ünal 
+* Hilal Dönmez
+* Fatih Güven
+* Necip Fazıl Ergün
+* İhsan Öztürk
+* Kasım Bozdağ
+* Ahmet Buğrahan Taşdan
+* Mehmet Akif Yücel
+* Harun Zengin
+* Emre Kahreman
+* Doğa Can Dorum
+
+**Meeting Objectives:**
+* We took the feedback from customer during lesson hour in this day. This feedback note is here. According that, there should be some adjustments. 
+* Work sharing is necessary for these adjustments. 
+* We should review what we did on our project until now.
+
+
+**Outcomes:**
+* We must have a meeting in a week in order to follow and criticize the project on Monday at 18.00. 
+* Requirements should be revised. There will be some arrangements about especially semantic tags. 
+* Spotify API should be examined in detail for login and sign up into the application. 
+* Project Plan and Milestones should be revised deeply. 
+* The pages and properties which should be created until Milestone 1 are determined. 
+* Our repository and wiki page should be revised. 
+* Presentation for the first milestone should be outlined. Outline of the presentation will be generated on upcoming meeting with all members. 
+* We determined the work sharing of the presentation. All members are assigned to following parts of the presentation.
+  * Preparing slides
+  * Demo partitions 
+  * Present to the class
+
+**Assignments:**
+
+| Who | Assignment | Deadline (Date and Time)|
+| Emre  | Requirement revision | 22.10.2017 - 23.59 |
+| Hilal - Fatih  | Project Plan and Milestone Revision | 22.10.2017 - 23.59 |
+| Fatih | Spotify API research  | 22.10.2017 - 23.59 |
+| Harun | WikiData research | 22.10.2017 - 23.59 |
+| Necip - Doğa Can | Repo and Wiki Page revision | 22.10.2017 - 23.59 |
+
+Assignments for presentation
+
+| Who | Assignment |
+| Emre - Doğa Can - Begün - İhsan - Mehmet Akif - Kasım| Prepare slide |  
+| Fatih - Necip | Present to the class |
+| Harun - Hilal  | Web Demo |
+| Buğrahan | Android Demo |
+
+
+
