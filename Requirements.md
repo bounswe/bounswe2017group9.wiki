@@ -54,7 +54,7 @@
           * 1.1.1.5 Unregistered users shall be able to view the comments.
       * 1.1.2. Registered Users  
   
-          * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password or social media accounts such as Facebook, Twitter, Google+.
+          * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password or Spotify accounts.
           * 1.1.2.2 Registered users shall have a profile page.
               * 1.1.2.2.1 The profile page shall have the information of the concerts which the registered user will attend and attended.
               * 1.1.2.2.2 The profile page shall have the comments of the registered user about concerts.
@@ -114,12 +114,14 @@
          * 1.2.7.1 The system shall let users conduct a basic and an advanced search for concerts or users.
          * 1.2.7.2 The results of a search shall based on `concert name`, `username`, `artist`, `location`, `date` or `semantic tag` information which are related to the given input.
             * 1.2.7.2.1 The system shall include `semantic tags` to the search which can be artist, location and genre information related to the given input.
+                * 1.2.7.2.1.1 The system shall provide `semantic tags` from a third party application. (WikiData)
             * 1.2.7.2.2 The system shall be able to search from more than one given inputs and it may include time intervals.
          
       * 1.2.8. Recommending
   
          * 1.2.8.1 The system shall provide recommendations to the users based on their concert history, location information, musical interests and the users they follow.
              * 1.2.8.1.1 The system shall recommend the concerts having common `semantic tags` with the mentioned recommendations above.
+         * 1.2.8.2 The system shall be able to fetch data from WikiData and these fetched data should return as a recommendation.
   
   
 ## **2.Non-Functional Requirements**<br />
