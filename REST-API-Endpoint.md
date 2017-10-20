@@ -1,3 +1,6 @@
+# Base URL
+`http://concerterservice-env.yzkzigt6vn.eu-central-1.elasticbeanstalk.com`
+
 # User Operations
 * ## /user
   * Method = POST 
