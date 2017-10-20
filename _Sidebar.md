@@ -41,7 +41,7 @@
 * [API Deployment](https://github.com/bounswe/bounswe2017group9/wiki/API-Deployment)
 
 ### Milestones
-* [Milestone #1](https://github.com/bounswe/bounswe2017group9/wiki/Milestone-%231)
+* [Milestone #1](https://github.com/bounswe/bounswe2017group9/wiki/Milestones)
 
 ### Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group9/wiki/API-Research)
