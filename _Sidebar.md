@@ -1,3 +1,5 @@
+### REST API Endpoint
+* [Documentation](https://github.com/bounswe/bounswe2017group9/wiki/REST-API-Endpoint)
 ### Project
 * [Project Description](https://github.com/bounswe/bounswe2017group9/wiki/Project-Description)
 * [Communication Plan](https://github.com/bounswe/bounswe2017group9/wiki/Communication-Plan)
