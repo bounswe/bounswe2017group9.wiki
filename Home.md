@@ -35,6 +35,7 @@ Here is the [project description.](https://github.com/bounswe/bounswe2017group9/
   * [Customer Feedback Note](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Feedback-Note-(October-19))
 
 ### Recent News 
+* [REST API endPoint ](https://github.com/bounswe/bounswe2017group9/wiki/REST-API-Endpoint) is here.
 * [Test Cases for Concerter Project](https://github.com/bounswe/bounswe2017group9/wiki/Test-Cases) is ready now.
 * [Project Plan](https://app.smartsheet.com/b/publish?EQBCT=d24a6330f30b433eb22bcf2cfb10f510) is created with Gantt Chart. 
 * [Milestones](https://github.com/bounswe/bounswe2017group9/wiki/Milestone-%231) have been an important part of the project. Work on it.
