@@ -47,6 +47,3 @@
 
 ### Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group9/wiki/API-Research)
-  
-### Weekly Review
-* [This Week](https://github.com/bounswe/bounswe2017group9/wiki/Weekly-Lecture-Feedback-&-Notes)
