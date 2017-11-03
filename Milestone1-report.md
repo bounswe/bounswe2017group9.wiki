@@ -1,1 +1,1 @@
-[Milestone1 report is here.](https://drive.google.com/file/d/0B3LgbKPcnZw-c1pGRWozRVhqLXM/view?usp=sharing)
+[Milestone1 report is here.](https://drive.google.com/open?id=1-MCqX2RUVAvPJTKMzvT7uhi4wzg8C1Bb)
