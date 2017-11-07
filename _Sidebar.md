@@ -38,6 +38,7 @@
 * [Meeting Note 1](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-1-Fall)
 * [Meeting Note 2](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-2-Fall)
    * [Customer Feedback Note](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Feedback-Note-(October-19))
+* [Meeting Note 3](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-3-Fall)
 
 ### Deployment
 * [API Deployment](https://github.com/bounswe/bounswe2017group9/wiki/API-Deployment)
