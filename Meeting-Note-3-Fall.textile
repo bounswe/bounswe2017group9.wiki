@@ -32,12 +32,10 @@ According that, there should be some adjustments and examination.
 * Deadline of the group work is shorter now.
 * Each member should obey the deadline.
 * Each member should give particular importance to group communication. 
-* Next Milestones are determined according to feedback from Suzan Hoca and customer during presentation.  
-   * There is a unofficial milestone which is called Milestone 4 in 
-[[here.|https://docs.google.com/spreadsheets/d/1AFgT8MDmsyWtZ1xJioQdQlPus_uPgPQOrfUq67Adj0E/edit#gid=0]] 
-   * There is a official milestone which is called Milestone 5. 
-   * Deadline of all works are announced
-[[here.|https://docs.google.com/spreadsheets/d/1AFgT8MDmsyWtZ1xJioQdQlPus_uPgPQOrfUq67Adj0E/edit#gid=0]] 
+* Next Milestones are determined according to feedback from Suzan Hoca and customer during presentation. All information about next milestone is [[here.|https://docs.google.com/spreadsheets/d/1AFgT8MDmsyWtZ1xJioQdQlPus_uPgPQOrfUq67Adj0E/edit#gid=0]]  
+    ** There is an unofficial milestone which is called Milestone 4. 
+    ** There is an official milestone which is called Milestone 5. 
+    ** Deadline of all works are announced on above link.  
 * Member who wants to change the department should announce decision via an issue. 
 
 
