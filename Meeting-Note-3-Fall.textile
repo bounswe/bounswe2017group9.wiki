@@ -24,7 +24,7 @@
 According that, there should be some adjustments and examination. 
 * We should consider our mistakes and shortcoming of Milestone 1. 
 * We should examine ourselves.
-* We should determine what we should achieve until next Milestone.
+* We should determine what we do until next Milestone.
 
 
 **Outcomes:**
