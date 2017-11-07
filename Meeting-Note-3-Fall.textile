@@ -1,0 +1,50 @@
+*MEETING NOTE 3 (November 6)
+
+**Date:** 06.11.2017 - Monday 
+
+**Time:** 18.00 
+
+**Location:** BM Lounge 
+
+**Attendants:**
+
+* Begün Ünal 
+* Hilal Dönmez
+* Fatih Güven
+* Necip Fazıl Ergün
+* İhsan Öztürk
+* Kasım Bozdağ
+* Mehmet Akif Yücel
+* Harun Zengin
+* Doğa Can Dorum
+
+**Meeting Objectives:**
+* We took the feedback from Suzan Hoca and class during presentation. This feedback note is
+[[here.|https://github.com/bounswe/bounswe2017group9/issues/115]] 
+According that, there should be some adjustments and examination. 
+* We should consider our mistakes and shortcoming of Milestone 1. 
+* We should examine ourselves.
+* We should determine what we should achieve until next Milestone.
+
+
+**Outcomes:**
+* We must attach great attention to weekly meeting. Each member should give details about what her/his works during a week. Thus, group critisim can be provided. 
+* Deadline of the group work is shorter now.
+* Each member should obey the deadline.
+* Each member should give particular importance to group communication. 
+* Next Milestones are determined according to feedback from Suzan Hoca and customer during presentation.  
+   * There is a unofficial milestone which is called Milestone 4 in 
+[[here.|https://docs.google.com/spreadsheets/d/1AFgT8MDmsyWtZ1xJioQdQlPus_uPgPQOrfUq67Adj0E/edit#gid=0]] 
+   * There is a official milestone which is called Milestone 5. 
+   * Deadline of all works are announced
+[[here.|https://docs.google.com/spreadsheets/d/1AFgT8MDmsyWtZ1xJioQdQlPus_uPgPQOrfUq67Adj0E/edit#gid=0]] 
+* Member who wants to change the department should announce decision via an issue. 
+
+
+**Assignments:**
+
+| Who | Assignment | Deadline (Date and Time)|
+| All team members | do works on Milestone 4 | 14.11.2017 - 23:49 | 
+
+
+
