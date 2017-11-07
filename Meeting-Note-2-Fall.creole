@@ -1,4 +1,4 @@
-*MEETING NOTE 2 (October 19)
+*MEETING NOTE 2 (October 19)*
 
 **Date:** 19.10.2017 - Thursay 
 
@@ -22,7 +22,7 @@
 
 **Meeting Objectives:**
 * We took the feedback from customer during lesson hour in this day. This feedback note is 
-[here.](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Feedback-Note-(October-19)) 
+[[here.|https://github.com/bounswe/bounswe2017group9/wiki/Customer-Feedback-Note-(October-19) ]]
 According that, there should be some adjustments. 
 * Work sharing is necessary for these adjustments. 
 * We should review what we did on our project until now.
