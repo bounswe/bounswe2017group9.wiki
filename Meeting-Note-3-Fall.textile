@@ -35,7 +35,8 @@ According that, there should be some adjustments and examination.
 * Next Milestones are determined according to feedback from Suzan Hoca and customer during presentation. All information about next milestones is [[here.|https://docs.google.com/spreadsheets/d/1AFgT8MDmsyWtZ1xJioQdQlPus_uPgPQOrfUq67Adj0E/edit#gid=0]]  
     ** There is an unofficial milestone which is called Milestone 4. 
     ** There is an official milestone which is called Milestone 5. 
-    ** Deadline of all works are announced on above link.  
+    ** Deadlines of all works are announced on above link.  
+    ** After unofficial milestone, there may be a meeting with customer. This issue will be decided on next meeting.
 * Member who wants to change the department should announce decision via an issue. 
 
 
