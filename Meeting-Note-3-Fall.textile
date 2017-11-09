@@ -17,6 +17,8 @@
 * Mehmet Akif Yücel
 * Harun Zengin
 * Doğa Can Dorum
+* Ahmet Buğrahan Taşdan
+* Emre Kahreman
 
 **Meeting Objectives:**
 * We took the feedback from Suzan Hoca and class during presentation. This feedback note is
