@@ -37,14 +37,17 @@
 #### Fall
 * [Meeting Note 1](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-1-Fall)
 * [Meeting Note 2](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-2-Fall)
-   * [Customer Feedback Note](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Feedback-Note-(October-19))
 * [Meeting Note 3](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-3-Fall)
-
+   
 ### Deployment
 * [API Deployment](https://github.com/bounswe/bounswe2017group9/wiki/API-Deployment)
 
 ### Milestones
 * [Milestone #1](https://github.com/bounswe/bounswe2017group9/wiki/Milestones)
 * [Milestone1 report](https://github.com/bounswe/bounswe2017group9/wiki/Milestone1-report)
+### Customer Milestone Note
+* [Customer Feedback Note(October 19)](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Feedback-Note-(October-19))
+* [Customer Note(November 9)](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Note-(9-November))
+
 ### Assignments
 * [API Research](https://github.com/bounswe/bounswe2017group9/wiki/API-Research)
