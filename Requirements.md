@@ -71,6 +71,7 @@
           * 1.1.2.9 Registered users shall be able to vote the comments as 'up-vote' and 'down-vote'.
           * 1.1.2.10 Registered users shall be able to add their `musical interests` to their profile page.
               * 1.1.2.10.1 Musical interests can be artist/band name and genre information.
+          * 1.1.2.11 Registered users shall be able to use comment categories when adding a comment. 
 
 
 * 1.2. System Requirements  
@@ -100,6 +101,7 @@
          * 1.2.4.2 The system shall let the registered users up-vote/down-vote the comments about the mentioned concert.
          * 1.2.4.3 The system shall show the most up-voted comments as default.
            * 1.2.4.3.1 The system shall have an option to show the latest comments.
+         * 1.2.4.4 The system shall provide comment catagories to the users.
   
       * 1.2.5. Rating  
   
