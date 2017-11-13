@@ -43,7 +43,7 @@
 * [API Deployment](https://github.com/bounswe/bounswe2017group9/wiki/API-Deployment)
 
 ### Milestones
-* [Milestone #1](https://github.com/bounswe/bounswe2017group9/wiki/Milestones)
+* [Milestones](https://github.com/bounswe/bounswe2017group9/wiki/Milestones)
 * [Milestone1 report](https://github.com/bounswe/bounswe2017group9/wiki/Milestone1-report)
 ### Customer Milestone Note
 * [Customer Feedback Note(October 19)](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Feedback-Note-(October-19))
