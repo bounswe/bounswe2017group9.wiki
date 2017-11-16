@@ -29,7 +29,7 @@ Order of priority:
 * Spotify
 * Search
 
-In the first milestone:
+In the next first milestone:
 * Spotify integration and Login/ Sign Up pages
 * List the artist via Spotify (search with artist name)
 
