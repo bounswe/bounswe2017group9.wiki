@@ -1,0 +1,50 @@
+*MEETING NOTE 4 (November 23)*
+
+**Date:** 23.11.2017 - Thursday 
+
+**Time:** 13.00 
+
+**Location:** BM Lounge 
+
+**Attendants:**
+
+* Begün Ünal 
+* Hilal Dönmez
+* Fatih Güven
+* Necip Fazıl Ergün
+* İhsan Öztürk
+* Kasım Bozdağ
+* Mehmet Akif Yücel
+* Harun Zengin
+* Doğa Can Dorum
+* Emre Kahreman
+
+**Meeting Objectives:**
+* We should evaluate the customer milestone.
+* Also, we should consider where we are in the project and what we should do next.
+* We should consider our mistakes and shortcoming of customer milestone. 
+* We should examine ourselves.
+* We should determine what we do until official Milestone.
+
+
+**Outcomes:**
+* We should integrate with web backend and web frontend. Therefore, each team should work together. 
+* Web backend and frontend teams set a meeting on 26.11.2017 at 11:00.
+* These team should handle some parts of the project before this meeting. They are:
+   ** Basic and advanced searches
+   ** All User Acvitities (eg. Following/Followers/ Attend to concert ...)
+   ** Introduction to recommendation
+   ** Spotify integration
+   ** Semantic Tags
+   ** User/Concert/Home/Login/SignUp Pages
+* Frontend team should solve the style duplicate problem.
+* Android should get up with the web.
+* There will be a meeting for offical milestone presentation. It will be on 27.11.2017 . 
+
+**Assignments:**
+
+| Who | Assignment | Deadline (Date and Time)|
+| All team members | obey the project plan and prepare offical Milestone | 28.11.2017 - 23:49 | 
+
+
+
