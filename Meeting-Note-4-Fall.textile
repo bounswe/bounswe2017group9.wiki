@@ -39,12 +39,15 @@
    ** User/Concert/Home/Login/SignUp Pages
 * Frontend team should solve the style duplicate problem.
 * Android should get up with the web.
+* We should use a tool for project plan. It may be Libre Project Planning or Microsoft Project Planning tool.
 * There will be a meeting for offical milestone presentation. It will be on 27.11.2017 . 
+
 
 **Assignments:**
 
 | Who | Assignment | Deadline (Date and Time)|
 | All team members | obey the project plan and prepare offical Milestone | 28.11.2017 - 23:49 | 
+
 
 
 
