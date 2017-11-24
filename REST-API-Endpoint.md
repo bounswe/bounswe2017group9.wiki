@@ -1,7 +1,7 @@
 # Base URL
 `http://concerterservice-env.yzkzigt6vn.eu-central-1.elasticbeanstalk.com`
 
-Here is the [documentation](https://app.swaggerhub.com/apis/Concerter/Concerter-RESTService/1.0.0).
+Here is the [documentation](https://swaggerhub.com/apis/Concerter/Concerter/1.0.0).
 
 # User Operations
 * ## /user
