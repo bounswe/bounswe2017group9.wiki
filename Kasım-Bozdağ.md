@@ -1,3 +1,3 @@
-I am a student at Boğaziçi University.
+I am an undergraduate computer engineering student at Bogazici University.
 
 bozdag80@yahoo.com
