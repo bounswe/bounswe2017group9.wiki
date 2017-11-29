@@ -1,3 +1,3 @@
-I am a graduate student at Boğaziçi University.
+I am a student at Boğaziçi University.
 
 bozdag80@yahoo.com
