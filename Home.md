@@ -39,6 +39,7 @@ Here is the [project description.](https://github.com/bounswe/bounswe2017group9/
 
 ### Recent News 
 * [Milestone 2 report](https://github.com/bounswe/bounswe2017group9/wiki/Milestone2-report) is ready.
+* Milestone 2 was on 30.11.2017 .
 * [Milestone 1 report](https://drive.google.com/file/d/0B3LgbKPcnZw-UmhYZUd6Zm5ILTQ/view?usp=sharing) is ready.
 * Milestone 1 was on 02.11.2017 . 
 * [REST API endPoint ](https://github.com/bounswe/bounswe2017group9/wiki/REST-API-Endpoint) is here.
