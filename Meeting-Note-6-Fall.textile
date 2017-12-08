@@ -1,0 +1,43 @@
+*MEETING NOTE 6 (December 8-9)*
+
+**Date:** 08-09.12.2017 - Thursday-Friday 
+
+**Time:** 13.00 
+
+**Location:** BM Lounge 
+
+**Attendants:**
+
+
+* Hilal Dönmez
+* Harun Zengin
+* Doğa Can Dorum
+
+**Meeting Objectives:**
+* We should evaluate the customer milestone.
+* We should evaluate feedback of Can Tunca.
+* We should talk about the integration between frontend and backend because we have some problems.
+* We should set a hackathon in order to solve our problems.
+
+
+**Outcomes:**
+* We should integrate with web backend and web frontend. Therefore, each team should work together. 
+* We should set a hackathon on 09.12.2017 Friday at 11:00.
+* In this hackathon, we handle the part of the problems:
+   ** Comment Categorization
+   ** Delete Comment
+   ** UpVote/DownVote Comment
+   ** Home Page
+   ** Index    
+
+**Assignments:**
+
+| Who | Assignment | Deadline (Date and Time)|
+| Hilal | Comment Operations and Testing at BackEnd | 09.12.2017 - 13:00 |
+| Doğa | Adjust Home Page | 09.12.2017 - 13:00 |
+| Harun | Adjust  Comment Subpages | 09.12.2017 - 13:00 |
+| Hilal | Comment Operations and Testing at Rest Service | 09.12.2017 - 13:00 |
+
+
+
+
