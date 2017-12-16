@@ -17,18 +17,21 @@
 -Can Tunca
 -Arda Çelebi
 -Özlem Şimşek
+-Onur Güngör
 
 * Developers
--Efehan Atıcı (Communicator)
 -Hilal Dönmez
 -Begün Ünal
--Fatih Güven
+-Fatih Güven (Communicator)
 -Doğa Can Dorum
 -Necip Fazıl Ergün
 -Emre Kahreman
 -İhsan Öztürk
 -Mehmet Akif Yücel
 -Kasım Bozdağ
+-Efehan Atıcı 
+-Ahmet Buğrahan Taşdan
+-Harun Zengin
 
 * Piazza
 https://piazza.com/class/iy2vi1es6ta4jc?cid=7
@@ -37,5 +40,5 @@ https://piazza.com/class/iy2vi1es6ta4jc?cid=7
 https://github.com/bounswe/bounswe2017group9
 
 * Whatsapp
--Group name: 352 GROUP-9 
+-Group name: 352/451 GROUP-9 
 -Members: All Developers
