@@ -43,15 +43,17 @@
 ## **1.Functional Requirements**
 
 * 1.1. User Requirements  
+
       * 1.1.1. Unregistered Users  
-  
+
           * 1.1.1.1 Unregistered users shall register to the system by filling registration form. 
              * 1.1.1.1.1 Unregistered users shall confront a registration form requesting `username`, `e-mail` and `password`. 
              * 1.1.1.1.2 Unregistered users shall have the option of entering location information on the registration form.
-          * 1.1.1.2 Unregistered users shall be able to register to the system with social media accounts such as Facebook, Twitter, Google+.
+          * 1.1.1.2 Unregistered users shall be able to register to the system via Spotify Accounts.
           * 1.1.1.3 Unregistered users shall be able to search for upcoming concerts and past concerts.
           * 1.1.1.4 Unregistered users shall be able to view upcoming concerts and past concerts.
           * 1.1.1.5 Unregistered users shall be able to view the comments.
+
       * 1.1.2. Registered Users  
   
           * 1.1.2.1 Registered users shall login to the system with registered e-mail/username and password or Spotify accounts.
@@ -71,7 +73,7 @@
           * 1.1.2.9 Registered users shall be able to vote the comments as 'up-vote' and 'down-vote'.
           * 1.1.2.10 Registered users shall be able to add their `musical interests` to their profile page.
               * 1.1.2.10.1 Musical interests can be artist/band name and genre information.
-          * 1.1.2.11 Registered users shall be able to use comment categories when adding a comment. 
+          * 1.1.2.11 Registered users shall be able to use comment categories when adding or reading a comment. 
 
 
 * 1.2. System Requirements  
