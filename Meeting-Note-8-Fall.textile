@@ -1,0 +1,32 @@
+*MEETING NOTE 8 (December 28)*
+
+**Date:** 28.12.2017  
+
+**Time:** 10.00 
+
+**Location:** BM B5 
+
+**Attendants:**
+
+
+* Hilal Dönmez
+* Harun Zengin
+* Doğa Can Dorum*
+* Begün Ünal 
+* Fatih Güven
+* Ahmet Buğrahan Taşdan
+* İhsan Öztürk
+
+**Meeting Objectives:**
+* That's the final demo. All tests on local should be implemented already.
+* Project which is on AWS should be tested.
+* Presentation practice should be evaluated.
+* The use case for the demo should be determined. 
+* All unexpected error should be eliminated immediately.
+
+**Outcomes:**
+* Doğa is a presenter at the final demo. 
+* All participants in the meeting has listened to him.
+* Hilal determines the use case for demo.
+* Application which Fatih deployed into AWS has been tested over and over again.
+* Members have tried to eliminate the errors. 
