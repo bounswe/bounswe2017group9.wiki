@@ -1,0 +1,63 @@
+*MEETING NOTE 7 (December 27)*
+
+**Date:** 27.12.2017 -  
+
+**Time:** 12.00 
+
+**Location:** Cafe Hashtag 
+
+**Attendants:**
+
+
+* Hilal Dönmez
+* Harun Zengin
+* Begün Ünal
+
+**Meeting Objectives:**
+* We should determine the shortcomings.
+* We should consider the application in detail.
+* We should manage the crisis. 
+* We should go share the works with member wanting to deal with.
+* We should evaluate the project plan.
+* We should overcome the integration between frontend and backend because we have some problems.
+* We should produce integrated page. 
+
+
+**Outcomes:**
+* We determine some points according to the minor demo with Suzan Hoca.
+* We outline the loose end:
+   ** Location from Google Maps
+   ** Semantic Tag Integration
+   ** Musical Interest Integration
+   ** Past Concert Integration
+   ** Concert Rate Development
+   ** Semantic Search Development
+   ** Recommendation Development
+   ** User Profile Page
+   ** Concert Creation Page
+   ** Search Result Page
+   ** Index Page
+   ** Notification Introduction
+   ** All Tests on Web Backend and Frontend
+
+**Assignments:**
+
+| Who | Assignment | Deadline (Date and Time)|
+| Hilal | Semantic Search Development | 27.12.2017 - 18:00 |
+| Hilal | Musical Interest Development | 27.12.2017 - 21:00 |
+| Hilal | Concert Order and Date Parse | 27.12.2017 - 23:00 |
+| Ihsan and Fatih | Rate Development  | 27.12.2017 - 17:00 |
+| Ihsan | Past Concerts | 27.12.2017 - 21:00 |
+| Harun and Doğa | All missing pages on Frontend | 27.12.2017 - 23:59 |
+| Begün | Recommendation Development | 27.12.2017 - 18:00 |
+| Fatih | Location with Google Maps | 27.12.2017 - 18:00 |
+| Fatih | Notification | 27.12.2017 - 22:00 |
+| Fatih | Deployment on AWS | 28.12.2017 - 12:00 |
+| Fatih | Delete Comment | 27.12.2017 - 22:30 |
+| Fatih | Bug Fixes on REST and Web Backend | 27.12.2017 - 23:59 |
+
+
+
+
+
+
