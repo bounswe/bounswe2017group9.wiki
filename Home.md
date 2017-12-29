@@ -38,6 +38,7 @@ Here is the [project description.](https://github.com/bounswe/bounswe2017group9/
 * [Meeting Note 5 (November 30)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-5-Fall)
 * [Meeting Note 6 (December 8)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-6-Fall)
 * [Meeting Note 7 (December 27)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-7-Fall) 
+* [Meeting Note 8 (December 28)](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-8-Fall)
 
 ### Recent News 
 * [Milestone 2 report](https://github.com/bounswe/bounswe2017group9/wiki/Milestone2-report) is ready.
