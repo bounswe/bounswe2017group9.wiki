@@ -26,6 +26,7 @@
 | Fatih | Test units and documentation on code | 31.12.2017 - 23:00 |
 | Buğrahan | Android User Manual | 31.12.2017 - 20:00 |
 | Begün | Add real items in DB | 31.12.2017 - 20:00 |
+| Hilal | Add real items in DB | 31.12.2017 - 20:00 |
 | Hilal | Final Report  | 31.12.2017 - 23:00 |
 | Harun | Web User Manual | 31.12.2017 - 20:00 |
 | İhsan | User test cases and testing results | 31.12.2017 - 20:00 |
