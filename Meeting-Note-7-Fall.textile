@@ -49,6 +49,7 @@
 | Ihsan and Fatih | Rate Development  | 27.12.2017 - 17:00 |
 | Ihsan | Past Concerts | 27.12.2017 - 21:00 |
 | Harun and Doğa | All missing pages on Frontend | 27.12.2017 - 23:59 |
+| Doğa | Presentation | 28.12.2017 - 02:00 |
 | Begün | Recommendation Development | 27.12.2017 - 18:00 |
 | Fatih | Location with Google Maps | 27.12.2017 - 18:00 |
 | Fatih | Notification | 27.12.2017 - 22:00 |
