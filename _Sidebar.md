@@ -41,6 +41,7 @@
 * [Meeting Note 4](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-4-Fall)
 * [Meeting Note 5](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-5-Fall)
 * [Meeting Note 6](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-6-Fall)
+* [Meeting Note 7](https://github.com/bounswe/bounswe2017group9/wiki/Meeting-Note-7-Fall)
    
 ### Deployment
 * [API Deployment](https://github.com/bounswe/bounswe2017group9/wiki/API-Deployment)
