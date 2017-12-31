@@ -4,6 +4,7 @@
 * [Project Description](https://github.com/bounswe/bounswe2017group9/wiki/Project-Description)
 * [Communication Plan](https://github.com/bounswe/bounswe2017group9/wiki/Communication-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2017group9/wiki/Requirements)
+* [Web User Manual](https://github.com/bounswe/bounswe2017group9/wiki/Web-User-Manual)
 * Mockups
   * [Web Mockups](https://github.com/bounswe/bounswe2017group9/wiki/Web-Mockup)
   * [Mobile Mockups](https://github.com/bounswe/bounswe2017group9/wiki/Mobile-Mockup)
