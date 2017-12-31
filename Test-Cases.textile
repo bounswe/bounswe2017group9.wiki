@@ -20,9 +20,9 @@ some websites on the internet to follow the concerts and musical activities. One
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to concerter sign up page| URL | Loading sign up page | - | - | - |
-| 2 | Fill  necessary information |  | Name , username , mail vs. informations are written.  | - | - | - |
-| 3 | Click sign up button | sign up button | The user will see the login page.  | - | - | - |
+| 1 | Go to concerter sign up page| URL | Loading sign up page | Loading sign up page | Pass | - |
+| 2 | Fill  necessary information |  | Name , username , mail vs. informations are written.  | Name , username , mail vs. informations are written. | Pass| - |
+| 3 | Click sign up button | sign up button | The user will see the login page.  | The user will see the login page. | Pass| - |
 	
 **Postconditions**:-
  * Yiğit now has an account on concerter website.
@@ -42,9 +42,9 @@ some websites on the internet to follow the concerts and musical activities. One
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to concerter login page | URL | Loading login page | - | - | - |
-| 2 | Fill necessary information |  | mail and password are needed.  | - | - | - |
-| 3 | Click Login Button | Login Button | The user will see the concerter main page.  | - | - | - |
+| 1 | Go to concerter login page | URL | Loading login page | Loading login page| Pass | - |
+| 2 | Fill necessary information |  | mail and password are needed.  | mail and password are needed. | Pass | - |
+| 3 | Click Login Button | Login Button | The user will see the concerter main page.  | The user will see the concerter main page. | Pass | - |
 	
 **Postconditions**:-
  * Yiğit successfully logged in into the concerter and now can see the all concerts on main page.
@@ -66,8 +66,8 @@ some websites on the internet to follow the concerts and musical activities. One
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Write the keyword of Pink Floyd | URL | keyword is written to search | - | - | - |
-| 2 | Click Search Button | Search Button | Concerts with pink floyd are listed.  | - | - | - |
+| 1 | Write the keyword of Pink Floyd | URL | keyword is written to search | keyword is written to search | Pass| - |
+| 2 | Click Search Button | Search Button | Concerts with pink floyd are listed.  | Concerts with pink floyd are listed. | Pass | - |
 	
 **Postconditions**:-
  * All concerts with related to Pink Floyd are listed for Yiğit.
@@ -87,14 +87,13 @@ some websites on the internet to follow the concerts and musical activities. One
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to concert page | URL | Loading concert page | - | - | - |
-| 2 | Click Attend Button | Attend Button | Yiğit will attend the concert of Pink Floyd.  | - | - | - |
+| 1 | Go to concert page | URL | Loading concert page |Loading concert page | Pass| - |
+| 2 | Click Attend Button | Attend Button | Yiğit will attend the concert of Pink Floyd.  | Yiğit will attend the concert of Pink Floyd. | Pass | - |
 	
 **Postconditions**:-
  * Yiğit successfully attend the concert.
 
 ***
-
 
 Scenario 2 : 
 
