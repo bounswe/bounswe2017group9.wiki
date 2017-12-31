@@ -206,10 +206,10 @@ He remembers that he can see the tour list on concerter web page and login to th
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to advanced search page | URL | Loading advanced search page | - | - | - |
-| 2 | Enter date informations  |June 2018 - July 2018  | Start and end date information is written.  | - | - | - |
-| 3 | Enter artist name information | Guns 'n' Roses | Artist name is written.  | - | - | - |
-| 4 | Click search button | searc button | All concerts with given information are listed.  | - | - | - |
+| 1 | Go to advanced search page | URL | Loading advanced search page | Loading advanced search page | Pass | - |
+| 2 | Enter date informations  |June 2018 - July 2018  | Start and end date information is written.  | Start and end date information is written. | Pass | - |
+| 3 | Enter artist name information | Guns 'n' Roses | Artist name is written.  |Artist name is written.| Pass | - |
+| 4 | Click search button | searc button | All concerts with given information are listed.  | All concerts with given information are listed. | Pass | - |
 	
 **Postconditions**:-
  * Ted can see the tour list of the band on this summer.
@@ -230,7 +230,7 @@ He remembers that he can see the tour list on concerter web page and login to th
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Click concert to see details | URL | Loading concert page | - | - | - |
+| 1 | Click concert to see details | URL | Loading concert page | Loading concert page | Pass | - |
 	
 **Postconditions**:-
  * Ted can see the details of the Guns 'n' Roses concert in Prague.
@@ -252,10 +252,10 @@ He remembers that he can see the tour list on concerter web page and login to th
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to create concert page | URL | Loading create concert page | - | - | - |
-| 2 | Fill necessary informations | G'n'R concert , 24/07/2018 20:00, 50-100 TL| Necessary informations are written.  | - | - | - |
-| 3 | Location is selected via Google Maps | İstanbul Vodafone Park | Location information is selected.  | - | - | - |
-| 4 | Click create button | Create concert button|  The concert is created, concert can be seen on timeline.  | - | - | - |
+| 1 | Go to create concert page | URL | Loading create concert page | Loading create concert page | Pass | - |
+| 2 | Fill necessary informations | G'n'R concert , 24/07/2018 20:00, 50-100 TL| Necessary informations are written.  | Necessary informations are written.  | Pass | - |
+| 3 | Location is selected via Google Maps | İstanbul Vodafone Park | Location information is selected.  | Location information is selected. | Pass | - |
+| 4 | Click create button | Create concert button|  The concert is created, concert can be seen on timeline.  | The concert is created, concert can be seen on timeline. | Pass | - |
 	
 **Postconditions**:-
  *Ted can see the concert page on the timeline.
@@ -276,10 +276,10 @@ He remembers that he can see the tour list on concerter web page and login to th
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to concert page | URL | Loading concert page | - | - | - |
-| 2 | Write a semantic tag | keyword is written | Keyword is written to search.  | - | - | - |
-| 3 | Click search button | search button | The semantic tags related to the keyword are listed.  | - | - | - |
-| 4 | Click add button to add semantic tag | 'Rock' tag| Semantic Tag 'Rock' is added for a concert.  | - | - | - |
+| 1 | Go to concert page | URL | Loading concert page | Loading concert page | Pass | - |
+| 2 | Write a semantic tag | keyword is written | Keyword is written to search.  | Keyword is written to search. | Pass| - |
+| 3 | Click search button | search button | The semantic tags related to the keyword are listed.  | The semantic tags related to the keyword are listed. | Pass | - |
+| 4 | Click add button to add semantic tag | 'Rock' tag| Semantic Tag 'Rock' is added for a concert.  | Semantic Tag 'Rock' is added for a concert.  | Pass | - |
 	
 **Postconditions**:-
  * Semantic tag 'rock' is added for the concert of G'n'R.
@@ -306,9 +306,9 @@ David logins to the system and search the profile of the Saul on concerter.
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Write the keyword of Saul | URL | keyword is written to search | - | - | - |
-| 2 | Click Search Button | Search Button | Saul Hudson profile is listed.  | - | - | - |
-| 3 | Click Profile | User name click | Loading Saul Hudson profile page.  | - | - | - |
+| 1 | Write the keyword of Saul | URL | keyword is written to search | keyword is written to search | Pass | - |
+| 2 | Click Search Button | Search Button | Saul Hudson profile is listed.  | Saul Hudson profile is listed. | Pass | - |
+| 3 | Click Profile | User name click | Loading Saul Hudson profile page.  | Loading Saul Hudson profile page.  | Pass | - |
 	
 **Postconditions**:-
  * David can see the profile and concert informaitons of Saul.
@@ -329,8 +329,8 @@ David logins to the system and search the profile of the Saul on concerter.
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to user profile page | URL | Loading user page | - | - | - |
-| 2 | Click Follow Button | Follow Button | The user account will be in following list of the user.  | - | - | - |
+| 1 | Go to user profile page | URL | Loading user page |  Loading user page | Pass | - |
+| 2 | Click Follow Button | Follow Button | The user account will be in following list of the user.  | The user account will be in following list of the user. | Pass | - |
 	
 **Postconditions**:-
 
@@ -349,8 +349,8 @@ David logins to the system and search the profile of the Saul on concerter.
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to concert page | URL | Loading concert page | - | - | - |
-| 2 | Click 'attended' button | Attended Button | The concert will be added to the David's history as 'attended'.  | - | - | - |
+| 1 | Go to concert page | URL | Loading concert page | Loading concert page | Pass | - |
+| 2 | Click 'attended' button | Attended Button | The concert will be added to the David's history as 'attended'.  | The concert will be added to the David's history as 'attended'. | Pass | - |
 	
 **Postconditions**:-
  * David can see the concert history in his profile page.
@@ -371,9 +371,9 @@ David logins to the system and search the profile of the Saul on concerter.
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to concert page | URL | Loading concert page | - | - | - |
-| 2 | Select rate number 1 to 5 | Select stars from 1 to 5 | The rate information is written.  | - | - | - |
-| 3 | Click rate button| Rate button | Rate is added and average rate can be seen for that concert.  | - | - | - |
+| 1 | Go to concert page | URL | Loading concert page | Loading concert page | Pass | - |
+| 2 | Select rate number 1 to 5 | Select stars from 1 to 5 | The rate information is written.  | The rate information is written. | Pass | - |
+| 3 | Click rate button| Rate button | Rate is added and average rate can be seen for that concert.  | Rate is added and average rate can be seen for that concert. | Pass | - |
 	
 **Postconditions**:-
  * David can see the new average rate for that concert.
@@ -394,8 +394,8 @@ David logins to the system and search the profile of the Saul on concerter.
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to main page | URL | Loading main page | - | - | - |
-| 2 | See recommended concerts part | URL | Recommended concerts for David is listed.  | - | - | - |
+| 1 | Go to main page | URL | Loading main page | Loading main page | Pass | - |
+| 2 | See recommended concerts part | URL | Recommended concerts for David is listed.  | Recommended concerts for David is listed. | Pass | - |
 	
 **Postconditions**:-
  * David can get recommendation from concerter because he follows his friend Saul.
@@ -422,9 +422,9 @@ likes this idea and to get a ticket for that concert she visits the concerter we
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to concerter login page | URL | Loading login page | - | - | - |
-| 2 | Fill necessary information |  | mail and password are needed.  | - | - | - |
-| 3 | Click Login Button | Login Button | The user will see the concerter main page.  | - | - | - |
+| 1 | Go to concerter login page | URL | Loading login page | Loading login page | Pass | - |
+| 2 | Fill necessary information |  | mail and password are needed.  | mail and password are needed. | Pass | - |
+| 3 | Click Login Button | Login Button | The user will see the concerter main page.  | The user will see the concerter main page.| Pass | - |
 	
 **Postconditions**:-
  * Lara successfully logged in into the concerter and now can see the all concerts on main page.
@@ -444,10 +444,10 @@ likes this idea and to get a ticket for that concert she visits the concerter we
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to advanced search page | URL | Loading advanced search page | - | - | - |
-| 2 | Enter date informations | 05/01/2018 - 07/01/2018 | Start and end date information is written.  | - | - | - |
-| 3 | Enter artist name information | U2 | Artist name is written.  | - | - | - |
-| 4 | Click search button | searc button | All concerts with given information are listed.  | - | - | - |
+| 1 | Go to advanced search page | URL | Loading advanced search page | Loading advanced search page | Pass | - |
+| 2 | Enter date informations | 05/01/2018 - 07/01/2018 | Start and end date information is written.  | Start and end date information is written. | Pass | - |
+| 3 | Enter artist name information | U2 | Artist name is written.  |  Artist name is written. | Pass | - |
+| 4 | Click search button | searc button | All concerts with given information are listed.  | All concerts with given information are listed. | Pass | - |
 	
 **Postconditions**:-
  * Lara can see all U2 concerts on given date interval.
@@ -468,7 +468,7 @@ likes this idea and to get a ticket for that concert she visits the concerter we
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Click concert to see details | URL | Loading concert page | - | - | - |
+| 1 | Click concert to see details | URL | Loading concert page | Loading concert page | Pass | - |
 	
 **Postconditions**:-
  * Lara can see the details of the U2 concert in Madrid at next weekend.
@@ -489,8 +489,8 @@ likes this idea and to get a ticket for that concert she visits the concerter we
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to concert page | URL | Loading concert page | - | - | - |
-| 2 | Click ticket link | Ticket link | Concerter will direct to the web site to get a ticker for that concert.  | - | - | - |
+| 1 | Go to concert page | URL | Loading concert page | Loading concert page | Pass | - |
+| 2 | Click ticket link | Ticket link | Concerter will direct to the web site to get a ticker for that concert.  | Concerter will direct to the web site to get a ticker for that concert.  | Pass| - |
 	
 **Postconditions**:-
  * Lara can buy a ticket for the U2 concert in Madrid.
