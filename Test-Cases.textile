@@ -1,3 +1,506 @@
+Scenario 1 : 
+
+Yiğit was born in Antalya and he is 23 years old. One day in high school his friends encourage him to go to Pink Floyd Concert in İstanbul. 
+At these years, Rudolph was not an outgoing person and he didn't have anything to do as hobby. 
+That day, he decides to go with their friends and discovers his most favorite hobby, going concerts. 
+In the following years, this activity makes the Rudolph happier and whenever he faces with some struggles, 
+misfortunes or undesired incidents he prefers to go concerts to feel good. He searches blogs, facebook groops, twitter and 
+some websites on the internet to follow the concerts and musical activities. One day he sees "concerter.com" on the google while he was searching about artists:
+
+#Test Case 1
+
+**Test Title**: Sign Up
+
+**Description**: Yiğit will sign up to the concerter website.
+
+**Related Requirement**: 1.1.1.1
+
+**Preconditions**:  Yiğit does not have an account on concerter website.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to concerter sign up page| URL | Loading sign up page | - | - | - |
+| 2 | Fill  necessary information |  | Name , username , mail vs. informations are written.  | - | - | - |
+| 3 | Click sign up button | sign up button | The user will see the login page.  | - | - | - |
+	
+**Postconditions**:-
+ * Yiğit now has an account on concerter website.
+
+***
+
+#Test Case 2
+
+**Test Title**: login
+
+**Description**: Yiğit will login to the concerter website.
+
+**Related Requirement**:  1.1.2.1
+
+**Preconditions**:  Yiğit should have an account to login to the system.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to concerter login page | URL | Loading login page | - | - | - |
+| 2 | Fill necessary information |  | mail and password are needed.  | - | - | - |
+| 3 | Click Login Button | Login Button | The user will see the concerter main page.  | - | - | - |
+	
+**Postconditions**:-
+ * Yiğit successfully logged in into the concerter and now can see the all concerts on main page.
+
+
+***
+
+
+#Test Case 3
+
+**Test Title**: basic search a concert
+
+**Description**: Yiğit searches the concert of Pink Floyd.
+
+**Related Requirement**: 1.1.1.3
+
+**Preconditions**: -
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Write the keyword of Pink Floyd | URL | keyword is written to search | - | - | - |
+| 2 | Click Search Button | Search Button | Concerts with pink floyd are listed.  | - | - | - |
+	
+**Postconditions**:-
+ * All concerts with related to Pink Floyd are listed for Yiğit.
+
+***
+
+#Test Case 4
+
+**Test Title**: attend that concert
+
+**Description**: Yiğit decides to attend the concert of Pink Floyd in İzmir.
+
+**Related Requirement**:  1.1.2.6
+
+**Preconditions**:  Yiğit should be logged in to attend a concert.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to concert page | URL | Loading concert page | - | - | - |
+| 2 | Click Attend Button | Attend Button | Yiğit will attend the concert of Pink Floyd.  | - | - | - |
+	
+**Postconditions**:-
+ * Yiğit successfully attend the concert.
+
+***
+
+
+Scenario 2 : 
+
+Kate Chan was born in Berlin and he is 26 years old. He works on a bank and in workdays she gets very tired. In order to feel good and get rid of stresses that she has
+, she loves to listen jazz musics and at odd times she attends concerts in her city. Generally she uses concerter webpage to find the next concerts in her city. One day she
+visits the concerter again and after login to the system , she searches the concerts in her city.
+
+
+Test Case 1
+
+**Test Title**: basic search a concert
+
+**Description**: Kate searches the concert in Berlin.
+
+**Related Requirement**: 1.1.1.3
+
+**Preconditions**:
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Write the keyword of Berlin | URL | keyword is written to search | - | - | - |
+| 2 | Click Search Button | Search Button | Concerts in Berlin are listed.  | - | - | - |
+	
+**Postconditions**:-
+ * All concerts in Berlin are listed for Kate.
+
+***
+
+#Test Case 2
+
+**Test Title**: attend that concert
+
+**Description**: Kate decides to attend the concert of Scorpions in Berlin.
+
+**Related Requirement**:  1.1.2.6
+
+**Preconditions**:  Kate should be logged in to attend a concert.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to concert page | URL | Loading concert page | - | - | - |
+| 2 | Click Attend Button | Attend Button | Kate will attend the concert of Scorpions.  | - | - | - |
+	
+**Postconditions**:-
+ * Kate successfully attend the concert.
+
+*** 
+ 
+#Test Case 3
+
+**Test Title**: List comments according to the categories.
+
+**Description**: Kate likes to read funny comments just like in Youtube.
+
+**Related Requirement**:  1.1.2.11
+
+**Preconditions**: 
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | View the concert | URL | Loading concert | - | - | - |
+| 2 | Choose category to show comments| select a category | Kate will see the comments under that category. | - | - | - |
+	
+**Postconditions**:-
+ * Kate now can see all the comments under a category.
+
+ 
+#Test Case 4
+
+**Test Title**: comment that concert
+
+**Description**: Kate can comment on a concert.
+
+**Related Requirement**:  1.1.2.11
+
+**Preconditions**:  Kate must be logged in to the system to make a comment.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | View the concert page | URL | Loading concert | - | - | - |
+| 2 | Write comment | fill the comment part | comment is written.  | - | - | - |
+| 3 | Click make comment button| click comment button | comment is added and can be seen under the related category.  | - | - | - |	
+**Postconditions**:-
+ * Kate makes a comment "very excited to see this great band again".
+
+***
+
+Scenario 3:
+
+
+Ted is a student in a university at İstanbul. He was born in South Africa and after living until the end of the high school, he decides to attend a university in Turkey and
+now he has been living in İstanbul for 3 years. He loves to listen the old rock bands and he is very excited about the Europe tour of the Guns 'n' Roses on this summer. 
+He remembers that he can see the tour list on concerter web page and login to the system.   
+
+#Test Case 1
+
+**Test Title**: Advanced Search
+
+**Description**: Ted can search the concerts by entering the date, location , name or price.
+
+**Related Requirement**:  1.2.7.1
+
+**Preconditions**:  Ted must be logged in to make an advanced search on contents.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to advanced search page | URL | Loading advanced search page | - | - | - |
+| 2 | Enter date informations  |June 2018 - July 2018  | Start and end date information is written.  | - | - | - |
+| 3 | Enter artist name information | Guns 'n' Roses | Artist name is written.  | - | - | - |
+| 4 | Click search button | searc button | All concerts with given information are listed.  | - | - | - |
+	
+**Postconditions**:-
+ * Ted can see the tour list of the band on this summer.
+
+***
+
+
+#Test Case 2
+
+**Test Title**: View concert page
+
+**Description**: Ted can click a concert and see the details of the concert in a page.
+
+**Related Requirement**:  1.1.1.4
+
+**Preconditions**:  
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Click concert to see details | URL | Loading concert page | - | - | - |
+	
+**Postconditions**:-
+ * Ted can see the details of the Guns 'n' Roses concert in Prague.
+
+***
+
+
+#Test Case 3
+
+**Test Title**: Create Concert
+
+**Description**: Ted knows the group will visit the İstanbul but he cant see that concert details in tour list.
+				 Thus, he decides to add that concert information into the concerter.
+
+**Related Requirement**:  1.1.2.5
+
+**Preconditions**:  Ted should have an account to create concert on a system.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to create concert page | URL | Loading create concert page | - | - | - |
+| 2 | Fill necessary informations | G'n'R concert , 24/07/2018 20:00, 50-100 TL| Necessary informations are written.  | - | - | - |
+| 3 | Location is selected via Google Maps | İstanbul Vodafone Park | Location information is selected.  | - | - | - |
+| 4 | Click create button | Create concert button|  The concert is created, concert can be seen on timeline.  | - | - | - |
+	
+**Postconditions**:-
+ *Ted can see the concert page on the timeline.
+
+***
+
+
+#Test Case 4
+
+**Test Title**: Adding Semantic Tags
+
+**Description**: Ted can add semantic tags for a concert.
+
+**Related Requirement**:  1.1.2.5.2
+
+**Preconditions**:  Ted should be logged in to add semantic tags for a concert.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to concert page | URL | Loading concert page | - | - | - |
+| 2 | Write a semantic tag | keyword is written | Keyword is written to search.  | - | - | - |
+| 3 | Click search button | search button | The semantic tags related to the keyword are listed.  | - | - | - |
+| 4 | Click add button to add semantic tag | 'Rock' tag| Semantic Tag 'Rock' is added for a concert.  | - | - | - |
+	
+**Postconditions**:-
+ * Semantic tag 'rock' is added for the concert of G'n'R.
+
+***
+
+Scenario 4 :
+
+David is a student at high school in London and 17 years old. He is very interested in playing guitar and drums. One day while they are hanging out with his best friend
+Saul , Saul tells about concerter website to David because Saul thinks that David will really like this website and they create an account for David. After sign up part, 
+David logins to the system and search the profile of the Saul on concerter.
+
+
+#Test Case 1
+
+**Test Title**: Search a user
+
+**Description**: David can search a user by entering the user's name.
+
+**Related Requirement**:  1.2.7.1
+
+**Preconditions**:  
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Write the keyword of Saul | URL | keyword is written to search | - | - | - |
+| 2 | Click Search Button | Search Button | Saul Hudson profile is listed.  | - | - | - |
+| 3 | Click Profile | User name click | Loading Saul Hudson profile page.  | - | - | - |
+	
+**Postconditions**:-
+ * David can see the profile and concert informaitons of Saul.
+
+***
+
+
+#Test Case 2
+
+**Test Title**: follow friend
+
+**Description**: David can follow his friend on concerter.
+
+**Related Requirement**:  1.1.2.7
+
+**Preconditions**:  David must be logged in to follow a friend on concerter.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to user profile page | URL | Loading user page | - | - | - |
+| 2 | Click Follow Button | Follow Button | The user account will be in following list of the user.  | - | - | - |
+	
+**Postconditions**:-
+
+***
+
+#Test Case 3
+
+**Test Title**: Mark the concert as Attended
+
+**Description**: David see that Saul has already added the Metallica concert which they went together last summer and he can mark the concert that he went as 'attended'.
+
+**Related Requirement**:  1.1.2.6
+
+**Preconditions**:  David must be logged in to mark the concerts as 'attended' or 'attending'.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to concert page | URL | Loading concert page | - | - | - |
+| 2 | Click 'attended' button | Attended Button | The concert will be added to the David's history as 'attended'.  | - | - | - |
+	
+**Postconditions**:-
+ * David can see the concert history in his profile page.
+ 
+ 
+***
+
+#Test Case 4
+
+**Test Title**: Rate that concert
+
+**Description**: David can rate the concert which he attended.
+
+**Related Requirement**:  1.1.2.8
+
+**Preconditions**:  David must be logged in and he only can rate the concert that he attended.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to concert page | URL | Loading concert page | - | - | - |
+| 2 | Select rate number 1 to 5 | Select stars from 1 to 5 | The rate information is written.  | - | - | - |
+| 3 | Click rate button| Rate button | Rate is added and average rate can be seen for that concert.  | - | - | - |
+	
+**Postconditions**:-
+ * David can see the new average rate for that concert.
+ 
+ 
+***
+
+#Test Case 5
+
+**Test Title**: See recommended concerts
+
+**Description**: David can get recommendation from concerter.
+
+**Related Requirement**:  1.2.8.1
+
+**Preconditions**:  User must be logged in to the concerter.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to main page | URL | Loading main page | - | - | - |
+| 2 | See recommended concerts part | URL | Recommended concerts for David is listed.  | - | - | - |
+	
+**Postconditions**:-
+ * David can get recommendation from concerter because he follows his friend Saul.
+ 
+***
+
+Scenario 5:
+
+
+Lara is a student in Spain and 21 years old. He studies medicine in Madrid and in order to get rid of the stresses after working so much for the exams, 
+she loves to hang out with her friends and participate some activities with them. One day , his friend Mark tells her about the concert of U2. Lara really 
+likes this idea and to get a ticket for that concert she visits the concerter website. 
+
+#Test Case 1
+
+**Test Title**: login
+
+**Description**: Lara will login to the concerter website.
+
+**Related Requirement**:  1.1.2.1
+
+**Preconditions**:  Lara should have an account to login to the system.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to concerter login page | URL | Loading login page | - | - | - |
+| 2 | Fill necessary information |  | mail and password are needed.  | - | - | - |
+| 3 | Click Login Button | Login Button | The user will see the concerter main page.  | - | - | - |
+	
+**Postconditions**:-
+ * Lara successfully logged in into the concerter and now can see the all concerts on main page.
+
+***
+
+#Test Case 2
+
+**Test Title**: Advanced Search
+
+**Description**: Lara can search the concerts by entering the date, location , name or price.
+
+**Related Requirement**:  1.2.7.1
+
+**Preconditions**:  Lara must be logged in to make an advanced search on contents.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to advanced search page | URL | Loading advanced search page | - | - | - |
+| 2 | Enter date informations | 05/01/2018 - 07/01/2018 | Start and end date information is written.  | - | - | - |
+| 3 | Enter artist name information | U2 | Artist name is written.  | - | - | - |
+| 4 | Click search button | searc button | All concerts with given information are listed.  | - | - | - |
+	
+**Postconditions**:-
+ * Lara can see all U2 concerts on given date interval.
+
+
+*** 
+
+#Test Case 3
+
+**Test Title**: View concert page
+
+**Description**: Lara can click a concert and see the details of the concert in a page.
+
+**Related Requirement**:  1.1.1.4
+
+**Preconditions**:  
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Click concert to see details | URL | Loading concert page | - | - | - |
+	
+**Postconditions**:-
+ * Lara can see the details of the U2 concert in Madrid at next weekend.
+
+***
+
+ 
+#Test Case 4
+
+**Test Title**: Click ticket website link
+
+**Description**: Lara can see the link in order to get ticket for that concert.
+
+**Related Requirement**:  
+
+**Preconditions**:  Lara must be logged in to the concerter.
+
+**Steps**: 
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
+| 1 | Go to concert page | URL | Loading concert page | - | - | - |
+| 2 | Click ticket link | Ticket link | Concerter will direct to the web site to get a ticker for that concert.  | - | - | - |
+	
+**Postconditions**:-
+ * Lara can buy a ticket for the U2 concert in Madrid.
+ 
+ 
+***
+
+
+352 Test Cases 
+
 #Test Case 1
 
 **Test Title**: Following a User
