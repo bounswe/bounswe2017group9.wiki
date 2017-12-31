@@ -1,1 +1,1 @@
-[Web User Manual](bounswe2017group9/Web User Manual.pdf)
+[Web User Manual](https://github.com/bounswe/bounswe2017group9/blob/master/Web%20User%20Manual.pdf)
