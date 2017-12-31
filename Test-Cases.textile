@@ -115,8 +115,8 @@ Test Case 1
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Write the keyword of Berlin | URL | keyword is written to search | - | - | - |
-| 2 | Click Search Button | Search Button | Concerts in Berlin are listed.  | - | - | - |
+| 1 | Write the keyword of Berlin | URL | keyword is written to search | keyword is written to search | Pass | - |
+| 2 | Click Search Button | Search Button | Concerts in Berlin are listed.  | Concerts in Berlin are listed. | Pass | - |
 	
 **Postconditions**:-
  * All concerts in Berlin are listed for Kate.
@@ -136,8 +136,8 @@ Test Case 1
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | Go to concert page | URL | Loading concert page | - | - | - |
-| 2 | Click Attend Button | Attend Button | Kate will attend the concert of Scorpions.  | - | - | - |
+| 1 | Go to concert page | URL | Loading concert page | Loading concert page | Pass | - |
+| 2 | Click Attend Button | Attend Button | Kate will attend the concert of Scorpions.  | Kate will attend the concert of Scorpions. | Pass | - |
 	
 **Postconditions**:-
  * Kate successfully attend the concert.
@@ -157,8 +157,8 @@ Test Case 1
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | View the concert | URL | Loading concert | - | - | - |
-| 2 | Choose category to show comments| select a category | Kate will see the comments under that category. | - | - | - |
+| 1 | View the concert | URL | Loading concert | Loading concert | Pass | - |
+| 2 | Choose category to show comments| select a category | Kate will see the comments under that category. | Kate will see the comments under that category. | Pass | - |
 	
 **Postconditions**:-
  * Kate now can see all the comments under a category.
@@ -177,9 +177,10 @@ Test Case 1
 **Steps**: 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes |
-| 1 | View the concert page | URL | Loading concert | - | - | - |
-| 2 | Write comment | fill the comment part | comment is written.  | - | - | - |
-| 3 | Click make comment button| click comment button | comment is added and can be seen under the related category.  | - | - | - |	
+| 1 | View the concert page | URL | Loading concert | Loading concert | Pass| - |
+| 2 | Write comment | fill the comment part | comment is written.  | comment is written. | Pass| - |
+| 3 | Click make comment button| click comment button | comment is added and can be seen under the related category.  |  comment is added and can be seen under the related category. | Pass | - |	
+
 **Postconditions**:-
  * Kate makes a comment "very excited to see this great band again".
 
