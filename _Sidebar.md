@@ -53,6 +53,7 @@
 * [Milestones](https://github.com/bounswe/bounswe2017group9/wiki/Milestones)
 * [Milestone1 report](https://github.com/bounswe/bounswe2017group9/wiki/Milestone1-report)
 * [Milestone2 report](https://github.com/bounswe/bounswe2017group9/wiki/Milestone2-report)
+* [Final Milestone Report](https://github.com/bounswe/bounswe2017group9/wiki/Final-Milestone-Report)
 ### Customer Milestone Note
 * [Customer Feedback Note(October 19)](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Feedback-Note-(October-19))
 * [Customer Note(November 9)](https://github.com/bounswe/bounswe2017group9/wiki/Customer-Note-(9-November))
